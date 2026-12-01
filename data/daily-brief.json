@@ -1,1792 +1,1519 @@
 {
-  "generated_at": "2026-11-21T14:53:04.652584Z",
+  "generated_at": "2026-12-01T06:42:12.294896Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_c56b58e9d916",
-      "title": "第2243期 - 2026-11-21 20:01",
-      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_2001",
-      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_2001",
-      "source": "大黑AI速报",
+      "story_id": "story_4acf63ce6a23",
+      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+      "url": "https://www.aibase.com/news/32629",
+      "primary_url": "https://www.aibase.com/news/32629",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "cbbe89937749d996575038fadea314a830c33bae",
+          "title": "Anthropic 推迟下一代模型训练至少六周，CEO 提出前沿 AI 监管五项原则",
+          "url": "https://www.aibase.com/zh/news/32629",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+          "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+          "url": "https://www.aibase.com/news/32629",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "cbbe89937749d996575038fadea314a830c33bae",
+          "title": "Anthropic 推迟下一代模型训练至少六周，CEO 提出前沿 AI 监管五项原则",
+          "url": "https://www.aibase.com/zh/news/32629",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T06:42:12.294896Z",
+      "latest_at": "2026-12-01T06:42:12.294896Z",
+      "primary_item": {
+        "id": "da48f5e083f5117f32fa62744ef36131f7725882",
+        "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+        "url": "https://www.aibase.com/news/32629",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_e093bb0035b6",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "primary_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T22:15:02Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T22:15:02Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8146,
+      "importance": 0.8146,
+      "importance_score": 0.8146,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.6478,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T22:15:02Z",
+      "latest_at": "2026-11-30T22:15:02Z",
+      "primary_item": {
+        "id": "801d85cce492324102bb178c3b491cdc19b2893f",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_9e8e27272819",
+      "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+      "url": "https://www.aibase.com/news/32625",
+      "primary_url": "https://www.aibase.com/news/32625",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "url": "https://www.aibase.com/news/32625",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "b15d55909c9f234d698446fdf0eefb38aac078ad",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅 14 个月",
+          "url": "https://www.aibase.com/zh/news/32625",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+          "url": "https://www.aibase.com/news/32625",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "b15d55909c9f234d698446fdf0eefb38aac078ad",
+          "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅 14 个月",
+          "url": "https://www.aibase.com/zh/news/32625",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T06:42:12.294896Z",
+      "latest_at": "2026-12-01T06:42:12.294896Z",
+      "primary_item": {
+        "id": "63c1aedee8951b5c31edd7ad3dded8378620147f",
+        "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
+        "url": "https://www.aibase.com/news/32625",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_c641562b9a5e",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "primary_url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+          "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T23:04:03Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+          "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+          "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T23:04:03Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7974,
+      "importance": 0.7974,
+      "importance_score": 0.7974,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6818,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T23:04:03Z",
+      "latest_at": "2026-11-30T23:04:03Z",
+      "primary_item": {
+        "id": "5fc53949e64eb48bdd5c130f9113bb632ed505dd",
+        "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_eef0d4535c85",
+      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+      "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "primary_url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "source": "阶跃星辰 StepFun",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "source": "阶跃星辰 StepFun",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T02:40:44Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "阶跃星辰 StepFun"
+      ],
+      "items": [
+        {
+          "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "source": "阶跃星辰 StepFun",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T02:40:44Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7785,
+      "importance": 0.7785,
+      "importance_score": 0.7785,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8323,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T02:40:44Z",
+      "latest_at": "2026-12-01T02:40:44Z",
+      "primary_item": {
+        "id": "5c0edbfa68dcb1030daa0e46262c9ca42adbbc4b",
+        "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+        "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+        "source": "阶跃星辰 StepFun",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_ef5028efdb4c",
+      "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
+      "url": "https://www.aibase.com/news/32626",
+      "primary_url": "https://www.aibase.com/news/32626",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9032084250aabd6e3a39be4e0e86367ef16854c1",
+          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
+          "url": "https://www.aibase.com/news/32626",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "4bbcd24733fc24cdebbd3411ae2d8c13fc9bf3e1",
+          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
+          "url": "https://www.aibase.com/zh/news/32626",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "9032084250aabd6e3a39be4e0e86367ef16854c1",
+          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
+          "url": "https://www.aibase.com/news/32626",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "4bbcd24733fc24cdebbd3411ae2d8c13fc9bf3e1",
+          "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
+          "url": "https://www.aibase.com/zh/news/32626",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T06:42:12.294896Z",
+      "latest_at": "2026-12-01T06:42:12.294896Z",
+      "primary_item": {
+        "id": "9032084250aabd6e3a39be4e0e86367ef16854c1",
+        "title": "印度明星 AI 编程平台 Rocket.new 年底关停：2500 万美元融资救不活",
+        "url": "https://www.aibase.com/news/32626",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_b0235dc13381",
+      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+      "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+      "primary_url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+      "source": "Rohan Paul",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T01:25:59Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Rohan Paul"
+      ],
+      "items": [
+        {
+          "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-01T01:25:59Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7681,
+      "importance": 0.7681,
+      "importance_score": 0.7681,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7804,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T01:25:59Z",
+      "latest_at": "2026-12-01T01:25:59Z",
+      "primary_item": {
+        "id": "ec5a873a79b3d25878f2cdefac9d6185b999931b",
+        "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+        "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+        "source": "Rohan Paul",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_6b122db809f9",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "primary_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T21:12:27Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
+          "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T21:12:27Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7939,
+      "importance": 0.7939,
+      "importance_score": 0.7939,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.6043,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T21:12:27Z",
+      "latest_at": "2026-11-30T21:12:27Z",
+      "primary_item": {
+        "id": "3c116e234256ffc04f3825ed67d634e9df231fa0",
+        "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_7d2ca2b8649f",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "primary_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:30:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:30:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.763,
+      "importance": 0.763,
+      "importance_score": 0.763,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.4499,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T17:30:00Z",
+      "latest_at": "2026-11-30T17:30:00Z",
+      "primary_item": {
+        "id": "a1a2bbc760cf76e10d3ec084f6a303062d27e54d",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_aeeee83996d8",
+      "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
+      "url": "https://www.aibase.com/news/32624",
+      "primary_url": "https://www.aibase.com/news/32624",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3c06cc4744d6d6569805bd1613a7cdc763cc4a5c",
+          "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
+          "url": "https://www.aibase.com/news/32624",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "4615f0e8ac2ab59e4cd5dc98ce2d9c099e37dd30",
+          "title": "智能指数升至 40 分，评测 Token 反降 38%：阶跃旗舰模型 Step5 正式发布",
+          "url": "https://www.aibase.com/zh/news/32624",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "3c06cc4744d6d6569805bd1613a7cdc763cc4a5c",
+          "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
+          "url": "https://www.aibase.com/news/32624",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "4615f0e8ac2ab59e4cd5dc98ce2d9c099e37dd30",
+          "title": "智能指数升至 40 分，评测 Token 反降 38%：阶跃旗舰模型 Step5 正式发布",
+          "url": "https://www.aibase.com/zh/news/32624",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T06:42:12.294896Z",
+      "latest_at": "2026-12-01T06:42:12.294896Z",
+      "primary_item": {
+        "id": "3c06cc4744d6d6569805bd1613a7cdc763cc4a5c",
+        "title": "智能指数升至40分，评测Token反降38%:阶跃旗舰模型Step5正式发布",
+        "url": "https://www.aibase.com/news/32624",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_bfe2889e22df",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7468,
+      "importance": 0.7468,
+      "importance_score": 0.7468,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.429,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-11-30T17:00:00Z",
+      "latest_at": "2026-11-30T17:00:00Z",
+      "primary_item": {
+        "id": "1f3a44d92812d638355d53c896c2725f932aa03f",
+        "title": "How agents are reshaping software engineering",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_4dbb5820bd85",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "primary_url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T16:17:39Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://huggingface.co/blog/allenai/olmicro",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T16:17:39Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7649,
+      "importance": 0.7649,
+      "importance_score": 0.7649,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.3996,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T16:17:39Z",
+      "latest_at": "2026-11-30T16:17:39Z",
+      "primary_item": {
+        "id": "5fa86a5e3894c6f57607ad7f0e37e31191fd7a64",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_fc752a80e725",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "primary_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
+          "title": "Automation and more in GitHub Copilot for JetBrains",
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:59:59Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
+          "title": "Automation and more in GitHub Copilot for JetBrains",
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:59:59Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7838,
+      "importance": 0.7838,
+      "importance_score": 0.7838,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.554,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T19:59:59Z",
+      "latest_at": "2026-11-30T19:59:59Z",
+      "primary_item": {
+        "id": "e96b96bd1c1f4fa57385777591d4efb349dac534",
+        "title": "Automation and more in GitHub Copilot for JetBrains",
+        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_6515f2f8dd83",
+      "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
+      "url": "https://www.aibase.com/news/32631",
+      "primary_url": "https://www.aibase.com/news/32631",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ddafda14c158f37a062bb08e5baa36f8711de8f9",
+          "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
+          "url": "https://www.aibase.com/news/32631",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "1517de822493a8ae790989b72e1e0b2c5e4bbb38",
+          "title": "火山引擎发布豆包语音合成模型 Seed TTS3.0：原生 80+ 情感标签、1000+ 官方音色",
+          "url": "https://www.aibase.com/zh/news/32631",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "ddafda14c158f37a062bb08e5baa36f8711de8f9",
+          "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
+          "url": "https://www.aibase.com/news/32631",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "1517de822493a8ae790989b72e1e0b2c5e4bbb38",
+          "title": "火山引擎发布豆包语音合成模型 Seed TTS3.0：原生 80+ 情感标签、1000+ 官方音色",
+          "url": "https://www.aibase.com/zh/news/32631",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T06:42:12.294896Z",
+      "latest_at": "2026-12-01T06:42:12.294896Z",
+      "primary_item": {
+        "id": "ddafda14c158f37a062bb08e5baa36f8711de8f9",
+        "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
+        "url": "https://www.aibase.com/news/32631",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_edc6d3799d60",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "primary_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "111aadb457129284e042733501f4c17d88a43da1",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T15:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "111aadb457129284e042733501f4c17d88a43da1",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T15:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7301,
+      "importance": 0.7301,
+      "importance_score": 0.7301,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.3457,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-11-30T15:00:00Z",
+      "latest_at": "2026-11-30T15:00:00Z",
+      "primary_item": {
+        "id": "111aadb457129284e042733501f4c17d88a43da1",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_0e3bf56e0ae9",
+      "title": "对 Anthropic 在格密码学方面的发现的初步评估 / Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+      "url": "https://lobste.rs/c/tkgkbv",
+      "primary_url": "https://lobste.rs/c/tkgkbv",
+      "source": "Comments",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "c8de9d121ed55c225ff7bdceb7e2ccd936baff5b",
-          "title": "第2243期 - 2026-11-21 20:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_2001",
-          "source": "大黑AI速报",
+          "id": "dbde3884a6fae6d9076d7946d28450529d23a240",
+          "title": "对 Anthropic 在格密码学方面的发现的初步评估 / Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+          "url": "https://lobste.rs/c/tkgkbv",
+          "source": "Comments",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:01:04Z"
+          "published_at": "2026-12-01T04:54:04Z"
         },
         {
-          "id": "21e70989e778fb8c48c4679c35f6c0ef3dbaa7eb",
-          "title": "第2242期 - 2026-11-21 16:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_1601",
-          "source": "大黑AI速报",
+          "id": "797466f91c8a311d2da629430089249b876b699e",
+          "title": "对 Anthropic 关于格密码学研究结果的初步评估",
+          "url": "https://cirg.org/statements/1",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T08:01:20Z"
+          "published_at": "2026-12-01T03:20:25.089000Z"
         },
         {
-          "id": "93ec9d4c195280e78bf3e9ee3dbeb91f535b1a01",
-          "title": "第2241期 - 2026-11-21 12:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_1202",
-          "source": "大黑AI速报",
+          "id": "6cbc8f6955650c50a6cff145893d4e7fc1d0a24f",
+          "title": "对 Anthropic 关于格密码学（CIRG）研究结果的初步评估",
+          "url": "https://cirg.org/statements/1/?dedupe=",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T04:02:06Z"
+          "published_at": "2026-12-01T03:20:08.262000Z"
         },
         {
-          "id": "429ded1cfb23d58e6978ea2fd598c22df3150f74",
-          "title": "第2240期 - 2026-11-21 08:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_0801",
-          "source": "大黑AI速报",
+          "id": "93346e1492dd58cf2bb5f1a0ccde8dad768c3bc5",
+          "title": "对 Anthropic 关于格密码学研究结果的初步评估 / Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1",
+          "source": "Lobsters 是一个专注于计算领域、以链接聚合和讨论为核心的社区，于2012年7月3日上线。该社区的管理员是彼得·巴特·哈金斯（网名“pushcx”），如有任何支持相关的问题，请联系他或其他版主。Lobsters 由约书亚·斯坦创建",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T00:01:29Z"
+          "published_at": "2026-11-30T23:04:07Z"
         },
         {
-          "id": "233a26eab586d67896187fae642586c7599e4cf3",
-          "title": "第2239期 - 2026-11-21 04:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_0401",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T20:01:35Z"
+          "id": "8347eee677f072977aadb8364cca74f7caf86a84",
+          "title": "对 Anthropic 关于格密码学研究结果的初步评估 / Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-30T22:55:32Z"
         },
         {
-          "id": "513ce25f4f97a18d4f1b0c084321eaf91175c731",
-          "title": "第2238期 - 2026-11-21 00:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_0002",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T16:02:03Z"
+          "id": "092eab6859897ee75a4f1cbe6dfd18a8c3bed280",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://news.ycombinator.com/item?id=50707834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T22:55:32Z"
         }
       ],
       "source_count": 6,
       "source_names": [
-        "大黑AI速报"
+        "Buzzing|国外社交媒体热榜",
+        "Comments",
+        "Hacker News · 24h最热",
+        "Lobsters 是一个专注于计算领域、以链接聚合和讨论为核心的社区，于2012年7月3日上线。该社区的管理员是彼得·巴特·哈金斯（网名“pushcx”），如有任何支持相关的问题，请联系他或其他版主。Lobsters 由约书亚·斯坦创建",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "c8de9d121ed55c225ff7bdceb7e2ccd936baff5b",
-          "title": "第2243期 - 2026-11-21 20:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_2001",
-          "source": "大黑AI速报",
+          "id": "dbde3884a6fae6d9076d7946d28450529d23a240",
+          "title": "对 Anthropic 在格密码学方面的发现的初步评估 / Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+          "url": "https://lobste.rs/c/tkgkbv",
+          "source": "Comments",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:01:04Z"
+          "published_at": "2026-12-01T04:54:04Z"
         },
         {
-          "id": "21e70989e778fb8c48c4679c35f6c0ef3dbaa7eb",
-          "title": "第2242期 - 2026-11-21 16:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_1601",
-          "source": "大黑AI速报",
+          "id": "797466f91c8a311d2da629430089249b876b699e",
+          "title": "对 Anthropic 关于格密码学研究结果的初步评估",
+          "url": "https://cirg.org/statements/1",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T08:01:20Z"
+          "published_at": "2026-12-01T03:20:25.089000Z"
         },
         {
-          "id": "93ec9d4c195280e78bf3e9ee3dbeb91f535b1a01",
-          "title": "第2241期 - 2026-11-21 12:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_1202",
-          "source": "大黑AI速报",
+          "id": "6cbc8f6955650c50a6cff145893d4e7fc1d0a24f",
+          "title": "对 Anthropic 关于格密码学（CIRG）研究结果的初步评估",
+          "url": "https://cirg.org/statements/1/?dedupe=",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T04:02:06Z"
+          "published_at": "2026-12-01T03:20:08.262000Z"
         },
         {
-          "id": "429ded1cfb23d58e6978ea2fd598c22df3150f74",
-          "title": "第2240期 - 2026-11-21 08:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_0801",
-          "source": "大黑AI速报",
+          "id": "93346e1492dd58cf2bb5f1a0ccde8dad768c3bc5",
+          "title": "对 Anthropic 关于格密码学研究结果的初步评估 / Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1",
+          "source": "Lobsters 是一个专注于计算领域、以链接聚合和讨论为核心的社区，于2012年7月3日上线。该社区的管理员是彼得·巴特·哈金斯（网名“pushcx”），如有任何支持相关的问题，请联系他或其他版主。Lobsters 由约书亚·斯坦创建",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-21T00:01:29Z"
+          "published_at": "2026-11-30T23:04:07Z"
         },
         {
-          "id": "233a26eab586d67896187fae642586c7599e4cf3",
-          "title": "第2239期 - 2026-11-21 04:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_0401",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T20:01:35Z"
+          "id": "8347eee677f072977aadb8364cca74f7caf86a84",
+          "title": "对 Anthropic 关于格密码学研究结果的初步评估 / Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-30T22:55:32Z"
         },
         {
-          "id": "513ce25f4f97a18d4f1b0c084321eaf91175c731",
-          "title": "第2238期 - 2026-11-21 00:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_0002",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T16:02:03Z"
+          "id": "092eab6859897ee75a4f1cbe6dfd18a8c3bed280",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://news.ycombinator.com/item?id=50707834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-30T22:55:32Z"
         }
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6771,
-      "importance": 0.6771,
-      "importance_score": 0.6771,
+      "score": 0.698,
+      "importance": 0.698,
+      "importance_score": 0.698,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.8805,
+        "ai_relevance": 0.71,
+        "recency": 0.9249,
         "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-20T16:02:03Z",
-      "latest_at": "2026-11-21T12:01:04Z",
+      "earliest_at": "2026-11-30T22:55:32Z",
+      "latest_at": "2026-12-01T04:54:04Z",
       "primary_item": {
-        "id": "c8de9d121ed55c225ff7bdceb7e2ccd936baff5b",
-        "title": "第2243期 - 2026-11-21 20:01",
-        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-11-21_2001",
-        "source": "大黑AI速报",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_59b729f4a9be",
-      "title": "Pytex, Алексей Жиряков | AI-агенты в продакшен-разработке (2026) PCRec [RU]",
-      "url": "https://nnmclub.to/forum/viewtopic.php?t=1899659",
-      "primary_url": "https://nnmclub.to/forum/viewtopic.php?t=1899659",
-      "source": "NNM-Club 俄罗斯分享软件等",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "de796cad560aa66166f3084110efad04a0abc2c7",
-          "title": "Pytex, Алексей Жиряков | AI-агенты в продакшен-разработке (2026) PCRec [RU]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1899659",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:31:31Z"
-        },
-        {
-          "id": "fe2c16042fba7784f1c9fb564221883cec677653",
-          "title": "克里斯蒂娜 / 克里斯汀 (1983) BDRip [AV1/2160p] [4K, SDR, 10-bit] [MVO] [手工制作的高档 AI] [白金] / Кристина / Christine (1983) BDRip [AV1/2160p] [4K, SDR, 10-bit] [MVO] [handmade Upscale AI] [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1900857",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T06:10:13Z"
-        },
-        {
-          "id": "70290912dfaf897bf96c9de5b6d6067c3f8c303d",
-          "title": "Ai Limit (2025) [Ru/Multi] (1.2.004/dlc) Repack FitGirl [豪华版] [白金] / Ai Limit (2025) [Ru/Multi] (1.2.004/dlc) Repack FitGirl [Deluxe Edition] [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1789103",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:28:38Z"
-        },
-        {
-          "id": "20cfc4eaca11d2f778c5f6547e45d931d52dbc7c",
-          "title": "Hellraiser 4: Bloodline / Hellraiser: Bloodline (1996) BDRip [AV1/2160p] [4K, SDR, 10-bit] [手工制作的高档 AI] [MVO] / Восставший из ада 4: Кровное родство / Hellraiser: Bloodline (1996) BDRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [MVO]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1900784",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T17:33:21Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "NNM-Club 俄罗斯分享软件等"
-      ],
-      "items": [
-        {
-          "id": "de796cad560aa66166f3084110efad04a0abc2c7",
-          "title": "Pytex, Алексей Жиряков | AI-агенты в продакшен-разработке (2026) PCRec [RU]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1899659",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:31:31Z"
-        },
-        {
-          "id": "fe2c16042fba7784f1c9fb564221883cec677653",
-          "title": "克里斯蒂娜 / 克里斯汀 (1983) BDRip [AV1/2160p] [4K, SDR, 10-bit] [MVO] [手工制作的高档 AI] [白金] / Кристина / Christine (1983) BDRip [AV1/2160p] [4K, SDR, 10-bit] [MVO] [handmade Upscale AI] [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1900857",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T06:10:13Z"
-        },
-        {
-          "id": "70290912dfaf897bf96c9de5b6d6067c3f8c303d",
-          "title": "Ai Limit (2025) [Ru/Multi] (1.2.004/dlc) Repack FitGirl [豪华版] [白金] / Ai Limit (2025) [Ru/Multi] (1.2.004/dlc) Repack FitGirl [Deluxe Edition] [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1789103",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:28:38Z"
-        },
-        {
-          "id": "20cfc4eaca11d2f778c5f6547e45d931d52dbc7c",
-          "title": "Hellraiser 4: Bloodline / Hellraiser: Bloodline (1996) BDRip [AV1/2160p] [4K, SDR, 10-bit] [手工制作的高档 AI] [MVO] / Восставший из ада 4: Кровное родство / Hellraiser: Bloodline (1996) BDRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [MVO]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1900784",
-          "source": "NNM-Club 俄罗斯分享软件等",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T17:33:21Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.6737,
-      "importance": 0.6737,
-      "importance_score": 0.6737,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.9434,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-20T17:33:21Z",
-      "latest_at": "2026-11-21T13:31:31Z",
-      "primary_item": {
-        "id": "de796cad560aa66166f3084110efad04a0abc2c7",
-        "title": "Pytex, Алексей Жиряков | AI-агенты в продакшен-разработке (2026) PCRec [RU]",
-        "url": "https://nnmclub.to/forum/viewtopic.php?t=1899659",
-        "source": "NNM-Club 俄罗斯分享软件等",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_70f65c5b4e94",
-      "title": "两个月新增 133 款备案，1245 款生成式 AI 服务在册",
-      "url": "https://www.aibase.com/news/32448",
-      "primary_url": "https://www.aibase.com/news/32448",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "186652b8ef444bf90904e7d322cf7c5daa76d369",
-          "title": "两个月新增 133 款备案，1245 款生成式 AI 服务在册",
-          "url": "https://www.aibase.com/news/32448",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-20T17:43:09.476557Z"
-        },
-        {
-          "id": "6f1569e3f5a70bcce00683017269fabeabf6cc4c",
-          "title": "两个月新增 133 款备案，1245 款生成式 AI 服务在册",
-          "url": "https://www.aibase.com/zh/news/32448",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "186652b8ef444bf90904e7d322cf7c5daa76d369",
-          "title": "两个月新增 133 款备案，1245 款生成式 AI 服务在册",
-          "url": "https://www.aibase.com/news/32448",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-20T17:43:09.476557Z"
-        },
-        {
-          "id": "6f1569e3f5a70bcce00683017269fabeabf6cc4c",
-          "title": "两个月新增 133 款备案，1245 款生成式 AI 服务在册",
-          "url": "https://www.aibase.com/zh/news/32448",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6606,
-      "importance": 0.6606,
-      "importance_score": 0.6606,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.1181,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-20T17:43:09.476557Z",
-      "latest_at": "2026-11-20T17:43:09.476557Z",
-      "primary_item": {
-        "id": "186652b8ef444bf90904e7d322cf7c5daa76d369",
-        "title": "两个月新增 133 款备案，1245 款生成式 AI 服务在册",
-        "url": "https://www.aibase.com/news/32448",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_77106be8932b",
-      "title": "ClawDOS——一款适用于DOS的人工智能编程代理",
-      "url": "http://ricapar.net/ClawDOS",
-      "primary_url": "http://ricapar.net/ClawDOS",
-      "source": "Buzzing|国外社交媒体热榜",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "9dda491e9e666c1256429c7260db1f96be308c7f",
-          "title": "ClawDOS——一款适用于DOS的人工智能编程代理",
-          "url": "http://ricapar.net/ClawDOS",
-          "source": "Buzzing|国外社交媒体热榜",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:07:54.916000Z"
-        },
-        {
-          "id": "0674eab9e3c8b3ffd3737639afbfc28b77075e8f",
-          "title": "ClawDOS——一款适用于DOS的人工智能编程代理 / ClawDOS – An AI coding agent for DOS",
-          "url": "http://ricapar.net/ClawDOS",
-          "source": "Hacker News Digest",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:48:17.089879Z"
-        },
-        {
-          "id": "676963c438105d647a6a86adcc682ef67e6ccf2b",
-          "title": "ClawDOS – An AI coding agent for DOS",
-          "url": "https://news.ycombinator.com/item?id=50586292",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-21T05:38:01Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Buzzing|国外社交媒体热榜",
-        "Hacker News Digest",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "9dda491e9e666c1256429c7260db1f96be308c7f",
-          "title": "ClawDOS——一款适用于DOS的人工智能编程代理",
-          "url": "http://ricapar.net/ClawDOS",
-          "source": "Buzzing|国外社交媒体热榜",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:07:54.916000Z"
-        },
-        {
-          "id": "0674eab9e3c8b3ffd3737639afbfc28b77075e8f",
-          "title": "ClawDOS——一款适用于DOS的人工智能编程代理 / ClawDOS – An AI coding agent for DOS",
-          "url": "http://ricapar.net/ClawDOS",
-          "source": "Hacker News Digest",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:48:17.089879Z"
-        },
-        {
-          "id": "676963c438105d647a6a86adcc682ef67e6ccf2b",
-          "title": "ClawDOS – An AI coding agent for DOS",
-          "url": "https://news.ycombinator.com/item?id=50586292",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-21T05:38:01Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6574,
-      "importance": 0.6574,
-      "importance_score": 0.6574,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.74,
-        "recency": 0.927,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T05:38:01Z",
-      "latest_at": "2026-11-21T13:07:54.916000Z",
-      "primary_item": {
-        "id": "9dda491e9e666c1256429c7260db1f96be308c7f",
-        "title": "ClawDOS——一款适用于DOS的人工智能编程代理",
-        "url": "http://ricapar.net/ClawDOS",
-        "source": "Buzzing|国外社交媒体热榜",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_87021ff19af5",
-      "title": "用户：Chris j wood/sandbox/Gullmarsplan 地铁站 / User:Chris j wood/sandbox/Gullmarsplan metro station",
-      "url": "https://en.wikipedia.org/w/index.php?title=User%3AChris_j_wood%2Fsandbox%2FGullmarsplan_metro_station&diff=1386932398&oldid=1386932242",
-      "primary_url": "https://en.wikipedia.org/w/index.php?title=User%3AChris_j_wood%2Fsandbox%2FGullmarsplan_metro_station&diff=1386932398&oldid=1386932242",
-      "source": "开源情报 | Open-source intelligence (OSINT)",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "7464e5eb38c2e1a5a24ad6af84ddbb34180ca430",
-          "title": "用户：Chris j wood/sandbox/Gullmarsplan 地铁站 / User:Chris j wood/sandbox/Gullmarsplan metro station",
-          "url": "https://en.wikipedia.org/w/index.php?title=User%3AChris_j_wood%2Fsandbox%2FGullmarsplan_metro_station&diff=1386932398&oldid=1386932242",
-          "source": "开源情报 | Open-source intelligence (OSINT)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:54:11Z"
-        },
-        {
-          "id": "479f87d299e02a959f4b6471894d58485673350c",
-          "title": "维基百科：AI布告栏/AINB/案例 / Wikipedia:AI noticeboard/AINB/Cases",
-          "url": "https://en.wikipedia.org/w/index.php?title=Wikipedia%3AAI_noticeboard%2FAINB%2FCases&diff=1386932394&oldid=1386926328",
-          "source": "开源情报 | Open-source intelligence (OSINT)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:54:07Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "开源情报 | Open-source intelligence (OSINT)"
-      ],
-      "items": [
-        {
-          "id": "7464e5eb38c2e1a5a24ad6af84ddbb34180ca430",
-          "title": "用户：Chris j wood/sandbox/Gullmarsplan 地铁站 / User:Chris j wood/sandbox/Gullmarsplan metro station",
-          "url": "https://en.wikipedia.org/w/index.php?title=User%3AChris_j_wood%2Fsandbox%2FGullmarsplan_metro_station&diff=1386932398&oldid=1386932242",
-          "source": "开源情报 | Open-source intelligence (OSINT)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:54:11Z"
-        },
-        {
-          "id": "479f87d299e02a959f4b6471894d58485673350c",
-          "title": "维基百科：AI布告栏/AINB/案例 / Wikipedia:AI noticeboard/AINB/Cases",
-          "url": "https://en.wikipedia.org/w/index.php?title=Wikipedia%3AAI_noticeboard%2FAINB%2FCases&diff=1386932394&oldid=1386926328",
-          "source": "开源情报 | Open-source intelligence (OSINT)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:54:07Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.656,
-      "importance": 0.656,
-      "importance_score": 0.656,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.77,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T14:54:07Z",
-      "latest_at": "2026-11-21T14:54:11Z",
-      "primary_item": {
-        "id": "7464e5eb38c2e1a5a24ad6af84ddbb34180ca430",
-        "title": "用户：Chris j wood/sandbox/Gullmarsplan 地铁站 / User:Chris j wood/sandbox/Gullmarsplan metro station",
-        "url": "https://en.wikipedia.org/w/index.php?title=User%3AChris_j_wood%2Fsandbox%2FGullmarsplan_metro_station&diff=1386932398&oldid=1386932242",
-        "source": "开源情报 | Open-source intelligence (OSINT)",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_14cf9f01633d",
-      "title": "gpt-5.4-mini（响应API）间歇性地返回usage.input_tokens = 0并在第一轮忽略指令/工具 / gpt-5.4-mini (Responses API) intermittently returns usage.input_tokens = 0 and ignores instructions/tools on the first turn",
-      "url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418987",
-      "primary_url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418987",
-      "source": "openai community",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "534b1f0a232dbf01c5e8da552afcff5dc04d03bc",
-          "title": "gpt-5.4-mini（响应API）间歇性地返回usage.input_tokens = 0并在第一轮忽略指令/工具 / gpt-5.4-mini (Responses API) intermittently returns usage.input_tokens = 0 and ignores instructions/tools on the first turn",
-          "url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418987",
-          "source": "openai community",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:28:52Z"
-        },
-        {
-          "id": "a34248d096dc4f7d24998afae121698fa8f2bb18",
-          "title": "Gpt-5.4-mini (Responses API) intermittently returns usage.input_tokens = 0 and ignores instructions/tools on the first turn",
-          "url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418931",
-          "source": "openai community",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:05:38Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "openai community"
-      ],
-      "items": [
-        {
-          "id": "534b1f0a232dbf01c5e8da552afcff5dc04d03bc",
-          "title": "gpt-5.4-mini（响应API）间歇性地返回usage.input_tokens = 0并在第一轮忽略指令/工具 / gpt-5.4-mini (Responses API) intermittently returns usage.input_tokens = 0 and ignores instructions/tools on the first turn",
-          "url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418987",
-          "source": "openai community",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:28:52Z"
-        },
-        {
-          "id": "a34248d096dc4f7d24998afae121698fa8f2bb18",
-          "title": "Gpt-5.4-mini (Responses API) intermittently returns usage.input_tokens = 0 and ignores instructions/tools on the first turn",
-          "url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418931",
-          "source": "openai community",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:05:38Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6473,
-      "importance": 0.6473,
-      "importance_score": 0.6473,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.78,
-        "recency": 0.9415,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T09:05:38Z",
-      "latest_at": "2026-11-21T13:28:52Z",
-      "primary_item": {
-        "id": "534b1f0a232dbf01c5e8da552afcff5dc04d03bc",
-        "title": "gpt-5.4-mini（响应API）间歇性地返回usage.input_tokens = 0并在第一轮忽略指令/工具 / gpt-5.4-mini (Responses API) intermittently returns usage.input_tokens = 0 and ignores instructions/tools on the first turn",
-        "url": "https://community.openai.com/t/gpt-5-4-mini-responses-api-intermittently-returns-usage-input-tokens-0-and-ignores-instructions-tools-on-the-first-turn/1418987",
-        "source": "openai community",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_cef2f92ee01a",
-      "title": "终端中的“Cmd+K 已停用”？ / \"Cmd+K Has Been Retired\" from terminal?",
-      "url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=5",
-      "primary_url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=5",
-      "source": "Cursor| Latest posts",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "2ba167d3d685d74152fa293c6a1ede12d06b2eab",
-          "title": "终端中的“Cmd+K 已停用”？ / \"Cmd+K Has Been Retired\" from terminal?",
-          "url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=5",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:29:22Z"
-        },
-        {
-          "id": "3cd2fee4fa4bc00b4cf35f0caa20c720a8577133",
-          "title": "终端中的“Cmd+K 已停用”？ / \"Cmd+K Has Been Retired\" from terminal?",
-          "url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=4",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T19:39:20Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Cursor| Latest posts"
-      ],
-      "items": [
-        {
-          "id": "2ba167d3d685d74152fa293c6a1ede12d06b2eab",
-          "title": "终端中的“Cmd+K 已停用”？ / \"Cmd+K Has Been Retired\" from terminal?",
-          "url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=5",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:29:22Z"
-        },
-        {
-          "id": "3cd2fee4fa4bc00b4cf35f0caa20c720a8577133",
-          "title": "终端中的“Cmd+K 已停用”？ / \"Cmd+K Has Been Retired\" from terminal?",
-          "url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=4",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T19:39:20Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6347,
-      "importance": 0.6347,
-      "importance_score": 0.6347,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.9835,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-20T19:39:20Z",
-      "latest_at": "2026-11-21T14:29:22Z",
-      "primary_item": {
-        "id": "2ba167d3d685d74152fa293c6a1ede12d06b2eab",
-        "title": "终端中的“Cmd+K 已停用”？ / \"Cmd+K Has Been Retired\" from terminal?",
-        "url": "https://forum.cursor.com/t/cmd-k-has-been-retired-from-terminal/176251?page=5",
-        "source": "Cursor| Latest posts",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_ae914d6e6f95",
-      "title": "蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力",
-      "url": "https://www.aibase.com/news/32449",
-      "primary_url": "https://www.aibase.com/news/32449",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e8e3aab7c17bec1b60874de8eeaa8315105c0459",
-          "title": "蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力",
-          "url": "https://www.aibase.com/news/32449",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-20T17:43:09.476557Z"
-        },
-        {
-          "id": "3f2fc04d0eb471e7ce46bea163af021c4430d7d9",
-          "title": "蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力",
-          "url": "https://www.aibase.com/zh/news/32449",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "e8e3aab7c17bec1b60874de8eeaa8315105c0459",
-          "title": "蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力",
-          "url": "https://www.aibase.com/news/32449",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-20T17:43:09.476557Z"
-        },
-        {
-          "id": "3f2fc04d0eb471e7ce46bea163af021c4430d7d9",
-          "title": "蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力",
-          "url": "https://www.aibase.com/zh/news/32449",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6606,
-      "importance": 0.6606,
-      "importance_score": 0.6606,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.1181,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-11-20T17:43:09.476557Z",
-      "latest_at": "2026-11-20T17:43:09.476557Z",
-      "primary_item": {
-        "id": "e8e3aab7c17bec1b60874de8eeaa8315105c0459",
-        "title": "蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力",
-        "url": "https://www.aibase.com/news/32449",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_04a956690ecc",
-      "title": "迪克斯沃斯通推动了 Franken_lean / Dicklesworthstone pushed franken_lean",
-      "url": "https://github.com/Dicklesworthstone/franken_lean/compare/60f34ab2a4...ba47f1502b",
-      "primary_url": "https://github.com/Dicklesworthstone/franken_lean/compare/60f34ab2a4...ba47f1502b",
-      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "742cd94b3e11ed70cd87f72285a64802c9daf83c",
-          "title": "迪克斯沃斯通推动了 Franken_lean / Dicklesworthstone pushed franken_lean",
-          "url": "https://github.com/Dicklesworthstone/franken_lean/compare/60f34ab2a4...ba47f1502b",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:44:43Z"
-        },
-        {
-          "id": "9ecaeae57122409f984536e478392090efd05271",
-          "title": "Dicklesworthstone 推动 Frankensqlite / Dicklesworthstone pushed frankensqlite",
-          "url": "https://github.com/Dicklesworthstone/frankensqlite/compare/13db363cb4...4c729b0cf4",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:42:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
-      ],
-      "items": [
-        {
-          "id": "742cd94b3e11ed70cd87f72285a64802c9daf83c",
-          "title": "迪克斯沃斯通推动了 Franken_lean / Dicklesworthstone pushed franken_lean",
-          "url": "https://github.com/Dicklesworthstone/franken_lean/compare/60f34ab2a4...ba47f1502b",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:44:43Z"
-        },
-        {
-          "id": "9ecaeae57122409f984536e478392090efd05271",
-          "title": "Dicklesworthstone 推动 Frankensqlite / Dicklesworthstone pushed frankensqlite",
-          "url": "https://github.com/Dicklesworthstone/frankensqlite/compare/13db363cb4...4c729b0cf4",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:42:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6255,
-      "importance": 0.6255,
-      "importance_score": 0.6255,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.9525,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T12:42:56Z",
-      "latest_at": "2026-11-21T13:44:43Z",
-      "primary_item": {
-        "id": "742cd94b3e11ed70cd87f72285a64802c9daf83c",
-        "title": "迪克斯沃斯通推动了 Franken_lean / Dicklesworthstone pushed franken_lean",
-        "url": "https://github.com/Dicklesworthstone/franken_lean/compare/60f34ab2a4...ba47f1502b",
-        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_192a6cf0c0c5",
-      "title": "coleam00 在 bug-swarm 中评论了一个问题 / coleam00 commented on an issue in bug-swarm",
-      "url": "https://github.com/coleam00/bug-swarm/issues/83",
-      "primary_url": "https://github.com/coleam00/bug-swarm/issues/83",
-      "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "b3ac3609a3fff15589fb18fa2f4bdd53ff158b3b",
-          "title": "coleam00 在 bug-swarm 中评论了一个问题 / coleam00 commented on an issue in bug-swarm",
-          "url": "https://github.com/coleam00/bug-swarm/issues/83",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:43:13Z"
-        },
-        {
-          "id": "d9560e9353337fbc8f53c601e9fcd2e40be996f3",
-          "title": "coleam00 关闭了 bug-swarm 中的一个问题 / coleam00 closed an issue in bug-swarm",
-          "url": "https://github.com/coleam00/bug-swarm/issues/83",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:43:12Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库"
-      ],
-      "items": [
-        {
-          "id": "b3ac3609a3fff15589fb18fa2f4bdd53ff158b3b",
-          "title": "coleam00 在 bug-swarm 中评论了一个问题 / coleam00 commented on an issue in bug-swarm",
-          "url": "https://github.com/coleam00/bug-swarm/issues/83",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:43:13Z"
-        },
-        {
-          "id": "d9560e9353337fbc8f53c601e9fcd2e40be996f3",
-          "title": "coleam00 关闭了 bug-swarm 中的一个问题 / coleam00 closed an issue in bug-swarm",
-          "url": "https://github.com/coleam00/bug-swarm/issues/83",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:43:12Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6246,
-      "importance": 0.6246,
-      "importance_score": 0.6246,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9932,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T14:43:12Z",
-      "latest_at": "2026-11-21T14:43:13Z",
-      "primary_item": {
-        "id": "b3ac3609a3fff15589fb18fa2f4bdd53ff158b3b",
-        "title": "coleam00 在 bug-swarm 中评论了一个问题 / coleam00 commented on an issue in bug-swarm",
-        "url": "https://github.com/coleam00/bug-swarm/issues/83",
-        "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_1935f1ea8a62",
-      "title": "视频：参议员约翰·肯尼迪：“我并不是说人工智能是一个无知的荡妇。” / VIDEO: Senator John Kennedy: \"I'm not suggesting that AI is an ignorant slut.\"",
-      "url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-      "primary_url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-      "source": "godlikeproductions.com| Forum 1",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "17c42e0d7be811b78fbcfa1c2a5d2a5f2be64147",
-          "title": "视频：参议员约翰·肯尼迪：“我并不是说人工智能是一个无知的荡妇。” / VIDEO: Senator John Kennedy: \"I'm not suggesting that AI is an ignorant slut.\"",
-          "url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:02:41Z"
-        },
-        {
-          "id": "7b67d874bc2f8d504df8389e8c4bec99cb1b2341",
-          "title": "视频：参议员约翰·肯尼迪：“我并不是说人工智能是一个无知的荡妇。” （固定） / VIDEO: Senator John Kennedy: \"I'm not suggesting that AI is an ignorant slut.\" (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:53:40Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "godlikeproductions.com| Forum 1"
-      ],
-      "items": [
-        {
-          "id": "17c42e0d7be811b78fbcfa1c2a5d2a5f2be64147",
-          "title": "视频：参议员约翰·肯尼迪：“我并不是说人工智能是一个无知的荡妇。” / VIDEO: Senator John Kennedy: \"I'm not suggesting that AI is an ignorant slut.\"",
-          "url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:02:41Z"
-        },
-        {
-          "id": "7b67d874bc2f8d504df8389e8c4bec99cb1b2341",
-          "title": "视频：参议员约翰·肯尼迪：“我并不是说人工智能是一个无知的荡妇。” （固定） / VIDEO: Senator John Kennedy: \"I'm not suggesting that AI is an ignorant slut.\" (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:53:40Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.619,
-      "importance": 0.619,
-      "importance_score": 0.619,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.965,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T05:53:40Z",
-      "latest_at": "2026-11-21T14:02:41Z",
-      "primary_item": {
-        "id": "17c42e0d7be811b78fbcfa1c2a5d2a5f2be64147",
-        "title": "视频：参议员约翰·肯尼迪：“我并不是说人工智能是一个无知的荡妇。” / VIDEO: Senator John Kennedy: \"I'm not suggesting that AI is an ignorant slut.\"",
-        "url": "https://www.godlikeproductions.com/forum1/message6227357/pg1",
-        "source": "godlikeproductions.com| Forum 1",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_f7258bd23298",
-      "title": "BytePioneer-AI 解决了 codex-host 中的问题 / BytePioneer-AI closed an issue in codex-host",
-      "url": "https://github.com/BytePioneer-AI/codex-host/issues/1022",
-      "primary_url": "https://github.com/BytePioneer-AI/codex-host/issues/1022",
-      "source": "BytePioneer-AI | chongwen",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "7279546e816c161308358b422aac1cf3ab6ed6da",
-          "title": "BytePioneer-AI 解决了 codex-host 中的问题 / BytePioneer-AI closed an issue in codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host/issues/1022",
-          "source": "BytePioneer-AI | chongwen",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:26:44Z"
-        },
-        {
-          "id": "f790c992ccf1eb086fb420046ad8cb4870f31d30",
-          "title": "BytePioneer-AI 解决了 codex-host 中的问题 / BytePioneer-AI closed an issue in codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host/issues/888",
-          "source": "BytePioneer-AI | chongwen",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T06:02:12Z"
-        },
-        {
-          "id": "b214b3702f27c9826c329aad3d46d838b6ad018b",
-          "title": "BytePioneer-AI 对 codex-host 中的一个问题发表了评论 / BytePioneer-AI commented on an issue in codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host/issues/839",
-          "source": "BytePioneer-AI | chongwen",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:48:15Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "BytePioneer-AI | chongwen"
-      ],
-      "items": [
-        {
-          "id": "7279546e816c161308358b422aac1cf3ab6ed6da",
-          "title": "BytePioneer-AI 解决了 codex-host 中的问题 / BytePioneer-AI closed an issue in codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host/issues/1022",
-          "source": "BytePioneer-AI | chongwen",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:26:44Z"
-        },
-        {
-          "id": "f790c992ccf1eb086fb420046ad8cb4870f31d30",
-          "title": "BytePioneer-AI 解决了 codex-host 中的问题 / BytePioneer-AI closed an issue in codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host/issues/888",
-          "source": "BytePioneer-AI | chongwen",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T06:02:12Z"
-        },
-        {
-          "id": "b214b3702f27c9826c329aad3d46d838b6ad018b",
-          "title": "BytePioneer-AI 对 codex-host 中的一个问题发表了评论 / BytePioneer-AI commented on an issue in codex-host",
-          "url": "https://github.com/BytePioneer-AI/codex-host/issues/839",
-          "source": "BytePioneer-AI | chongwen",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:48:15Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6177,
-      "importance": 0.6177,
-      "importance_score": 0.6177,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.7734,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T05:48:15Z",
-      "latest_at": "2026-11-21T09:26:44Z",
-      "primary_item": {
-        "id": "7279546e816c161308358b422aac1cf3ab6ed6da",
-        "title": "BytePioneer-AI 解决了 codex-host 中的问题 / BytePioneer-AI closed an issue in codex-host",
-        "url": "https://github.com/BytePioneer-AI/codex-host/issues/1022",
-        "source": "BytePioneer-AI | chongwen",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_b67283010e17",
-      "title": "BlueSkyXN 推送 CPA-Core-LTS / BlueSkyXN pushed CPA-Core-LTS",
-      "url": "https://github.com/BlueSkyXN/CPA-Core-LTS/compare/a30642565e...f8c6fd590f",
-      "primary_url": "https://github.com/BlueSkyXN/CPA-Core-LTS/compare/a30642565e...f8c6fd590f",
-      "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "a8cde902224068d91646c8d90945e12e8f1d7d3d",
-          "title": "BlueSkyXN 推送 CPA-Core-LTS / BlueSkyXN pushed CPA-Core-LTS",
-          "url": "https://github.com/BlueSkyXN/CPA-Core-LTS/compare/a30642565e...f8c6fd590f",
-          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:46:48Z"
-        },
-        {
-          "id": "b9c991556aef48a0892cb9eba58f47bd1d763d93",
-          "title": "BlueSkyXN 推送 CPA-Panel-LTS / BlueSkyXN pushed CPA-Panel-LTS",
-          "url": "https://github.com/BlueSkyXN/CPA-Panel-LTS/compare/3b2bf2aa89...9ce64d6e32",
-          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:46:47Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力"
-      ],
-      "items": [
-        {
-          "id": "a8cde902224068d91646c8d90945e12e8f1d7d3d",
-          "title": "BlueSkyXN 推送 CPA-Core-LTS / BlueSkyXN pushed CPA-Core-LTS",
-          "url": "https://github.com/BlueSkyXN/CPA-Core-LTS/compare/a30642565e...f8c6fd590f",
-          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:46:48Z"
-        },
-        {
-          "id": "b9c991556aef48a0892cb9eba58f47bd1d763d93",
-          "title": "BlueSkyXN 推送 CPA-Panel-LTS / BlueSkyXN pushed CPA-Panel-LTS",
-          "url": "https://github.com/BlueSkyXN/CPA-Panel-LTS/compare/3b2bf2aa89...9ce64d6e32",
-          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:46:47Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6168,
-      "importance": 0.6168,
-      "importance_score": 0.6168,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.954,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T13:46:47Z",
-      "latest_at": "2026-11-21T13:46:48Z",
-      "primary_item": {
-        "id": "a8cde902224068d91646c8d90945e12e8f1d7d3d",
-        "title": "BlueSkyXN 推送 CPA-Core-LTS / BlueSkyXN pushed CPA-Core-LTS",
-        "url": "https://github.com/BlueSkyXN/CPA-Core-LTS/compare/a30642565e...f8c6fd590f",
-        "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_3a679f1b0ca5",
-      "title": "腾林评论了 patina-iptv 中的一个问题 / teng-lin commented on an issue in patina-iptv",
-      "url": "https://github.com/teng-lin/patina-iptv/issues/178",
-      "primary_url": "https://github.com/teng-lin/patina-iptv/issues/178",
-      "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "070825b07ab7c8311d0e3164e7ead456a683fd44",
-          "title": "腾林评论了 patina-iptv 中的一个问题 / teng-lin commented on an issue in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/issues/178",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:07:52Z"
-        },
-        {
-          "id": "b20bbdae642fb174a627ecf695d3773a3aeecae0",
-          "title": "腾林在 patina-iptv 关闭了一个问题 / teng-lin closed an issue in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/issues/180",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:54:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]"
-      ],
-      "items": [
-        {
-          "id": "070825b07ab7c8311d0e3164e7ead456a683fd44",
-          "title": "腾林评论了 patina-iptv 中的一个问题 / teng-lin commented on an issue in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/issues/178",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T13:07:52Z"
-        },
-        {
-          "id": "b20bbdae642fb174a627ecf695d3773a3aeecae0",
-          "title": "腾林在 patina-iptv 关闭了一个问题 / teng-lin closed an issue in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/issues/180",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:54:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6114,
-      "importance": 0.6114,
-      "importance_score": 0.6114,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9269,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T12:54:34Z",
-      "latest_at": "2026-11-21T13:07:52Z",
-      "primary_item": {
-        "id": "070825b07ab7c8311d0e3164e7ead456a683fd44",
-        "title": "腾林评论了 patina-iptv 中的一个问题 / teng-lin commented on an issue in patina-iptv",
-        "url": "https://github.com/teng-lin/patina-iptv/issues/178",
-        "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_9d1035be92cd",
-      "title": "美国总统特朗普公开支持黄仁勋：期待回归英伟达 他让美国AI领先全球10年",
-      "url": "https://news.mydrivers.com/1/1167/1167513.htm",
-      "primary_url": "https://news.mydrivers.com/1/1167/1167513.htm",
-      "source": "数码 | 快科技资讯_最新资讯",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "7df2b7233ef8a976c31072d5cd7839b4a2691270",
-          "title": "美国总统特朗普公开支持黄仁勋：期待回归英伟达 他让美国AI领先全球10年",
-          "url": "https://news.mydrivers.com/1/1167/1167513.htm",
-          "source": "数码 | 快科技资讯_最新资讯",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:56:22Z"
-        },
-        {
-          "id": "db18c4a7dfbf54a353b24ca4482b118aaf9d6fc3",
-          "title": "美国总统特朗普公开支持黄仁勋：期待回归英伟达 他让美国AI领先全球10年",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587378.htm",
-          "source": "cnBeta.COM",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:13:53Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "cnBeta.COM",
-        "数码 | 快科技资讯_最新资讯"
-      ],
-      "items": [
-        {
-          "id": "7df2b7233ef8a976c31072d5cd7839b4a2691270",
-          "title": "美国总统特朗普公开支持黄仁勋：期待回归英伟达 他让美国AI领先全球10年",
-          "url": "https://news.mydrivers.com/1/1167/1167513.htm",
-          "source": "数码 | 快科技资讯_最新资讯",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T12:56:22Z"
-        },
-        {
-          "id": "db18c4a7dfbf54a353b24ca4482b118aaf9d6fc3",
-          "title": "美国总统特朗普公开支持黄仁勋：期待回归英伟达 他让美国AI领先全球10年",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587378.htm",
-          "source": "cnBeta.COM",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:13:53Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6098,
-      "importance": 0.6098,
-      "importance_score": 0.6098,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.919,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T09:13:53Z",
-      "latest_at": "2026-11-21T12:56:22Z",
-      "primary_item": {
-        "id": "7df2b7233ef8a976c31072d5cd7839b4a2691270",
-        "title": "美国总统特朗普公开支持黄仁勋：期待回归英伟达 他让美国AI领先全球10年",
-        "url": "https://news.mydrivers.com/1/1167/1167513.htm",
-        "source": "数码 | 快科技资讯_最新资讯",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_4a1b219f18e1",
-      "title": "coleam00 对 local-agent-crew-archon 中的一个问题发表了评论 / coleam00 commented on an issue in local-agent-crew-archon",
-      "url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-      "primary_url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-      "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "52c022b81966bd5c7f91313dd77ad1a0b86de542",
-          "title": "coleam00 对 local-agent-crew-archon 中的一个问题发表了评论 / coleam00 commented on an issue in local-agent-crew-archon",
-          "url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:36:14Z"
-        },
-        {
-          "id": "ec225f3474cd44dcb460c6bccc90ac89e3279dcf",
-          "title": "coleam00 在 local-agent-crew-archon 中标记了一个问题 / coleam00 labeled an issue in local-agent-crew-archon",
-          "url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:24:04Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库"
-      ],
-      "items": [
-        {
-          "id": "52c022b81966bd5c7f91313dd77ad1a0b86de542",
-          "title": "coleam00 对 local-agent-crew-archon 中的一个问题发表了评论 / coleam00 commented on an issue in local-agent-crew-archon",
-          "url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:36:14Z"
-        },
-        {
-          "id": "ec225f3474cd44dcb460c6bccc90ac89e3279dcf",
-          "title": "coleam00 在 local-agent-crew-archon 中标记了一个问题 / coleam00 labeled an issue in local-agent-crew-archon",
-          "url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T14:24:04Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6237,
-      "importance": 0.6237,
-      "importance_score": 0.6237,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9883,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T14:24:04Z",
-      "latest_at": "2026-11-21T14:36:14Z",
-      "primary_item": {
-        "id": "52c022b81966bd5c7f91313dd77ad1a0b86de542",
-        "title": "coleam00 对 local-agent-crew-archon 中的一个问题发表了评论 / coleam00 commented on an issue in local-agent-crew-archon",
-        "url": "https://github.com/dynamous-business/local-agent-crew-archon/issues/323",
-        "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_f8f8279d771c",
-      "title": "【HivisionIDPhotos】HivisionIDPhotos本地离线智能AI证件照制作与",
-      "url": "https://www.iya.app/thread-65288-1-1.html",
-      "primary_url": "https://www.iya.app/thread-65288-1-1.html",
-      "source": "iYa.App 软件交流社区 - 软件分享",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "6799a8c56617fb36b4cf46b6e4394b9e92e6efb8",
-          "title": "【HivisionIDPhotos】HivisionIDPhotos本地离线智能AI证件照制作与",
-          "url": "https://www.iya.app/thread-65288-1-1.html",
-          "source": "iYa.App 软件交流社区 - 软件分享",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T07:20:04Z"
-        },
-        {
-          "id": "cc34501d40e3d8fd65262918f2e6d441d7bfa37c",
-          "title": "【HivisionIDPhotos】HivisionIDPhotos本地离线智能AI证件照制作与",
-          "url": "https://www.iya.app/thread-65276-1-1.html",
-          "source": "iYa.App 软件交流社区 - 软件分享",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T02:20:04Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "iYa.App 软件交流社区 - 软件分享"
-      ],
-      "items": [
-        {
-          "id": "6799a8c56617fb36b4cf46b6e4394b9e92e6efb8",
-          "title": "【HivisionIDPhotos】HivisionIDPhotos本地离线智能AI证件照制作与",
-          "url": "https://www.iya.app/thread-65288-1-1.html",
-          "source": "iYa.App 软件交流社区 - 软件分享",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T07:20:04Z"
-        },
-        {
-          "id": "cc34501d40e3d8fd65262918f2e6d441d7bfa37c",
-          "title": "【HivisionIDPhotos】HivisionIDPhotos本地离线智能AI证件照制作与",
-          "url": "https://www.iya.app/thread-65276-1-1.html",
-          "source": "iYa.App 软件交流社区 - 软件分享",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T02:20:04Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5811,
-      "importance": 0.5811,
-      "importance_score": 0.5811,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.73,
-        "recency": 0.6854,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T02:20:04Z",
-      "latest_at": "2026-11-21T07:20:04Z",
-      "primary_item": {
-        "id": "6799a8c56617fb36b4cf46b6e4394b9e92e6efb8",
-        "title": "【HivisionIDPhotos】HivisionIDPhotos本地离线智能AI证件照制作与",
-        "url": "https://www.iya.app/thread-65288-1-1.html",
-        "source": "iYa.App 软件交流社区 - 软件分享",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_5b01c5efc7af",
-      "title": "美股AI血崩 英伟达市值已跌去2.7万亿美元",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1587368.htm",
-      "primary_url": "https://www.cnbeta.com.tw/articles/tech/1587368.htm",
-      "source": "cnBeta.COM",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "7717f25fb8f40250bffd16c3016b6ee0440e4e2c",
-          "title": "美股AI血崩 英伟达市值已跌去2.7万亿美元",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587368.htm",
-          "source": "cnBeta.COM",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:09:47Z"
-        },
-        {
-          "id": "3a1e68ce05f79653625d39cd845c637fb7a34556",
-          "title": "深夜，美股AI血崩，英伟达市值已跌去2.7万亿美元",
-          "url": "https://www.36kr.com/p/4078935983182722",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "36氪 · 24小时热榜",
-        "cnBeta.COM"
-      ],
-      "items": [
-        {
-          "id": "7717f25fb8f40250bffd16c3016b6ee0440e4e2c",
-          "title": "美股AI血崩 英伟达市值已跌去2.7万亿美元",
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587368.htm",
-          "source": "cnBeta.COM",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T09:09:47Z"
-        },
-        {
-          "id": "3a1e68ce05f79653625d39cd845c637fb7a34556",
-          "title": "深夜，美股AI血崩，英伟达市值已跌去2.7万亿美元",
-          "url": "https://www.36kr.com/p/4078935983182722",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5783,
-      "importance": 0.5783,
-      "importance_score": 0.5783,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.7616,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-21T09:09:47Z",
-      "latest_at": "2026-11-21T14:53:04.652584Z",
-      "primary_item": {
-        "id": "7717f25fb8f40250bffd16c3016b6ee0440e4e2c",
-        "title": "美股AI血崩 英伟达市值已跌去2.7万亿美元",
-        "url": "https://www.cnbeta.com.tw/articles/tech/1587368.htm",
-        "source": "cnBeta.COM",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_3d59d7220d65",
-      "title": "penso 为 sheprd-labs/sheprd 做出了贡献 / penso contributed to sheprd-labs/sheprd",
-      "url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-      "primary_url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-      "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "a29948c1ab740720959eb6d3dacc59f8acd6e192",
-          "title": "penso 为 sheprd-labs/sheprd 做出了贡献 / penso contributed to sheprd-labs/sheprd",
-          "url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:59:27Z"
-        },
-        {
-          "id": "451a25bed788fe6eb23fb8bc4a14e4c9d4977b38",
-          "title": "penso commented on pull request sheprd-labs/sheprd#1430",
-          "url": "https://github.com/sheprd-labs/sheprd/pull/1430",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:15:51Z"
-        },
-        {
-          "id": "1b823b15adf0f788a3251c412875a514e08dc74a",
-          "title": "penso commented on pull request sheprd-labs/sheprd#1477",
-          "url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T23:37:10Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似"
-      ],
-      "items": [
-        {
-          "id": "a29948c1ab740720959eb6d3dacc59f8acd6e192",
-          "title": "penso 为 sheprd-labs/sheprd 做出了贡献 / penso contributed to sheprd-labs/sheprd",
-          "url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:59:27Z"
-        },
-        {
-          "id": "451a25bed788fe6eb23fb8bc4a14e4c9d4977b38",
-          "title": "penso commented on pull request sheprd-labs/sheprd#1430",
-          "url": "https://github.com/sheprd-labs/sheprd/pull/1430",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-21T05:15:51Z"
-        },
-        {
-          "id": "1b823b15adf0f788a3251c412875a514e08dc74a",
-          "title": "penso commented on pull request sheprd-labs/sheprd#1477",
-          "url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T23:37:10Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5769,
-      "importance": 0.5769,
-      "importance_score": 0.5769,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.6294,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-20T23:37:10Z",
-      "latest_at": "2026-11-21T05:59:27Z",
-      "primary_item": {
-        "id": "a29948c1ab740720959eb6d3dacc59f8acd6e192",
-        "title": "penso 为 sheprd-labs/sheprd 做出了贡献 / penso contributed to sheprd-labs/sheprd",
-        "url": "https://github.com/sheprd-labs/sheprd/pull/1477",
-        "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+        "id": "dbde3884a6fae6d9076d7946d28450529d23a240",
+        "title": "对 Anthropic 在格密码学方面的发现的初步评估 / Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+        "url": "https://lobste.rs/c/tkgkbv",
+        "source": "Comments",
         "source_name": "OPML RSS"
       }
     },
     {
       "story_id": "story_774f7412d1a3",
-      "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
-      "url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ",
-      "primary_url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ",
-      "source": "All-In Podcast|经济、科技、政治、社会和扑克|by Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg",
+      "title": "Anthropic刚刚发布了今年最可怕的公告 / Anthropic just made the scariest announcement of the year",
+      "url": "https://www.youtube.com/watch?v=g54RLwDZhJs",
+      "primary_url": "https://www.youtube.com/watch?v=g54RLwDZhJs",
+      "source": "AlexFinn | AI测评",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "23efa6d4da280c59dd80d277e16e244119bdffba",
-          "title": "Watch My AI Software Factory Ship Your Ideas LIVE",
-          "url": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T23:08:43Z"
-        },
-        {
-          "id": "886c3809de6da4c3c3803c7657e664f02ae567bb",
-          "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
-          "url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ",
-          "source": "All-In Podcast|经济、科技、政治、社会和扑克|by Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T22:28:55Z"
-        },
-        {
-          "id": "cf86358b95f222dc143f0079122982603e7755c3",
-          "title": "Google Gemini Neon is the best AI model ever",
-          "url": "https://www.youtube.com/watch?v=QmOVQ-xOwXw",
+          "id": "a0245936538d0dfc3a4e0d9b29ee007712363ec6",
+          "title": "Anthropic刚刚发布了今年最可怕的公告 / Anthropic just made the scariest announcement of the year",
+          "url": "https://www.youtube.com/watch?v=g54RLwDZhJs",
           "source": "AlexFinn | AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-20T20:38:24Z"
+          "published_at": "2026-12-01T04:23:03Z"
         },
         {
-          "id": "e4fbf253f502488ec39a80ec785c1262c5e0e84e",
-          "title": "Google Antigravity and Gemini 4: Creating an interactive MIDI mapped 3D world",
-          "url": "https://www.youtube.com/watch?v=WN-JK-hMAyg",
-          "source": "RSS",
+          "id": "0932d60debb68105c66cf1a133132438d6a0a44b",
+          "title": "Google Antigravity is the most important AI tool to learn right now",
+          "url": "https://www.youtube.com/watch?v=KwJ4LEbfRgg",
+          "source": "AlexFinn | AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-20T20:00:04Z"
+          "published_at": "2026-11-30T22:48:40Z"
         },
         {
-          "id": "11fb0d56e22c695efe47613be2863627fb529650",
-          "title": "Why AI Has DHH Working 16-Hour Days",
-          "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
-          "source": "a16z|Andreessen Horowitz|美国私人风险投资公司",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T15:39:04Z"
-        },
-        {
-          "id": "f8b4fcb5715e5b8c9e2ea5ac0687d3aaa50e2651",
-          "title": "The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)",
-          "url": "https://www.youtube.com/watch?v=k87Iqft91j8",
+          "id": "d811fdd89207c9574e6f85b75b67f1f33694ebc9",
+          "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
+          "url": "https://www.youtube.com/watch?v=I2uKGtp57r8",
           "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-20T15:14:53Z"
+          "published_at": "2026-11-30T16:34:02Z"
+        },
+        {
+          "id": "950aa20774c9d65777f0f6a3062fc002b40b8b22",
+          "title": "Google Antigravity Guide: Stop Using 4x Quota",
+          "url": "https://www.youtube.com/watch?v=K5s5IoJxm40",
+          "source": "Mervin Praison | 国外AI测评",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T16:10:51Z"
+        },
+        {
+          "id": "df3998c222d77bd28fc5e8f619e607030ac46980",
+          "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+          "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
+          "source": "a16z|Andreessen Horowitz|美国私人风险投资公司",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T15:30:00Z"
+        },
+        {
+          "id": "b52c76484d03832cd90e2079d639d422f1d70186",
+          "title": "網紅已死？普通人在 AI 時代的職業策略｜超級個體的三個迷思",
+          "url": "https://www.youtube.com/watch?v=oGWZJkridsk",
+          "source": "RSS",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T07:51:43Z"
         }
       ],
       "source_count": 6,
       "source_names": [
         "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
         "AlexFinn | AI测评",
-        "All-In Podcast|经济、科技、政治、社会和扑克|by Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg",
+        "Mervin Praison | 国外AI测评",
         "RSS",
         "a16z|Andreessen Horowitz|美国私人风险投资公司"
       ],
       "items": [
         {
-          "id": "23efa6d4da280c59dd80d277e16e244119bdffba",
-          "title": "Watch My AI Software Factory Ship Your Ideas LIVE",
-          "url": "https://www.youtube.com/watch?v=IsWEWB-Ownk",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T23:08:43Z"
-        },
-        {
-          "id": "886c3809de6da4c3c3803c7657e664f02ae567bb",
-          "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
-          "url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ",
-          "source": "All-In Podcast|经济、科技、政治、社会和扑克|by Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T22:28:55Z"
-        },
-        {
-          "id": "cf86358b95f222dc143f0079122982603e7755c3",
-          "title": "Google Gemini Neon is the best AI model ever",
-          "url": "https://www.youtube.com/watch?v=QmOVQ-xOwXw",
+          "id": "a0245936538d0dfc3a4e0d9b29ee007712363ec6",
+          "title": "Anthropic刚刚发布了今年最可怕的公告 / Anthropic just made the scariest announcement of the year",
+          "url": "https://www.youtube.com/watch?v=g54RLwDZhJs",
           "source": "AlexFinn | AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-20T20:38:24Z"
+          "published_at": "2026-12-01T04:23:03Z"
         },
         {
-          "id": "e4fbf253f502488ec39a80ec785c1262c5e0e84e",
-          "title": "Google Antigravity and Gemini 4: Creating an interactive MIDI mapped 3D world",
-          "url": "https://www.youtube.com/watch?v=WN-JK-hMAyg",
-          "source": "RSS",
+          "id": "0932d60debb68105c66cf1a133132438d6a0a44b",
+          "title": "Google Antigravity is the most important AI tool to learn right now",
+          "url": "https://www.youtube.com/watch?v=KwJ4LEbfRgg",
+          "source": "AlexFinn | AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-20T20:00:04Z"
+          "published_at": "2026-11-30T22:48:40Z"
         },
         {
-          "id": "11fb0d56e22c695efe47613be2863627fb529650",
-          "title": "Why AI Has DHH Working 16-Hour Days",
-          "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
-          "source": "a16z|Andreessen Horowitz|美国私人风险投资公司",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-11-20T15:39:04Z"
-        },
-        {
-          "id": "f8b4fcb5715e5b8c9e2ea5ac0687d3aaa50e2651",
-          "title": "The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)",
-          "url": "https://www.youtube.com/watch?v=k87Iqft91j8",
+          "id": "d811fdd89207c9574e6f85b75b67f1f33694ebc9",
+          "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
+          "url": "https://www.youtube.com/watch?v=I2uKGtp57r8",
           "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-20T15:14:53Z"
+          "published_at": "2026-11-30T16:34:02Z"
+        },
+        {
+          "id": "950aa20774c9d65777f0f6a3062fc002b40b8b22",
+          "title": "Google Antigravity Guide: Stop Using 4x Quota",
+          "url": "https://www.youtube.com/watch?v=K5s5IoJxm40",
+          "source": "Mervin Praison | 国外AI测评",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T16:10:51Z"
+        },
+        {
+          "id": "df3998c222d77bd28fc5e8f619e607030ac46980",
+          "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+          "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
+          "source": "a16z|Andreessen Horowitz|美国私人风险投资公司",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T15:30:00Z"
+        },
+        {
+          "id": "b52c76484d03832cd90e2079d639d422f1d70186",
+          "title": "網紅已死？普通人在 AI 時代的職業策略｜超級個體的三個迷思",
+          "url": "https://www.youtube.com/watch?v=oGWZJkridsk",
+          "source": "RSS",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T07:51:43Z"
         }
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.5763,
-      "importance": 0.5763,
-      "importance_score": 0.5763,
+      "score": 0.6937,
+      "importance": 0.6937,
+      "importance_score": 0.6937,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.3166,
+        "recency": 0.9034,
         "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-20T15:14:53Z",
-      "latest_at": "2026-11-20T23:08:43Z",
+      "earliest_at": "2026-11-30T07:51:43Z",
+      "latest_at": "2026-12-01T04:23:03Z",
       "primary_item": {
-        "id": "886c3809de6da4c3c3803c7657e664f02ae567bb",
-        "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
-        "url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ",
-        "source": "All-In Podcast|经济、科技、政治、社会和扑克|by Chamath Palihapitiya, Jason Calacanis, David Sacks & David Friedberg",
+        "id": "a0245936538d0dfc3a4e0d9b29ee007712363ec6",
+        "title": "Anthropic刚刚发布了今年最可怕的公告 / Anthropic just made the scariest announcement of the year",
+        "url": "https://www.youtube.com/watch?v=g54RLwDZhJs",
+        "source": "AlexFinn | AI测评",
         "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_5efd9e41fba5",
+      "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
+      "url": "https://www.aibase.com/news/32616",
+      "primary_url": "https://www.aibase.com/news/32616",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6f210230a7e846a69a30f569d60d1b72f2b20966",
+          "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
+          "url": "https://www.aibase.com/news/32616",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "6818f99d104a681d66017e806c85c93b81c01400",
+          "title": "谷歌撤回争议 AI 训练政策，将搜索历史与模型训练数据解绑",
+          "url": "https://www.aibase.com/zh/news/32616",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "6f210230a7e846a69a30f569d60d1b72f2b20966",
+          "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
+          "url": "https://www.aibase.com/news/32616",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-01T06:42:12.294896Z"
+        },
+        {
+          "id": "6818f99d104a681d66017e806c85c93b81c01400",
+          "title": "谷歌撤回争议 AI 训练政策，将搜索历史与模型训练数据解绑",
+          "url": "https://www.aibase.com/zh/news/32616",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-01T06:42:12.294896Z",
+      "latest_at": "2026-12-01T06:42:12.294896Z",
+      "primary_item": {
+        "id": "6f210230a7e846a69a30f569d60d1b72f2b20966",
+        "title": "谷歌撤回争议AI训练政策，将搜索历史与模型训练数据解绑",
+        "url": "https://www.aibase.com/news/32616",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_39c5aa0c0843",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "primary_url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T13:56:10Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T13:56:10Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7453,
+      "importance": 0.7453,
+      "importance_score": 0.7453,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.3014,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-11-30T13:56:10Z",
+      "latest_at": "2026-11-30T13:56:10Z",
+      "primary_item": {
+        "id": "7b17c17fca8b3ecbe60295f78306effa51b5a052",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_a87e7ebc2e43",
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "primary_url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
+          "title": "GitHub Code Quality enablement and disablement fixes",
+          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:41:45Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
+          "title": "GitHub Code Quality enablement and disablement fixes",
+          "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-30T19:41:45Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7693,
+      "importance": 0.7693,
+      "importance_score": 0.7693,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.5414,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T19:41:45Z",
+      "latest_at": "2026-11-30T19:41:45Z",
+      "primary_item": {
+        "id": "26a967519707cddc7cc66a032d8b17a7d54e0f56",
+        "title": "GitHub Code Quality enablement and disablement fixes",
+        "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
       }
     }
   ]
