@@ -1,127 +1,385 @@
 {
-  "generated_at": "2026-12-05T13:06:39.213933Z",
+  "generated_at": "2026-12-05T21:25:55.540954Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_f0140765b546",
-      "title": "Copilot usage metrics API adds user pull request activity",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_835410d1c4c3",
+      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Buzzing|国外社交媒体热榜",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:38:42Z"
+          "id": "23238d1e2b9cbbe76a2888069c788c286f8d0f4f",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Buzzing|国外社交媒体热榜",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:13:44.294000Z"
+        },
+        {
+          "id": "2aae9ebfa19ba15e6d5175542a0ba67180c27cca",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "RSS 2.0 - Newest Items",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:07:17Z"
+        },
+        {
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "5977e30b1144581e078d6d0c84c66a8f88b59952",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T17:24:50Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 5,
       "source_names": [
-        "GitHub Changelog"
+        "Buzzing|国外社交媒体热榜",
+        "Hacker News · 24h最热",
+        "RSS 2.0 - Newest Items",
+        "Readhub · AI",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:38:42Z"
+          "id": "23238d1e2b9cbbe76a2888069c788c286f8d0f4f",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Buzzing|国外社交媒体热榜",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:13:44.294000Z"
+        },
+        {
+          "id": "2aae9ebfa19ba15e6d5175542a0ba67180c27cca",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "RSS 2.0 - Newest Items",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:07:17Z"
+        },
+        {
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "5977e30b1144581e078d6d0c84c66a8f88b59952",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T17:24:50Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7525,
-      "importance": 0.7525,
-      "importance_score": 0.7525,
-      "importance_label": "官方更新",
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.715,
+      "importance": 0.715,
+      "importance_score": 0.715,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.3973,
-        "story_heat": 0.0
+        "source_tier": 0.5,
+        "ai_relevance": 0.75,
+        "recency": 0.9499,
+        "story_heat": 1.0
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T22:38:42Z",
-      "latest_at": "2026-12-04T22:38:42Z",
+      "earliest_at": "2026-12-05T17:22:31Z",
+      "latest_at": "2026-12-05T21:25:55.540954Z",
       "primary_item": {
-        "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-        "title": "Copilot usage metrics API adds user pull request activity",
-        "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "23238d1e2b9cbbe76a2888069c788c286f8d0f4f",
+        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Buzzing|国外社交媒体热榜",
+        "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_f86a50bd121f",
-      "title": "Billing contact email verification is now available",
-      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_c56b58e9d916",
+      "title": "第2329期 - 2026-12-06 04:02",
+      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0402",
+      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0402",
+      "source": "大黑AI速报",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "Billing contact email verification is now available",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T23:13:59Z"
+          "id": "905283e4ebd3ef66b929dd6685d42b3153fd53f6",
+          "title": "第2329期 - 2026-12-06 04:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0402",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:02:30Z"
+        },
+        {
+          "id": "075e98c8778a6ad5ef3a0d9a897014aa2dbd4883",
+          "title": "第2328期 - 2026-12-06 00:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0001",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T16:01:46Z"
+        },
+        {
+          "id": "c1e35b2241f53fc2ec064b7ad0cfc07c0842e48a",
+          "title": "第2327期 - 2026-12-05 20:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:02:18Z"
+        },
+        {
+          "id": "5ec1ce3695dfb0c45905dfcdc2e4d37e80122b36",
+          "title": "第2326期 - 2026-12-05 16:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1601",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T08:01:21Z"
+        },
+        {
+          "id": "6e20d764fc5d8ddc21cf42e4e06c2e59a70d1ad7",
+          "title": "第2325期 - 2026-12-05 12:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1202",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T04:02:07Z"
+        },
+        {
+          "id": "bc05dcd58c7510f92bd893436362657f0e237a73",
+          "title": "第2324期 - 2026-12-05 08:04",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0804",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T00:04:18Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 6,
       "source_names": [
-        "GitHub Changelog"
+        "大黑AI速报"
       ],
       "items": [
         {
-          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "Billing contact email verification is now available",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T23:13:59Z"
+          "id": "905283e4ebd3ef66b929dd6685d42b3153fd53f6",
+          "title": "第2329期 - 2026-12-06 04:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0402",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:02:30Z"
+        },
+        {
+          "id": "075e98c8778a6ad5ef3a0d9a897014aa2dbd4883",
+          "title": "第2328期 - 2026-12-06 00:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0001",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T16:01:46Z"
+        },
+        {
+          "id": "c1e35b2241f53fc2ec064b7ad0cfc07c0842e48a",
+          "title": "第2327期 - 2026-12-05 20:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:02:18Z"
+        },
+        {
+          "id": "5ec1ce3695dfb0c45905dfcdc2e4d37e80122b36",
+          "title": "第2326期 - 2026-12-05 16:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1601",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T08:01:21Z"
+        },
+        {
+          "id": "6e20d764fc5d8ddc21cf42e4e06c2e59a70d1ad7",
+          "title": "第2325期 - 2026-12-05 12:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1202",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T04:02:07Z"
+        },
+        {
+          "id": "bc05dcd58c7510f92bd893436362657f0e237a73",
+          "title": "第2324期 - 2026-12-05 08:04",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0804",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T00:04:18Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7454,
-      "importance": 0.7454,
-      "importance_score": 0.7454,
-      "importance_label": "官方更新",
+      "item_count": 6,
+      "duplicate_count": 6,
+      "score": 0.6894,
+      "importance": 0.6894,
+      "importance_score": 0.6894,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.4218,
-        "story_heat": 0.0
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9421,
+        "story_heat": 1.0
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T23:13:59Z",
-      "latest_at": "2026-12-04T23:13:59Z",
+      "earliest_at": "2026-12-05T00:04:18Z",
+      "latest_at": "2026-12-05T20:02:30Z",
       "primary_item": {
-        "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-        "title": "Billing contact email verification is now available",
-        "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "905283e4ebd3ef66b929dd6685d42b3153fd53f6",
+        "title": "第2329期 - 2026-12-06 04:02",
+        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-06_0402",
+        "source": "大黑AI速报",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_59b729f4a9be",
+      "title": "无声的愤怒 / 平安夜 (2023) BDRip [H.265/1080p] [10 位] [手工 AI] [白金] / Немая ярость / Silent Night (2023) BDRip [H.265/1080p] [10-bit] [handmade AI] [Platinum]",
+      "url": "https://nnmclub.to/forum/viewtopic.php?t=1903355",
+      "primary_url": "https://nnmclub.to/forum/viewtopic.php?t=1903355",
+      "source": "NNM-Club 俄罗斯分享软件等",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "721810375cad23d947985a0246dbbb9e7b133fbd",
+          "title": "无声的愤怒 / 平安夜 (2023) BDRip [H.265/1080p] [10 位] [手工 AI] [白金] / Немая ярость / Silent Night (2023) BDRip [H.265/1080p] [10-bit] [handmade AI] [Platinum]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903355",
+          "source": "NNM-Club 俄罗斯分享软件等",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T21:29:47Z"
+        },
+        {
+          "id": "62062eca8d651025d25c2c91d3322115d2edd55e",
+          "title": "发现：流言终结者 / 流言终结者 (2003-2018) SATRip [H.264/1080p]（第 1-5 季，第 1-107 集，共 107 集）[手工制作的高档 AI] [白金] / Discovery: Разрушители мифов / MythBusters (2003-2018) SATRip [H.264/1080p] (сезоны 1-5, серии 1-107 из 107) [handmade Upscale AI] [Platinum]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1882790",
+          "source": "NNM-Club 俄罗斯分享软件等",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:22:16Z"
+        },
+        {
+          "id": "ae566e9fec8d375b8a46103246c60d424c7b9312",
+          "title": "德沃伊尼克 / 任务 (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10 位] [手工制作的高档 AI] [金奖] / Двойник / The Assignment (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
+          "source": "NNM-Club 俄罗斯分享软件等",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:20:56Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "NNM-Club 俄罗斯分享软件等"
+      ],
+      "items": [
+        {
+          "id": "721810375cad23d947985a0246dbbb9e7b133fbd",
+          "title": "无声的愤怒 / 平安夜 (2023) BDRip [H.265/1080p] [10 位] [手工 AI] [白金] / Немая ярость / Silent Night (2023) BDRip [H.265/1080p] [10-bit] [handmade AI] [Platinum]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903355",
+          "source": "NNM-Club 俄罗斯分享软件等",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T21:29:47Z"
+        },
+        {
+          "id": "62062eca8d651025d25c2c91d3322115d2edd55e",
+          "title": "发现：流言终结者 / 流言终结者 (2003-2018) SATRip [H.264/1080p]（第 1-5 季，第 1-107 集，共 107 集）[手工制作的高档 AI] [白金] / Discovery: Разрушители мифов / MythBusters (2003-2018) SATRip [H.264/1080p] (сезоны 1-5, серии 1-107 из 107) [handmade Upscale AI] [Platinum]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1882790",
+          "source": "NNM-Club 俄罗斯分享软件等",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:22:16Z"
+        },
+        {
+          "id": "ae566e9fec8d375b8a46103246c60d424c7b9312",
+          "title": "德沃伊尼克 / 任务 (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10 位] [手工制作的高档 AI] [金奖] / Двойник / The Assignment (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
+          "source": "NNM-Club 俄罗斯分享软件等",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:20:56Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.66,
+      "importance": 0.66,
+      "importance_score": 0.66,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.7,
+        "recency": 1.0,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T20:20:56Z",
+      "latest_at": "2026-12-05T21:29:47Z",
+      "primary_item": {
+        "id": "721810375cad23d947985a0246dbbb9e7b133fbd",
+        "title": "无声的愤怒 / 平安夜 (2023) BDRip [H.265/1080p] [10 位] [手工 AI] [白金] / Немая ярость / Silent Night (2023) BDRip [H.265/1080p] [10-bit] [handmade AI] [Platinum]",
+        "url": "https://nnmclub.to/forum/viewtopic.php?t=1903355",
+        "source": "NNM-Club 俄罗斯分享软件等",
+        "source_name": "OPML RSS"
       }
     },
     {
@@ -178,14 +436,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7138,
-      "importance": 0.7138,
-      "importance_score": 0.7138,
+      "score": 0.6444,
+      "importance": 0.6444,
+      "importance_score": 0.6444,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.3839,
+        "recency": 0.0372,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -204,645 +462,529 @@
       }
     },
     {
-      "story_id": "story_c56b58e9d916",
-      "title": "第2327期 - 2026-12-05 20:02",
-      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
-      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
-      "source": "大黑AI速报",
+      "story_id": "story_48a9281e91e9",
+      "title": "steipete 对 CodexBar 中的一个问题发表了评论 / steipete commented on an issue in CodexBar",
+      "url": "https://github.com/steipete/CodexBar/issues/5268",
+      "primary_url": "https://github.com/steipete/CodexBar/issues/5268",
+      "source": "Peter Steinberger",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "c1e35b2241f53fc2ec064b7ad0cfc07c0842e48a",
-          "title": "第2327期 - 2026-12-05 20:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
-          "source": "大黑AI速报",
+          "id": "46e00d64d57e6d29903e13f14aa4008b6f5eee77",
+          "title": "steipete 对 CodexBar 中的一个问题发表了评论 / steipete commented on an issue in CodexBar",
+          "url": "https://github.com/steipete/CodexBar/issues/5268",
+          "source": "Peter Steinberger",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:02:18Z"
+          "published_at": "2026-12-05T21:24:41Z"
         },
         {
-          "id": "5ec1ce3695dfb0c45905dfcdc2e4d37e80122b36",
-          "title": "第2326期 - 2026-12-05 16:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1601",
-          "source": "大黑AI速报",
+          "id": "5cbe015ad05ce57647ec8c5c36b6d63f5dae83db",
+          "title": "steipete 在 CodexBar 中关闭了该问题 / steipete closed an issue in CodexBar",
+          "url": "https://github.com/steipete/CodexBar/issues/5242",
+          "source": "Peter Steinberger",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T08:01:21Z"
-        },
-        {
-          "id": "6e20d764fc5d8ddc21cf42e4e06c2e59a70d1ad7",
-          "title": "第2325期 - 2026-12-05 12:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1202",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T04:02:07Z"
-        },
-        {
-          "id": "bc05dcd58c7510f92bd893436362657f0e237a73",
-          "title": "第2324期 - 2026-12-05 08:04",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0804",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T00:04:18Z"
-        },
-        {
-          "id": "d0ad862cd83a789798a6ffbbaca626c0f1f6ed0b",
-          "title": "第2323期 - 2026-12-05 04:03",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0403",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T20:03:18Z"
-        },
-        {
-          "id": "6bc42cc3d98d80d57a5afbd2f117472415d9e367",
-          "title": "第2322期 - 2026-12-05 00:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0002",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T16:02:50Z"
+          "published_at": "2026-12-05T21:22:31Z"
         }
       ],
-      "source_count": 6,
+      "source_count": 2,
       "source_names": [
-        "大黑AI速报"
+        "Peter Steinberger"
       ],
       "items": [
         {
-          "id": "c1e35b2241f53fc2ec064b7ad0cfc07c0842e48a",
-          "title": "第2327期 - 2026-12-05 20:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
-          "source": "大黑AI速报",
+          "id": "46e00d64d57e6d29903e13f14aa4008b6f5eee77",
+          "title": "steipete 对 CodexBar 中的一个问题发表了评论 / steipete commented on an issue in CodexBar",
+          "url": "https://github.com/steipete/CodexBar/issues/5268",
+          "source": "Peter Steinberger",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:02:18Z"
+          "published_at": "2026-12-05T21:24:41Z"
         },
         {
-          "id": "5ec1ce3695dfb0c45905dfcdc2e4d37e80122b36",
-          "title": "第2326期 - 2026-12-05 16:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1601",
-          "source": "大黑AI速报",
+          "id": "5cbe015ad05ce57647ec8c5c36b6d63f5dae83db",
+          "title": "steipete 在 CodexBar 中关闭了该问题 / steipete closed an issue in CodexBar",
+          "url": "https://github.com/steipete/CodexBar/issues/5242",
+          "source": "Peter Steinberger",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T08:01:21Z"
-        },
-        {
-          "id": "6e20d764fc5d8ddc21cf42e4e06c2e59a70d1ad7",
-          "title": "第2325期 - 2026-12-05 12:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_1202",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T04:02:07Z"
-        },
-        {
-          "id": "bc05dcd58c7510f92bd893436362657f0e237a73",
-          "title": "第2324期 - 2026-12-05 08:04",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0804",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T00:04:18Z"
-        },
-        {
-          "id": "d0ad862cd83a789798a6ffbbaca626c0f1f6ed0b",
-          "title": "第2323期 - 2026-12-05 04:03",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0403",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T20:03:18Z"
-        },
-        {
-          "id": "6bc42cc3d98d80d57a5afbd2f117472415d9e367",
-          "title": "第2322期 - 2026-12-05 00:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_0002",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T16:02:50Z"
+          "published_at": "2026-12-05T21:22:31Z"
         }
       ],
-      "item_count": 6,
-      "duplicate_count": 6,
-      "score": 0.6921,
-      "importance": 0.6921,
-      "importance_score": 0.6921,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6378,
+      "importance": 0.6378,
+      "importance_score": 0.6378,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9553,
-        "story_heat": 1.0
+        "ai_relevance": 0.71,
+        "recency": 0.9991,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T16:02:50Z",
-      "latest_at": "2026-12-05T12:02:18Z",
+      "earliest_at": "2026-12-05T21:22:31Z",
+      "latest_at": "2026-12-05T21:24:41Z",
       "primary_item": {
-        "id": "c1e35b2241f53fc2ec064b7ad0cfc07c0842e48a",
-        "title": "第2327期 - 2026-12-05 20:02",
-        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-05_2002",
-        "source": "大黑AI速报",
+        "id": "46e00d64d57e6d29903e13f14aa4008b6f5eee77",
+        "title": "steipete 对 CodexBar 中的一个问题发表了评论 / steipete commented on an issue in CodexBar",
+        "url": "https://github.com/steipete/CodexBar/issues/5268",
+        "source": "Peter Steinberger",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_52b16148054e",
-      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-          "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:59:55Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-          "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:59:55Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7434,
-      "importance": 0.7434,
-      "importance_score": 0.7434,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.412,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T22:59:55Z",
-      "latest_at": "2026-12-04T22:59:55Z",
-      "primary_item": {
-        "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-        "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_59b729f4a9be",
-      "title": "德沃伊尼克 / 任务 (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10 位] [手工制作的高档 AI] [金奖] / Двойник / The Assignment (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
-      "url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
-      "primary_url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
-      "source": "NNM-Club 俄罗斯分享软件等",
+      "story_id": "story_53db8631f680",
+      "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划 / OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "primary_url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "source": "FT 英文",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "ae566e9fec8d375b8a46103246c60d424c7b9312",
-          "title": "德沃伊尼克 / 任务 (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10 位] [手工制作的高档 AI] [金奖] / Двойник / The Assignment (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "3519e3fd38a9869a0d2417e1500f71104fc6d0f9",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划 / OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "FT 英文",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:27:39Z"
+          "published_at": "2026-12-05T19:33:59Z"
         },
         {
-          "id": "171cffb84b97912c6fbadadb2b05e4247a809c8a",
-          "title": "Любовь и мафия / Sugartime (1995) DVDRip [AV1/1080p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903097",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "d15a379d0971b6c14a0e80609065362824440448",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T19:57:37.285000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "FT 英文",
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "3519e3fd38a9869a0d2417e1500f71104fc6d0f9",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划 / OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "FT 英文",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-04T17:19:29Z"
+          "published_at": "2026-12-05T19:33:59Z"
         },
         {
-          "id": "a03337a6d539a328b01efd037dc7103c2288bc8f",
-          "title": "Больница на окраине города / Nemocnice na kraji mesta (1977-2008) DVDRip, WEBRip, HDTVRip [H.265/2160p] [4K, SDR, 8-bit] (сезон 1-3, серии 1-46 из 46) [handmade Upscale AI] Zerzia [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1768698",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "d15a379d0971b6c14a0e80609065362824440448",
+          "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划",
+          "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T19:57:37.285000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6345,
+      "importance": 0.6345,
+      "importance_score": 0.6345,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.75,
+        "recency": 0.9223,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T19:33:59Z",
+      "latest_at": "2026-12-05T19:57:37.285000Z",
+      "primary_item": {
+        "id": "3519e3fd38a9869a0d2417e1500f71104fc6d0f9",
+        "title": "OpenAI 和 Anthropic 加快推进加密系统全面升级计划 / OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+        "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+        "source": "FT 英文",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_b17fba5e36ff",
+      "title": "老普林尼乌斯推V3R1T4S / elder-plinius pushed V3R1T4S",
+      "url": "https://github.com/elder-plinius/V3R1T4S/compare/7d69d50b3a...537c084be7",
+      "primary_url": "https://github.com/elder-plinius/V3R1T4S/compare/7d69d50b3a...537c084be7",
+      "source": "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "cdb704d264b2a1c34fe9dcbc8a025ca0f48de9b5",
+          "title": "老普林尼乌斯推V3R1T4S / elder-plinius pushed V3R1T4S",
+          "url": "https://github.com/elder-plinius/V3R1T4S/compare/7d69d50b3a...537c084be7",
+          "source": "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-04T17:15:38Z"
+          "published_at": "2026-12-05T19:18:30Z"
         },
         {
-          "id": "02b0de2b6914cd49520b9f5d868151266ff59f78",
-          "title": "药房值班 / Farmacia de Guardia (1991-1995) SATRip [H.264/1080p] (第 1-3 季，第 1-117 集，共 117 集) Studio Double [手工制作的高档 AI] [白金] / Дежурная аптека / Farmacia de Guardia (1991-1995) SATRip [H.264/1080p] (сезон 1-3, серии 1-117 из 117) Студия Дубль [handmade Upscale AI] [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1887679",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "c19f89d95f9198ddcb303adf76701913778bf9d5",
+          "title": "老普林尼乌斯推V3R1T4S / elder-plinius pushed V3R1T4S",
+          "url": "https://github.com/elder-plinius/V3R1T4S/compare/2a3c396448...a5d346b76b",
+          "source": "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-04T13:20:20Z"
+          "published_at": "2026-12-05T16:08:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试"
+      ],
+      "items": [
+        {
+          "id": "cdb704d264b2a1c34fe9dcbc8a025ca0f48de9b5",
+          "title": "老普林尼乌斯推V3R1T4S / elder-plinius pushed V3R1T4S",
+          "url": "https://github.com/elder-plinius/V3R1T4S/compare/7d69d50b3a...537c084be7",
+          "source": "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T19:18:30Z"
+        },
+        {
+          "id": "c19f89d95f9198ddcb303adf76701913778bf9d5",
+          "title": "老普林尼乌斯推V3R1T4S / elder-plinius pushed V3R1T4S",
+          "url": "https://github.com/elder-plinius/V3R1T4S/compare/2a3c396448...a5d346b76b",
+          "source": "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T16:08:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6323,
+      "importance": 0.6323,
+      "importance_score": 0.6323,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.75,
+        "recency": 0.9115,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T16:08:56Z",
+      "latest_at": "2026-12-05T19:18:30Z",
+      "primary_item": {
+        "id": "cdb704d264b2a1c34fe9dcbc8a025ca0f48de9b5",
+        "title": "老普林尼乌斯推V3R1T4S / elder-plinius pushed V3R1T4S",
+        "url": "https://github.com/elder-plinius/V3R1T4S/compare/7d69d50b3a...537c084be7",
+        "source": "elder-plinius/Pliny the Prompter|知名 AI 安全研究者|pliny.gg|大模型越狱、提示词工程、AI 透明度与红队测试",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_cb49599c0515",
+      "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+      "url": "https://github.com/teng-lin/patina-iptv/compare/6a8aaa9b0e...368bed55be",
+      "primary_url": "https://github.com/teng-lin/patina-iptv/compare/6a8aaa9b0e...368bed55be",
+      "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "e8d59bc52f0c390fc77c04f87acb32812e7ffab4",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/6a8aaa9b0e...368bed55be",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:42:15Z"
+        },
+        {
+          "id": "2846d604f6a88d108e776f429d1c572b78d7c8e1",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/41f9ba7b3c...0c653ffbdb",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T14:02:29Z"
+        },
+        {
+          "id": "dc66a941c32802252d3b57bc7e69e675564beff2",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/d6fe1dd225...0acbc72556",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:41:38Z"
+        },
+        {
+          "id": "4967e562624886ba93ac2a6dc8f4c99697ba05b7",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/e7de9e9911...d6fe1dd225",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T10:44:19Z"
         }
       ],
       "source_count": 4,
       "source_names": [
-        "NNM-Club 俄罗斯分享软件等"
+        "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]"
       ],
       "items": [
         {
-          "id": "ae566e9fec8d375b8a46103246c60d424c7b9312",
-          "title": "德沃伊尼克 / 任务 (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10 位] [手工制作的高档 AI] [金奖] / Двойник / The Assignment (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "e8d59bc52f0c390fc77c04f87acb32812e7ffab4",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/6a8aaa9b0e...368bed55be",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:27:39Z"
+          "published_at": "2026-12-05T15:42:15Z"
         },
         {
-          "id": "171cffb84b97912c6fbadadb2b05e4247a809c8a",
-          "title": "Любовь и мафия / Sugartime (1995) DVDRip [AV1/1080p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1903097",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "2846d604f6a88d108e776f429d1c572b78d7c8e1",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/41f9ba7b3c...0c653ffbdb",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-04T17:19:29Z"
+          "published_at": "2026-12-05T14:02:29Z"
         },
         {
-          "id": "a03337a6d539a328b01efd037dc7103c2288bc8f",
-          "title": "Больница на окраине города / Nemocnice na kraji mesta (1977-2008) DVDRip, WEBRip, HDTVRip [H.265/2160p] [4K, SDR, 8-bit] (сезон 1-3, серии 1-46 из 46) [handmade Upscale AI] Zerzia [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1768698",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "dc66a941c32802252d3b57bc7e69e675564beff2",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/d6fe1dd225...0acbc72556",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-04T17:15:38Z"
+          "published_at": "2026-12-05T12:41:38Z"
         },
         {
-          "id": "02b0de2b6914cd49520b9f5d868151266ff59f78",
-          "title": "药房值班 / Farmacia de Guardia (1991-1995) SATRip [H.264/1080p] (第 1-3 季，第 1-117 集，共 117 集) Studio Double [手工制作的高档 AI] [白金] / Дежурная аптека / Farmacia de Guardia (1991-1995) SATRip [H.264/1080p] (сезон 1-3, серии 1-117 из 117) Студия Дубль [handmade Upscale AI] [Platinum]",
-          "url": "https://nnmclub.to/forum/viewtopic.php?t=1887679",
-          "source": "NNM-Club 俄罗斯分享软件等",
+          "id": "4967e562624886ba93ac2a6dc8f4c99697ba05b7",
+          "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/compare/e7de9e9911...d6fe1dd225",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-04T13:20:20Z"
+          "published_at": "2026-12-05T10:44:19Z"
         }
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6796,
-      "importance": 0.6796,
-      "importance_score": 0.6796,
+      "score": 0.6283,
+      "importance": 0.6283,
+      "importance_score": 0.6283,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.9729,
+        "ai_relevance": 0.67,
+        "recency": 0.7613,
         "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:20:20Z",
-      "latest_at": "2026-12-05T12:27:39Z",
+      "earliest_at": "2026-12-05T10:44:19Z",
+      "latest_at": "2026-12-05T15:42:15Z",
       "primary_item": {
-        "id": "ae566e9fec8d375b8a46103246c60d424c7b9312",
-        "title": "德沃伊尼克 / 任务 (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10 位] [手工制作的高档 AI] [金奖] / Двойник / The Assignment (1997) WEB-DLRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Gold]",
-        "url": "https://nnmclub.to/forum/viewtopic.php?t=1903256",
-        "source": "NNM-Club 俄罗斯分享软件等",
+        "id": "e8d59bc52f0c390fc77c04f87acb32812e7ffab4",
+        "title": "腾林推patina-iptv / teng-lin pushed patina-iptv",
+        "url": "https://github.com/teng-lin/patina-iptv/compare/6a8aaa9b0e...368bed55be",
+        "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_9d249009f4cc",
-      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_7f2bab5847e1",
+      "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+      "url": "https://github.com/sheprd-labs/sheprd/pull/1941",
+      "primary_url": "https://github.com/sheprd-labs/sheprd/pull/1941",
+      "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7379,
-      "importance": 0.7379,
-      "importance_score": 0.7379,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.3244,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T20:53:47Z",
-      "latest_at": "2026-12-04T20:53:47Z",
-      "primary_item": {
-        "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_774f7412d1a3",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
-      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-      "primary_url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-      "source": "Follow Builders · Podcast · Latent Space",
-      "source_name": "Follow Builders",
-      "sources": [
-        {
-          "id": "118ece198c2a076acd982ae5472fc045f7cb949d",
-          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
-          "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-          "source": "Follow Builders · Podcast · Latent Space",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-04T19:38:29Z"
-        },
-        {
-          "id": "028f7846bfd438d8964a74c1c44f4971bbf83988",
-          "title": "从 2023 到 2026，谷歌大模型的口碑为什么几经起落？",
-          "url": "https://www.youtube.com/watch?v=Avp3FHwmk84",
-          "source": "RSS",
+          "id": "02793d758ed1ad6fb48b55c7631fddac1467491f",
+          "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/1941",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T10:37:36Z"
+          "published_at": "2026-12-05T20:26:31Z"
         },
         {
-          "id": "c4d17feaa113f2866d250706199caed0fda40912",
-          "title": "机器学习简史：从贝叶斯定理到会推理的大模型",
-          "url": "https://www.youtube.com/watch?v=ixsYDYJO0aA",
-          "source": "RSS",
+          "id": "2b119c5ef4666cef6cb82ec9652e14ee0c6080a4",
+          "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/1939",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T03:00:34Z"
-        },
-        {
-          "id": "a18107b147897cc0226ab0b80caeb78223653b58",
-          "title": "Best platform for production RAG across documents, tables, and images",
-          "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T22:56:13Z"
-        },
-        {
-          "id": "7ffc394ec34af51923c908761eff97acdbf1f7fb",
-          "title": "I tested every AI agent. Here's who you should use",
-          "url": "https://www.youtube.com/watch?v=qxXKQhnBJyk",
-          "source": "AlexFinn | AI测评",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T18:23:11Z"
-        },
-        {
-          "id": "cd3c13ddcd7218555b5616443ceb0a8ef9e1ad24",
-          "title": "比特币暴跌，AI想借后量子密码再造一次千年虫？ #后量子密码",
-          "url": "https://www.youtube.com/watch?v=fzJSQyfsCGg",
-          "source": "范路 | 老范讲故事",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T13:27:22Z"
-        }
-      ],
-      "source_count": 6,
-      "source_names": [
-        "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-        "AlexFinn | AI测评",
-        "Follow Builders · Podcast · Latent Space",
-        "RSS",
-        "范路 | 老范讲故事"
-      ],
-      "items": [
-        {
-          "id": "118ece198c2a076acd982ae5472fc045f7cb949d",
-          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
-          "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-          "source": "Follow Builders · Podcast · Latent Space",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-04T19:38:29Z"
-        },
-        {
-          "id": "028f7846bfd438d8964a74c1c44f4971bbf83988",
-          "title": "从 2023 到 2026，谷歌大模型的口碑为什么几经起落？",
-          "url": "https://www.youtube.com/watch?v=Avp3FHwmk84",
-          "source": "RSS",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T10:37:36Z"
-        },
-        {
-          "id": "c4d17feaa113f2866d250706199caed0fda40912",
-          "title": "机器学习简史：从贝叶斯定理到会推理的大模型",
-          "url": "https://www.youtube.com/watch?v=ixsYDYJO0aA",
-          "source": "RSS",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T03:00:34Z"
-        },
-        {
-          "id": "a18107b147897cc0226ab0b80caeb78223653b58",
-          "title": "Best platform for production RAG across documents, tables, and images",
-          "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
-          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T22:56:13Z"
-        },
-        {
-          "id": "7ffc394ec34af51923c908761eff97acdbf1f7fb",
-          "title": "I tested every AI agent. Here's who you should use",
-          "url": "https://www.youtube.com/watch?v=qxXKQhnBJyk",
-          "source": "AlexFinn | AI测评",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T18:23:11Z"
-        },
-        {
-          "id": "cd3c13ddcd7218555b5616443ceb0a8ef9e1ad24",
-          "title": "比特币暴跌，AI想借后量子密码再造一次千年虫？ #后量子密码",
-          "url": "https://www.youtube.com/watch?v=fzJSQyfsCGg",
-          "source": "范路 | 老范讲故事",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T13:27:22Z"
-        }
-      ],
-      "item_count": 6,
-      "duplicate_count": 6,
-      "score": 0.6454,
-      "importance": 0.6454,
-      "importance_score": 0.6454,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.62,
-        "ai_relevance": 0.81,
-        "recency": 0.2721,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T13:27:22Z",
-      "latest_at": "2026-12-05T10:37:36Z",
-      "primary_item": {
-        "id": "118ece198c2a076acd982ae5472fc045f7cb949d",
-        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
-        "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
-        "source": "Follow Builders · Podcast · Latent Space",
-        "source_name": "Follow Builders"
-      }
-    },
-    {
-      "story_id": "story_eee0d63686ed",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T14:03:42.807854Z"
-        },
-        {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "published_at": "2026-12-05T18:14:10Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似"
       ],
       "items": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T14:03:42.807854Z"
+          "id": "02793d758ed1ad6fb48b55c7631fddac1467491f",
+          "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/1941",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T20:26:31Z"
         },
         {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "2b119c5ef4666cef6cb82ec9652e14ee0c6080a4",
+          "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/1939",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:14:10Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6449,
-      "importance": 0.6449,
-      "importance_score": 0.6449,
+      "score": 0.6177,
+      "importance": 0.6177,
+      "importance_score": 0.6177,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.0396,
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9587,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T14:03:42.807854Z",
-      "latest_at": "2026-12-04T14:03:42.807854Z",
+      "earliest_at": "2026-12-05T18:14:10Z",
+      "latest_at": "2026-12-05T20:26:31Z",
       "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "02793d758ed1ad6fb48b55c7631fddac1467491f",
+        "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+        "url": "https://github.com/sheprd-labs/sheprd/pull/1941",
+        "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+        "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_d4e42c838f10",
-      "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免”",
-      "url": "https://reut.rs/4BfawbQ",
-      "primary_url": "https://reut.rs/4BfawbQ",
+      "story_id": "story_5a562bb05f0c",
+      "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+      "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+      "primary_url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+      "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "df59ebc085a302acdba00c38d29988a93f783534",
+          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:12:24Z"
+        },
+        {
+          "id": "ab154a82a2f1ac46efec5e8c4f3605815bd843c6",
+          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:12:22Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "BigPizzaV3|Codex++|Codex App的外部增强启动器"
+      ],
+      "items": [
+        {
+          "id": "df59ebc085a302acdba00c38d29988a93f783534",
+          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:12:24Z"
+        },
+        {
+          "id": "ab154a82a2f1ac46efec5e8c4f3605815bd843c6",
+          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:12:22Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6111,
+      "importance": 0.6111,
+      "importance_score": 0.6111,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.8656,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T18:12:22Z",
+      "latest_at": "2026-12-05T18:12:24Z",
+      "primary_item": {
+        "id": "df59ebc085a302acdba00c38d29988a93f783534",
+        "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+        "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3451",
+        "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_816eeee3f936",
+      "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
       "source": "Buzzing|国外社交媒体热榜",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "b8da828ca57a64fedededf6066b9e93810699021",
-          "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免”",
-          "url": "https://reut.rs/4BfawbQ",
+          "id": "df331d25afdc861b433817b632439dd63a3abaf8",
+          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
           "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:29:36.607000Z"
+          "published_at": "2026-12-05T21:01:54.048000Z"
         },
         {
-          "id": "e09e75c18eb9305ec60465c57d1d68a57aae8587",
-          "title": "英国军情六处负责人警告人工智能带来的危险，称与俄罗斯的冲突并非“不可避免”",
-          "url": "https://reut.rs/4BfawbQ",
+          "id": "7c44613db5b6a7825b76da9ae4f130a3cf6cec21",
+          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
           "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:29:36.559000Z"
+          "published_at": "2026-12-05T21:01:53.629000Z"
         }
       ],
       "source_count": 2,
@@ -851,124 +993,451 @@
       ],
       "items": [
         {
-          "id": "b8da828ca57a64fedededf6066b9e93810699021",
-          "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免”",
-          "url": "https://reut.rs/4BfawbQ",
+          "id": "df331d25afdc861b433817b632439dd63a3abaf8",
+          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
           "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:29:36.607000Z"
+          "published_at": "2026-12-05T21:01:54.048000Z"
         },
         {
-          "id": "e09e75c18eb9305ec60465c57d1d68a57aae8587",
-          "title": "英国军情六处负责人警告人工智能带来的危险，称与俄罗斯的冲突并非“不可避免”",
-          "url": "https://reut.rs/4BfawbQ",
+          "id": "7c44613db5b6a7825b76da9ae4f130a3cf6cec21",
+          "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“接下来我们所有人的行动都至关重要” - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
           "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:29:36.559000Z"
+          "published_at": "2026-12-05T21:01:53.629000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6329,
-      "importance": 0.6329,
-      "importance_score": 0.6329,
+      "score": 0.6347,
+      "importance": 0.6347,
+      "importance_score": 0.6347,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9743,
+        "recency": 0.9833,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T12:29:36.559000Z",
-      "latest_at": "2026-12-05T12:29:36.607000Z",
+      "earliest_at": "2026-12-05T21:01:53.629000Z",
+      "latest_at": "2026-12-05T21:01:54.048000Z",
       "primary_item": {
-        "id": "b8da828ca57a64fedededf6066b9e93810699021",
-        "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免”",
-        "url": "https://reut.rs/4BfawbQ",
+        "id": "df331d25afdc861b433817b632439dd63a3abaf8",
+        "title": "英国间谍机构负责人警告人工智能风险，呼吁达成全球协议：“我们接下来共同采取的行动至关重要” - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
         "source": "Buzzing|国外社交媒体热榜",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_ae3029253c19",
-      "title": "突发新闻：OpenAI 研究员辞职，称人类必须与机器融合以避免被机器统治 / BREAKING: OpenAI Researcher Resigns, Says Humanity Must Merge With Machines to Avoid Being Ruled Over by Machines",
-      "url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-      "primary_url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-      "source": "godlikeproductions.com| Forum 1",
+      "story_id": "story_9db653cb8d4b",
+      "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧 / \"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "primary_url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+      "source": "Axios|简洁新闻|美国",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "7bf64f307deeab1e740ecd0d39d0efbb351b44ee",
-          "title": "突发新闻：OpenAI 研究员辞职，称人类必须与机器融合以避免被机器统治 / BREAKING: OpenAI Researcher Resigns, Says Humanity Must Merge With Machines to Avoid Being Ruled Over by Machines",
-          "url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-          "source": "godlikeproductions.com| Forum 1",
+          "id": "2a935b8da29f96cdcb0776534fb12630e7df23ff",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧 / \"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "Axios|简洁新闻|美国",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T11:43:18Z"
+          "published_at": "2026-12-05T18:50:58Z"
         },
         {
-          "id": "4a44f7281c91d9bfd38a410b4b9054e5f13a08f2",
-          "title": "突发新闻：OpenAI 研究员辞职，称人类必须与机器融合以避免被机器统治（已固定） / BREAKING: OpenAI Researcher Resigns, Says Humanity Must Merge With Machines to Avoid Being Ruled Over by Machines (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-          "source": "godlikeproductions.com| Forum 1",
+          "id": "b69e36b54dfec202affe713935370aa5bac5eb13",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T03:30:10Z"
+          "published_at": "2026-12-05T17:33:49.187000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "godlikeproductions.com| Forum 1"
+        "Axios|简洁新闻|美国",
+        "Buzzing|国外社交媒体热榜"
       ],
       "items": [
         {
-          "id": "7bf64f307deeab1e740ecd0d39d0efbb351b44ee",
-          "title": "突发新闻：OpenAI 研究员辞职，称人类必须与机器融合以避免被机器统治 / BREAKING: OpenAI Researcher Resigns, Says Humanity Must Merge With Machines to Avoid Being Ruled Over by Machines",
-          "url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-          "source": "godlikeproductions.com| Forum 1",
+          "id": "2a935b8da29f96cdcb0776534fb12630e7df23ff",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧 / \"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "Axios|简洁新闻|美国",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T11:43:18Z"
+          "published_at": "2026-12-05T18:50:58Z"
         },
         {
-          "id": "4a44f7281c91d9bfd38a410b4b9054e5f13a08f2",
-          "title": "突发新闻：OpenAI 研究员辞职，称人类必须与机器融合以避免被机器统治（已固定） / BREAKING: OpenAI Researcher Resigns, Says Humanity Must Merge With Machines to Avoid Being Ruled Over by Machines (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-          "source": "godlikeproductions.com| Forum 1",
+          "id": "b69e36b54dfec202affe713935370aa5bac5eb13",
+          "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T03:30:10Z"
+          "published_at": "2026-12-05T17:33:49.187000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6264,
-      "importance": 0.6264,
-      "importance_score": 0.6264,
+      "score": 0.6045,
+      "importance": 0.6045,
+      "importance_score": 0.6045,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.9421,
+        "ai_relevance": 0.67,
+        "recency": 0.8924,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T03:30:10Z",
-      "latest_at": "2026-12-05T11:43:18Z",
+      "earliest_at": "2026-12-05T17:33:49.187000Z",
+      "latest_at": "2026-12-05T18:50:58Z",
       "primary_item": {
-        "id": "7bf64f307deeab1e740ecd0d39d0efbb351b44ee",
-        "title": "突发新闻：OpenAI 研究员辞职，称人类必须与机器融合以避免被机器统治 / BREAKING: OpenAI Researcher Resigns, Says Humanity Must Merge With Machines to Avoid Being Ruled Over by Machines",
-        "url": "https://www.godlikeproductions.com/forum1/message6234361/pg1",
-        "source": "godlikeproductions.com| Forum 1",
+        "id": "2a935b8da29f96cdcb0776534fb12630e7df23ff",
+        "title": "“世界并未走向终结”：美国与 AI 实验室协调行动，安抚对加密技术的担忧 / \"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+        "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+        "source": "Axios|简洁新闻|美国",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_8af981e648e6",
+      "title": "paoloanzn commented on pull request paoloanzn/microcodex#56",
+      "url": "https://github.com/paoloanzn/microcodex/pull/56",
+      "primary_url": "https://github.com/paoloanzn/microcodex/pull/56",
+      "source": "paoloanzn",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "9b9bfedf81408f876e3bd35947e965f68d9aa04e",
+          "title": "paoloanzn commented on pull request paoloanzn/microcodex#56",
+          "url": "https://github.com/paoloanzn/microcodex/pull/56",
+          "source": "paoloanzn",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T17:03:21Z"
+        },
+        {
+          "id": "aa20fe0d1dfd2b837380422602248b94e7c6c363",
+          "title": "paoloanzn 为 paoloanzn/microcodex 做出了贡献 / paoloanzn contributed to paoloanzn/microcodex",
+          "url": "https://github.com/paoloanzn/microcodex/pull/56",
+          "source": "paoloanzn",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:05:14Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "paoloanzn"
+      ],
+      "items": [
+        {
+          "id": "9b9bfedf81408f876e3bd35947e965f68d9aa04e",
+          "title": "paoloanzn commented on pull request paoloanzn/microcodex#56",
+          "url": "https://github.com/paoloanzn/microcodex/pull/56",
+          "source": "paoloanzn",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T17:03:21Z"
+        },
+        {
+          "id": "aa20fe0d1dfd2b837380422602248b94e7c6c363",
+          "title": "paoloanzn 为 paoloanzn/microcodex 做出了贡献 / paoloanzn contributed to paoloanzn/microcodex",
+          "url": "https://github.com/paoloanzn/microcodex/pull/56",
+          "source": "paoloanzn",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:05:14Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6015,
+      "importance": 0.6015,
+      "importance_score": 0.6015,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.8177,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T15:05:14Z",
+      "latest_at": "2026-12-05T17:03:21Z",
+      "primary_item": {
+        "id": "9b9bfedf81408f876e3bd35947e965f68d9aa04e",
+        "title": "paoloanzn commented on pull request paoloanzn/microcodex#56",
+        "url": "https://github.com/paoloanzn/microcodex/pull/56",
+        "source": "paoloanzn",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_7e01fb3a4e78",
+      "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+      "url": "https://github.com/BlueSkyXN/OpenZWork/pull/110",
+      "primary_url": "https://github.com/BlueSkyXN/OpenZWork/pull/110",
+      "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "44924e8d72a29cbcf28a32c8a3892cf77949fdea",
+          "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+          "url": "https://github.com/BlueSkyXN/OpenZWork/pull/110",
+          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:11:06Z"
+        },
+        {
+          "id": "523e524f57921336604a955c02fa01a3e0476b90",
+          "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+          "url": "https://github.com/BlueSkyXN/OpenZWork/pull/107",
+          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T13:16:18Z"
+        },
+        {
+          "id": "2e0c546f5937701ee27ffc28b9b014fef22a6f0d",
+          "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+          "url": "https://github.com/BlueSkyXN/OpenZWork/pull/104",
+          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:21:57Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力"
+      ],
+      "items": [
+        {
+          "id": "44924e8d72a29cbcf28a32c8a3892cf77949fdea",
+          "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+          "url": "https://github.com/BlueSkyXN/OpenZWork/pull/110",
+          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:11:06Z"
+        },
+        {
+          "id": "523e524f57921336604a955c02fa01a3e0476b90",
+          "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+          "url": "https://github.com/BlueSkyXN/OpenZWork/pull/107",
+          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T13:16:18Z"
+        },
+        {
+          "id": "2e0c546f5937701ee27ffc28b9b014fef22a6f0d",
+          "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+          "url": "https://github.com/BlueSkyXN/OpenZWork/pull/104",
+          "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:21:57Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5989,
+      "importance": 0.5989,
+      "importance_score": 0.5989,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.7397,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T12:21:57Z",
+      "latest_at": "2026-12-05T15:11:06Z",
+      "primary_item": {
+        "id": "44924e8d72a29cbcf28a32c8a3892cf77949fdea",
+        "title": "BlueSkyXN 在 OpenZWork 中打开了拉取请求 / BlueSkyXN opened a pull request in OpenZWork",
+        "url": "https://github.com/BlueSkyXN/OpenZWork/pull/110",
+        "source": "BlueSkyXN/苍穹の下|DeepAI为所有AI增加思考链能力",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_df8d01babe6e",
+      "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
+      "url": "https://github.com/teng-lin/patina-iptv/pull/653",
+      "primary_url": "https://github.com/teng-lin/patina-iptv/pull/653",
+      "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "fc4e384833151c593c8327a2bce825beaf1f6aab",
+          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/pull/653",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T21:19:29Z"
+        },
+        {
+          "id": "ed5d9e8bf0cea5c77a0ac312464f94d0adeb2b7d",
+          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/pull/651",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:45:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]"
+      ],
+      "items": [
+        {
+          "id": "fc4e384833151c593c8327a2bce825beaf1f6aab",
+          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/pull/653",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T21:19:29Z"
+        },
+        {
+          "id": "ed5d9e8bf0cea5c77a0ac312464f94d0adeb2b7d",
+          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
+          "url": "https://github.com/teng-lin/patina-iptv/pull/651",
+          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:45:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6251,
+      "importance": 0.6251,
+      "importance_score": 0.6251,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9955,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T18:45:47Z",
+      "latest_at": "2026-12-05T21:19:29Z",
+      "primary_item": {
+        "id": "fc4e384833151c593c8327a2bce825beaf1f6aab",
+        "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
+        "url": "https://github.com/teng-lin/patina-iptv/pull/653",
+        "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_46ebee231844",
+      "title": "BytePioneer-AI创建了一个分支 / BytePioneer-AI created a branch",
+      "url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...2b09cfd829",
+      "primary_url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...2b09cfd829",
+      "source": "BytePioneer-AI | chongwen",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "549bb19e05c1d3b32a5c1fc720ad2460e7c47ac8",
+          "title": "BytePioneer-AI创建了一个分支 / BytePioneer-AI created a branch",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...2b09cfd829",
+          "source": "BytePioneer-AI | chongwen",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T17:04:16Z"
+        },
+        {
+          "id": "a930eca7c5af81f5a3bc30c8521be844cdf20fed",
+          "title": "BytePioneer-AI创建了一个分支 / BytePioneer-AI created a branch",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...1248e5a73d",
+          "source": "BytePioneer-AI | chongwen",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:16:37Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "BytePioneer-AI | chongwen"
+      ],
+      "items": [
+        {
+          "id": "549bb19e05c1d3b32a5c1fc720ad2460e7c47ac8",
+          "title": "BytePioneer-AI创建了一个分支 / BytePioneer-AI created a branch",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...2b09cfd829",
+          "source": "BytePioneer-AI | chongwen",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T17:04:16Z"
+        },
+        {
+          "id": "a930eca7c5af81f5a3bc30c8521be844cdf20fed",
+          "title": "BytePioneer-AI创建了一个分支 / BytePioneer-AI created a branch",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...1248e5a73d",
+          "source": "BytePioneer-AI | chongwen",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T15:16:37Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5897,
+      "importance": 0.5897,
+      "importance_score": 0.5897,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.8183,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T15:16:37Z",
+      "latest_at": "2026-12-05T17:04:16Z",
+      "primary_item": {
+        "id": "549bb19e05c1d3b32a5c1fc720ad2460e7c47ac8",
+        "title": "BytePioneer-AI创建了一个分支 / BytePioneer-AI created a branch",
+        "url": "https://github.com/BytePioneer-AI/codex-host/compare/0000000000...2b09cfd829",
+        "source": "BytePioneer-AI | chongwen",
         "source_name": "OPML RSS"
       }
     },
@@ -1026,14 +1495,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.626,
-      "importance": 0.626,
-      "importance_score": 0.626,
+      "score": 0.5815,
+      "importance": 0.5815,
+      "importance_score": 0.5815,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 1.0,
+        "recency": 0.7775,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1051,658 +1520,235 @@
       }
     },
     {
-      "story_id": "story_bfc8fdecedd1",
-      "title": "BND-1 关闭了 horseMD 中的一个问题 / BND-1 closed an issue in horseMD",
-      "url": "https://github.com/BND-1/horseMD/issues/187",
-      "primary_url": "https://github.com/BND-1/horseMD/issues/187",
-      "source": "Evan YanG  @yangsir_ai",
+      "story_id": "story_fde640dfb22c",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "primary_url": "https://github.com/openai/mcpfs",
+      "source": "新闻|开发者|hacker news",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "d9b3d77533e485dbffdbf5b75854e8e5dac349dc",
-          "title": "BND-1 关闭了 horseMD 中的一个问题 / BND-1 closed an issue in horseMD",
-          "url": "https://github.com/BND-1/horseMD/issues/187",
-          "source": "Evan YanG  @yangsir_ai",
+          "id": "c890e9a2dcca1152d48ffca471afd30977245685",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "新闻|开发者|hacker news",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:57:44Z"
+          "published_at": "2026-12-05T13:06:08Z"
         },
         {
-          "id": "f041a9667b33733a76cc2e5365a2031972f068e0",
-          "title": "BND-1 评论了 horseMD 中的一个问题 / BND-1 commented on an issue in horseMD",
-          "url": "https://github.com/BND-1/horseMD/issues/187",
-          "source": "Evan YanG  @yangsir_ai",
+          "id": "dfd74289be1c5b9406be9c2052cd665633985d47",
+          "title": "simonw 主演 openai/mcpfs / simonw starred openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "GitHub Public Timeline Feed",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:57:42Z"
+          "published_at": "2026-12-05T03:00:54Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Evan YanG  @yangsir_ai"
+        "GitHub Public Timeline Feed",
+        "新闻|开发者|hacker news"
       ],
       "items": [
         {
-          "id": "d9b3d77533e485dbffdbf5b75854e8e5dac349dc",
-          "title": "BND-1 关闭了 horseMD 中的一个问题 / BND-1 closed an issue in horseMD",
-          "url": "https://github.com/BND-1/horseMD/issues/187",
-          "source": "Evan YanG  @yangsir_ai",
+          "id": "c890e9a2dcca1152d48ffca471afd30977245685",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "新闻|开发者|hacker news",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:57:44Z"
+          "published_at": "2026-12-05T13:06:08Z"
         },
         {
-          "id": "f041a9667b33733a76cc2e5365a2031972f068e0",
-          "title": "BND-1 评论了 horseMD 中的一个问题 / BND-1 commented on an issue in horseMD",
-          "url": "https://github.com/BND-1/horseMD/issues/187",
-          "source": "Evan YanG  @yangsir_ai",
+          "id": "dfd74289be1c5b9406be9c2052cd665633985d47",
+          "title": "simonw 主演 openai/mcpfs / simonw starred openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "GitHub Public Timeline Feed",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:57:42Z"
+          "published_at": "2026-12-05T03:00:54Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6248,
-      "importance": 0.6248,
-      "importance_score": 0.6248,
+      "score": 0.5806,
+      "importance": 0.5806,
+      "importance_score": 0.5806,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9938,
+        "ai_relevance": 0.75,
+        "recency": 0.6529,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T12:57:42Z",
-      "latest_at": "2026-12-05T12:57:44Z",
+      "earliest_at": "2026-12-05T03:00:54Z",
+      "latest_at": "2026-12-05T13:06:08Z",
       "primary_item": {
-        "id": "d9b3d77533e485dbffdbf5b75854e8e5dac349dc",
-        "title": "BND-1 关闭了 horseMD 中的一个问题 / BND-1 closed an issue in horseMD",
-        "url": "https://github.com/BND-1/horseMD/issues/187",
-        "source": "Evan YanG  @yangsir_ai",
+        "id": "c890e9a2dcca1152d48ffca471afd30977245685",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "source": "新闻|开发者|hacker news",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_60042e45a8f7",
-      "title": "ywatanabe1989 为 scitex-ai/scitex-hub 做出了贡献 / ywatanabe1989 contributed to scitex-ai/scitex-hub",
-      "url": "https://github.com/scitex-ai/scitex-hub/pull/1405",
-      "primary_url": "https://github.com/scitex-ai/scitex-hub/pull/1405",
-      "source": "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道",
+      "story_id": "story_6a6f985d5641",
+      "title": "Codex rust-v0.176.0-alpha.18 (预发布)",
+      "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470388350",
+      "primary_url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470388350",
+      "source": "大黑AI工具速报",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "594e1780e16e3d816362c7a1532593fd3118f467",
-          "title": "ywatanabe1989 为 scitex-ai/scitex-hub 做出了贡献 / ywatanabe1989 contributed to scitex-ai/scitex-hub",
-          "url": "https://github.com/scitex-ai/scitex-hub/pull/1405",
-          "source": "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道",
+          "id": "409bb1c64c4b11e17f91f51c390d2fd2f5bbf923",
+          "title": "Codex rust-v0.176.0-alpha.18 (预发布)",
+          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470388350",
+          "source": "大黑AI工具速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:53:02Z"
+          "published_at": "2026-12-05T14:29:44Z"
         },
         {
-          "id": "34308e06df1f6574fd089d3a63c51a5a6791b7d7",
-          "title": "ywatanabe1989 为 scitex-ai/scitex-hub 做出了贡献 / ywatanabe1989 contributed to scitex-ai/scitex-hub",
-          "url": "https://github.com/scitex-ai/scitex-hub/pull/1408",
-          "source": "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道",
+          "id": "5b43d85f74219971d1b8281fb3cddb994354bb84",
+          "title": "Codex rust-v0.176.0-alpha.17 (预发布)",
+          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470294727",
+          "source": "大黑AI工具速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:02:37Z"
+          "published_at": "2026-12-05T12:14:51Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道"
+        "大黑AI工具速报"
       ],
       "items": [
         {
-          "id": "594e1780e16e3d816362c7a1532593fd3118f467",
-          "title": "ywatanabe1989 为 scitex-ai/scitex-hub 做出了贡献 / ywatanabe1989 contributed to scitex-ai/scitex-hub",
-          "url": "https://github.com/scitex-ai/scitex-hub/pull/1405",
-          "source": "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道",
+          "id": "409bb1c64c4b11e17f91f51c390d2fd2f5bbf923",
+          "title": "Codex rust-v0.176.0-alpha.18 (预发布)",
+          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470388350",
+          "source": "大黑AI工具速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:53:02Z"
+          "published_at": "2026-12-05T14:29:44Z"
         },
         {
-          "id": "34308e06df1f6574fd089d3a63c51a5a6791b7d7",
-          "title": "ywatanabe1989 为 scitex-ai/scitex-hub 做出了贡献 / ywatanabe1989 contributed to scitex-ai/scitex-hub",
-          "url": "https://github.com/scitex-ai/scitex-hub/pull/1408",
-          "source": "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道",
+          "id": "5b43d85f74219971d1b8281fb3cddb994354bb84",
+          "title": "Codex rust-v0.176.0-alpha.17 (预发布)",
+          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470294727",
+          "source": "大黑AI工具速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T12:02:37Z"
+          "published_at": "2026-12-05T12:14:51Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6241,
-      "importance": 0.6241,
-      "importance_score": 0.6241,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9905,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T12:02:37Z",
-      "latest_at": "2026-12-05T12:53:02Z",
-      "primary_item": {
-        "id": "594e1780e16e3d816362c7a1532593fd3118f467",
-        "title": "ywatanabe1989 为 scitex-ai/scitex-hub 做出了贡献 / ywatanabe1989 contributed to scitex-ai/scitex-hub",
-        "url": "https://github.com/scitex-ai/scitex-hub/pull/1405",
-        "source": "Yusuke Watanabe ywatanabe1989|scitex|文献、分析、可视化、写作自动化科研管道",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_8fcb1837b509",
-      "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
-      "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3466",
-      "primary_url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3466",
-      "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "29948e9cb57d5c1db0564683a9cd9f04b9a83644",
-          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3466",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T10:57:38Z"
-        },
-        {
-          "id": "4400688dd18d144a6e9bc1b9cc9fe2ac3eb14621",
-          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3473",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T10:55:53Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BigPizzaV3|Codex++|Codex App的外部增强启动器"
-      ],
-      "items": [
-        {
-          "id": "29948e9cb57d5c1db0564683a9cd9f04b9a83644",
-          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3466",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T10:57:38Z"
-        },
-        {
-          "id": "4400688dd18d144a6e9bc1b9cc9fe2ac3eb14621",
-          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3473",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T10:55:53Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6201,
-      "importance": 0.6201,
-      "importance_score": 0.6201,
+      "score": 0.5802,
+      "importance": 0.5802,
+      "importance_score": 0.5802,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9104,
+        "recency": 0.711,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T10:55:53Z",
-      "latest_at": "2026-12-05T10:57:38Z",
+      "earliest_at": "2026-12-05T12:14:51Z",
+      "latest_at": "2026-12-05T14:29:44Z",
       "primary_item": {
-        "id": "29948e9cb57d5c1db0564683a9cd9f04b9a83644",
-        "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
-        "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3466",
-        "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
+        "id": "409bb1c64c4b11e17f91f51c390d2fd2f5bbf923",
+        "title": "Codex rust-v0.176.0-alpha.18 (预发布)",
+        "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A470388350",
+        "source": "大黑AI工具速报",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_58767f83dbd6",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:57:42.807854Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T13:57:42.807854Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6441,
-      "importance": 0.6441,
-      "importance_score": 0.6441,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.0355,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T13:57:42.807854Z",
-      "latest_at": "2026-12-04T14:03:42.807854Z",
-      "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_3049e26bcf25",
-      "title": "英国间谍机构负责人警告俄罗斯利用人工智能进行“认知战” / UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-      "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-      "primary_url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-      "source": "FT 英文",
+      "story_id": "story_fc9e8580c105",
+      "title": "2026-12 localLLM 的综合比较：如果你可以跑 QFN，且 qwen4-35B-A3B 的综合性能不超过 QFN 的 3 倍，那就还是用 QFN 吧",
+      "url": "https://www.cocoloop.cn/t/topic/27535",
+      "primary_url": "https://www.cocoloop.cn/t/topic/27535",
+      "source": "CocoLoop AI社区 - 最新话题",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "0be5c5b482341bf0b00c113f90b8556751cb10e8",
-          "title": "英国间谍机构负责人警告俄罗斯利用人工智能进行“认知战” / UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-          "source": "FT 英文",
+          "id": "389b59fa893e2ac7d61798f2e71cffbeeaad2620",
+          "title": "2026-12 localLLM 的综合比较：如果你可以跑 QFN，且 qwen4-35B-A3B 的综合性能不超过 QFN 的 3 倍，那就还是用 QFN 吧",
+          "url": "https://www.cocoloop.cn/t/topic/27535",
+          "source": "CocoLoop AI社区 - 最新话题",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T09:50:43Z"
+          "published_at": "2026-12-05T14:25:54Z"
         },
         {
-          "id": "86c2052641cbaac03265ca2e31d2cdb29d47ce38",
-          "title": "英国间谍机构负责人警告俄罗斯利用人工智能进行“认知战”",
-          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T10:05:52.139000Z"
+          "id": "d40411d1eb7fde2054dc03bb7aef6e83b6910d47",
+          "title": "[Local LLM] 2026-12 localLLM 的综合比较：如果你可以跑 QFN，且 qwen4-35B-A3B 的综合性能不超过 QFN 的 3 倍，那就还是用 QFN 吧",
+          "url": "https://www.v2ex.com/t/1262438",
+          "source": "V2EX",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:28:34Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "FT 英文",
-        "www.ft.com"
+        "CocoLoop AI社区 - 最新话题",
+        "V2EX"
       ],
       "items": [
         {
-          "id": "0be5c5b482341bf0b00c113f90b8556751cb10e8",
-          "title": "英国间谍机构负责人警告俄罗斯利用人工智能进行“认知战” / UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-          "source": "FT 英文",
+          "id": "389b59fa893e2ac7d61798f2e71cffbeeaad2620",
+          "title": "2026-12 localLLM 的综合比较：如果你可以跑 QFN，且 qwen4-35B-A3B 的综合性能不超过 QFN 的 3 倍，那就还是用 QFN 吧",
+          "url": "https://www.cocoloop.cn/t/topic/27535",
+          "source": "CocoLoop AI社区 - 最新话题",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-05T09:50:43Z"
+          "published_at": "2026-12-05T14:25:54Z"
         },
         {
-          "id": "86c2052641cbaac03265ca2e31d2cdb29d47ce38",
-          "title": "英国间谍机构负责人警告俄罗斯利用人工智能进行“认知战”",
-          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T10:05:52.139000Z"
+          "id": "d40411d1eb7fde2054dc03bb7aef6e83b6910d47",
+          "title": "[Local LLM] 2026-12 localLLM 的综合比较：如果你可以跑 QFN，且 qwen4-35B-A3B 的综合性能不超过 QFN 的 3 倍，那就还是用 QFN 吧",
+          "url": "https://www.v2ex.com/t/1262438",
+          "source": "V2EX",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T12:28:34Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5988,
-      "importance": 0.5988,
-      "importance_score": 0.5988,
+      "score": 0.5797,
+      "importance": 0.5797,
+      "importance_score": 0.5797,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.8639,
+        "ai_relevance": 0.71,
+        "recency": 0.7083,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T09:50:43Z",
-      "latest_at": "2026-12-05T10:05:52.139000Z",
+      "earliest_at": "2026-12-05T12:28:34Z",
+      "latest_at": "2026-12-05T14:25:54Z",
       "primary_item": {
-        "id": "0be5c5b482341bf0b00c113f90b8556751cb10e8",
-        "title": "英国间谍机构负责人警告俄罗斯利用人工智能进行“认知战” / UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-        "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-        "source": "FT 英文",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_5fab041e6da0",
-      "title": "Dicklesworthstone 推送了 Franken_node / Dicklesworthstone pushed franken_node",
-      "url": "https://github.com/Dicklesworthstone/franken_node/compare/c85e36b014...24c804ab82",
-      "primary_url": "https://github.com/Dicklesworthstone/franken_node/compare/c85e36b014...24c804ab82",
-      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "87adf1bb54b15a0a063c106b74dc41583df15a7c",
-          "title": "Dicklesworthstone 推送了 Franken_node / Dicklesworthstone pushed franken_node",
-          "url": "https://github.com/Dicklesworthstone/franken_node/compare/c85e36b014...24c804ab82",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T08:40:38Z"
-        },
-        {
-          "id": "19936e53a08f34e7b001d21fc287106b99d1f153",
-          "title": "Dicklesworthstone 推动了 Frankenlibc / Dicklesworthstone pushed frankenlibc",
-          "url": "https://github.com/Dicklesworthstone/frankenlibc/compare/2644dc0244...6c14e6b972",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T04:25:48Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
-      ],
-      "items": [
-        {
-          "id": "87adf1bb54b15a0a063c106b74dc41583df15a7c",
-          "title": "Dicklesworthstone 推送了 Franken_node / Dicklesworthstone pushed franken_node",
-          "url": "https://github.com/Dicklesworthstone/franken_node/compare/c85e36b014...24c804ab82",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T08:40:38Z"
-        },
-        {
-          "id": "19936e53a08f34e7b001d21fc287106b99d1f153",
-          "title": "Dicklesworthstone 推动了 Frankenlibc / Dicklesworthstone pushed frankenlibc",
-          "url": "https://github.com/Dicklesworthstone/frankenlibc/compare/2644dc0244...6c14e6b972",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T04:25:48Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5981,
-      "importance": 0.5981,
-      "importance_score": 0.5981,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.8153,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T04:25:48Z",
-      "latest_at": "2026-12-05T08:40:38Z",
-      "primary_item": {
-        "id": "87adf1bb54b15a0a063c106b74dc41583df15a7c",
-        "title": "Dicklesworthstone 推送了 Franken_node / Dicklesworthstone pushed franken_node",
-        "url": "https://github.com/Dicklesworthstone/franken_node/compare/c85e36b014...24c804ab82",
-        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_86716bd2e9a3",
-      "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
-      "url": "https://github.com/teng-lin/patina-iptv/pull/627",
-      "primary_url": "https://github.com/teng-lin/patina-iptv/pull/627",
-      "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "a47ef23f6f6ff0a19e245a506df817c3ffcca486",
-          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/627",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T03:28:32Z"
-        },
-        {
-          "id": "5db0575c6910978c73f423d8667483bb9a27aed2",
-          "title": "腾林对腾林/patina-iptv 做出了贡献 / teng-lin contributed to teng-lin/patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/622",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T22:46:42Z"
-        },
-        {
-          "id": "5330e123e76b3878e3e56e79018b818dd3dbbe6b",
-          "title": "teng-lin commented on pull request teng-lin/patina-iptv#622",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/622",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T22:43:15Z"
-        },
-        {
-          "id": "709fe4d2ca4ffe157f44f96670ae6b4ca422b9f2",
-          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/622",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T21:46:15Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]"
-      ],
-      "items": [
-        {
-          "id": "a47ef23f6f6ff0a19e245a506df817c3ffcca486",
-          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/627",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T03:28:32Z"
-        },
-        {
-          "id": "5db0575c6910978c73f423d8667483bb9a27aed2",
-          "title": "腾林对腾林/patina-iptv 做出了贡献 / teng-lin contributed to teng-lin/patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/622",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T22:46:42Z"
-        },
-        {
-          "id": "5330e123e76b3878e3e56e79018b818dd3dbbe6b",
-          "title": "teng-lin commented on pull request teng-lin/patina-iptv#622",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/622",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T22:43:15Z"
-        },
-        {
-          "id": "709fe4d2ca4ffe157f44f96670ae6b4ca422b9f2",
-          "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
-          "url": "https://github.com/teng-lin/patina-iptv/pull/622",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-04T21:46:15Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5957,
-      "importance": 0.5957,
-      "importance_score": 0.5957,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.5985,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-04T21:46:15Z",
-      "latest_at": "2026-12-05T03:28:32Z",
-      "primary_item": {
-        "id": "a47ef23f6f6ff0a19e245a506df817c3ffcca486",
-        "title": "腾林在 patina-iptv 中打开了拉取请求 / teng-lin opened a pull request in patina-iptv",
-        "url": "https://github.com/teng-lin/patina-iptv/pull/627",
-        "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_462b749177ff",
-      "title": "YouTube停发纯AI音乐订阅分成，以保护真人音乐人",
-      "url": "https://36kr.com/newsflashes/4098971277706249?f=rss",
-      "primary_url": "https://36kr.com/newsflashes/4098971277706249?f=rss",
-      "source": "36氪 快讯|融资|互联网|科技",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "d70883683e4b4228766ff820fd72e96ba78d0e51",
-          "title": "YouTube停发纯AI音乐订阅分成，以保护真人音乐人",
-          "url": "https://36kr.com/newsflashes/4098971277706249?f=rss",
-          "source": "36氪 快讯|融资|互联网|科技",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T09:05:04Z"
-        },
-        {
-          "id": "3d96a9e6cf67a3534d1d28844f43824009acd076",
-          "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-          "url": "https://www.cnbeta.com.tw/articles/music/1589416.htm",
-          "source": "cnBeta.COM",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T06:54:07Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "36氪 快讯|融资|互联网|科技",
-        "cnBeta.COM"
-      ],
-      "items": [
-        {
-          "id": "d70883683e4b4228766ff820fd72e96ba78d0e51",
-          "title": "YouTube停发纯AI音乐订阅分成，以保护真人音乐人",
-          "url": "https://36kr.com/newsflashes/4098971277706249?f=rss",
-          "source": "36氪 快讯|融资|互联网|科技",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T09:05:04Z"
-        },
-        {
-          "id": "3d96a9e6cf67a3534d1d28844f43824009acd076",
-          "title": "YouTube停发纯AI音乐订阅分成 以保护真人音乐人",
-          "url": "https://www.cnbeta.com.tw/articles/music/1589416.htm",
-          "source": "cnBeta.COM",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-05T06:54:07Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5924,
-      "importance": 0.5924,
-      "importance_score": 0.5924,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.8322,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T06:54:07Z",
-      "latest_at": "2026-12-05T09:05:04Z",
-      "primary_item": {
-        "id": "d70883683e4b4228766ff820fd72e96ba78d0e51",
-        "title": "YouTube停发纯AI音乐订阅分成，以保护真人音乐人",
-        "url": "https://36kr.com/newsflashes/4098971277706249?f=rss",
-        "source": "36氪 快讯|融资|互联网|科技",
+        "id": "389b59fa893e2ac7d61798f2e71cffbeeaad2620",
+        "title": "2026-12 localLLM 的综合比较：如果你可以跑 QFN，且 qwen4-35B-A3B 的综合性能不超过 QFN 的 3 倍，那就还是用 QFN 吧",
+        "url": "https://www.cocoloop.cn/t/topic/27535",
+        "source": "CocoLoop AI社区 - 最新话题",
         "source_name": "OPML RSS"
       }
     }
