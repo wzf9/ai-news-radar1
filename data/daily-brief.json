@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:28:27.661825Z",
+  "generated_at": "2026-12-27T02:47:06.267350Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.85,
-      "importance": 0.85,
-      "importance_score": 0.85,
+      "score": 0.8225,
+      "importance": 0.8225,
+      "importance_score": 0.8225,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8852,
+        "recency": 0.7473,
         "story_heat": 0.0
       },
       "category": "official",
@@ -65,72 +65,82 @@
       }
     },
     {
-      "story_id": "story_da3a0a26dfd2",
-      "title": "第 127 期 BestBlogs.dev 第 127 期：睡个好觉 BestBlogs 每周最新圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是那些意想不到的栏目创意，可见独坚的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 内核在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 12-25 阅读完整新闻通讯 / Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "source": "Weekly Newsletter",
-      "source_name": "BestBlogs",
+      "story_id": "story_073cf70fe111",
+      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+      "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+      "primary_url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+      "source": "Boris Cherny",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
-          "title": "第 127 期 BestBlogs.dev 第 127 期：睡个好觉 BestBlogs 每周最新圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是那些意想不到的栏目创意，可见独坚的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 内核在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 12-25 阅读完整新闻通讯 / Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null
+          "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
+          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+          "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+          "source": "Boris Cherny",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-27T00:26:27Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Weekly Newsletter"
+        "Boris Cherny"
       ],
       "items": [
         {
-          "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
-          "title": "第 127 期 BestBlogs.dev 第 127 期：睡个好觉 BestBlogs 每周最新圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是那些意想不到的栏目创意，可见独坚的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 内核在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 12-25 阅读完整新闻通讯 / Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null
+          "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
+          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+          "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+          "source": "Boris Cherny",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-27T00:26:27Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7258,
-      "importance": 0.7258,
-      "importance_score": 0.7258,
+      "score": 0.7925,
+      "importance": 0.7925,
+      "importance_score": 0.7925,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
-        "ai_relevance": 0.82,
-        "recency": 0.8392,
+        "ai_relevance": 1.0,
+        "recency": 0.9023,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-26T19:36:53.605672Z",
-      "latest_at": "2026-12-26T19:36:53.605672Z",
+      "earliest_at": "2026-12-27T00:26:27Z",
+      "latest_at": "2026-12-27T00:26:27Z",
       "primary_item": {
-        "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
-        "title": "第 127 期 BestBlogs.dev 第 127 期：睡个好觉 BestBlogs 每周最新圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是那些意想不到的栏目创意，可见独坚的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 内核在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！ 12-25 阅读完整新闻通讯 / Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-        "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-        "source": "Weekly Newsletter",
-        "source_name": "BestBlogs"
+        "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
+        "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+        "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+        "source": "Boris Cherny",
+        "source_name": "AI HOT"
       }
     },
     {
       "story_id": "story_c56b58e9d916",
-      "title": "第2455期 - 2026-12-27 04:03",
-      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0403",
-      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0403",
+      "title": "第2456期 - 2026-12-27 08:02",
+      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
+      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
       "source": "大黑AI速报",
       "source_name": "OPML RSS",
       "sources": [
+        {
+          "id": "dbb0aa5b7260631225a185901d1d1130a35c390d",
+          "title": "第2456期 - 2026-12-27 08:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T00:02:40Z"
+        },
         {
           "id": "17d24b45b086c9539c0dac3b8e56c55e1eedae2a",
           "title": "第2455期 - 2026-12-27 04:03",
@@ -175,15 +185,6 @@
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
           "published_at": "2026-12-26T04:02:04Z"
-        },
-        {
-          "id": "18dd09c2bb38adb9c032b3ace134e5bfc0a0fb7e",
-          "title": "第2450期 - 2026-12-26 08:03",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-26_0803",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T00:03:13Z"
         }
       ],
       "source_count": 6,
@@ -192,6 +193,15 @@
       ],
       "items": [
         {
+          "id": "dbb0aa5b7260631225a185901d1d1130a35c390d",
+          "title": "第2456期 - 2026-12-27 08:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
+          "source": "大黑AI速报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T00:02:40Z"
+        },
+        {
           "id": "17d24b45b086c9539c0dac3b8e56c55e1eedae2a",
           "title": "第2455期 - 2026-12-27 04:03",
           "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0403",
@@ -235,40 +245,221 @@
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
           "published_at": "2026-12-26T04:02:04Z"
-        },
-        {
-          "id": "18dd09c2bb38adb9c032b3ace134e5bfc0a0fb7e",
-          "title": "第2450期 - 2026-12-26 08:03",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-26_0803",
-          "source": "大黑AI速报",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T00:03:13Z"
         }
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6726,
-      "importance": 0.6726,
-      "importance_score": 0.6726,
+      "score": 0.6782,
+      "importance": 0.6782,
+      "importance_score": 0.6782,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 0.8579,
+        "recency": 0.8858,
         "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T00:03:13Z",
-      "latest_at": "2026-12-26T20:03:48Z",
+      "earliest_at": "2026-12-26T04:02:04Z",
+      "latest_at": "2026-12-27T00:02:40Z",
       "primary_item": {
-        "id": "17d24b45b086c9539c0dac3b8e56c55e1eedae2a",
-        "title": "第2455期 - 2026-12-27 04:03",
-        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0403",
+        "id": "dbb0aa5b7260631225a185901d1d1130a35c390d",
+        "title": "第2456期 - 2026-12-27 08:02",
+        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
         "source": "大黑AI速报",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_36d9c703e93b",
+      "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+      "url": "https://lobste.rs/c/tqzlps",
+      "primary_url": "https://lobste.rs/c/tqzlps",
+      "source": "Comments",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "59a7c66b4825d3661c276d881b2268bebd5378c7",
+          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+          "url": "https://lobste.rs/c/tqzlps",
+          "source": "Comments",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T00:30:35Z"
+        },
+        {
+          "id": "c511f57514d05afb65e84c770e8c3f9ede18ef2e",
+          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+          "url": "https://lobste.rs/c/oaanrf",
+          "source": "Comments",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T21:54:26Z"
+        },
+        {
+          "id": "795e1653c48d00635600232bb181d512a1705b87",
+          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+          "url": "https://lobste.rs/c/ilc4if",
+          "source": "Comments",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T18:56:56Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Comments"
+      ],
+      "items": [
+        {
+          "id": "59a7c66b4825d3661c276d881b2268bebd5378c7",
+          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+          "url": "https://lobste.rs/c/tqzlps",
+          "source": "Comments",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T00:30:35Z"
+        },
+        {
+          "id": "c511f57514d05afb65e84c770e8c3f9ede18ef2e",
+          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+          "url": "https://lobste.rs/c/oaanrf",
+          "source": "Comments",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T21:54:26Z"
+        },
+        {
+          "id": "795e1653c48d00635600232bb181d512a1705b87",
+          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+          "url": "https://lobste.rs/c/ilc4if",
+          "source": "Comments",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T18:56:56Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.653,
+      "importance": 0.653,
+      "importance_score": 0.653,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.74,
+        "recency": 0.9052,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T18:56:56Z",
+      "latest_at": "2026-12-27T00:30:35Z",
+      "primary_item": {
+        "id": "59a7c66b4825d3661c276d881b2268bebd5378c7",
+        "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
+        "url": "https://lobste.rs/c/tqzlps",
+        "source": "Comments",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_078d93829118",
+      "title": "Dicklesworthstone 推动了 Franken_engine / Dicklesworthstone pushed franken_engine",
+      "url": "https://github.com/Dicklesworthstone/franken_engine/compare/d48f2d5d1e...6643fab568",
+      "primary_url": "https://github.com/Dicklesworthstone/franken_engine/compare/d48f2d5d1e...6643fab568",
+      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "8690ad889e2cd567e5c0edd0e62b445f96cfcee9",
+          "title": "Dicklesworthstone 推动了 Franken_engine / Dicklesworthstone pushed franken_engine",
+          "url": "https://github.com/Dicklesworthstone/franken_engine/compare/d48f2d5d1e...6643fab568",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T00:09:37Z"
+        },
+        {
+          "id": "4012050f7f8cb5fb2dbd00e4366dd8fa54389700",
+          "title": "Dicklesworthstone 推送了 Franken_node / Dicklesworthstone pushed franken_node",
+          "url": "https://github.com/Dicklesworthstone/franken_node/compare/000325f510...1556d0ee04",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:51:10Z"
+        },
+        {
+          "id": "8b4ab8bd41ef05a8db8ae922d94b1af5854cdcb1",
+          "title": "Dicklesworthstone 推动了 Franken_alignment / Dicklesworthstone pushed franken_alignment",
+          "url": "https://github.com/Dicklesworthstone/franken_alignment/compare/556a06251e...ad99f23a28",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:38:29Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
+      ],
+      "items": [
+        {
+          "id": "8690ad889e2cd567e5c0edd0e62b445f96cfcee9",
+          "title": "Dicklesworthstone 推动了 Franken_engine / Dicklesworthstone pushed franken_engine",
+          "url": "https://github.com/Dicklesworthstone/franken_engine/compare/d48f2d5d1e...6643fab568",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T00:09:37Z"
+        },
+        {
+          "id": "4012050f7f8cb5fb2dbd00e4366dd8fa54389700",
+          "title": "Dicklesworthstone 推送了 Franken_node / Dicklesworthstone pushed franken_node",
+          "url": "https://github.com/Dicklesworthstone/franken_node/compare/000325f510...1556d0ee04",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:51:10Z"
+        },
+        {
+          "id": "8b4ab8bd41ef05a8db8ae922d94b1af5854cdcb1",
+          "title": "Dicklesworthstone 推动了 Franken_alignment / Dicklesworthstone pushed franken_alignment",
+          "url": "https://github.com/Dicklesworthstone/franken_alignment/compare/556a06251e...ad99f23a28",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:38:29Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6381,
+      "importance": 0.6381,
+      "importance_score": 0.6381,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.7,
+        "recency": 0.8906,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T23:38:29Z",
+      "latest_at": "2026-12-27T00:09:37Z",
+      "primary_item": {
+        "id": "8690ad889e2cd567e5c0edd0e62b445f96cfcee9",
+        "title": "Dicklesworthstone 推动了 Franken_engine / Dicklesworthstone pushed franken_engine",
+        "url": "https://github.com/Dicklesworthstone/franken_engine/compare/d48f2d5d1e...6643fab568",
+        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
         "source_name": "OPML RSS"
       }
     },
@@ -345,14 +536,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6609,
-      "importance": 0.6609,
-      "importance_score": 0.6609,
+      "score": 0.6333,
+      "importance": 0.6333,
+      "importance_score": 0.6333,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9895,
+        "recency": 0.8515,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -366,6 +557,160 @@
         "title": "Claude Duet 刚刚发布了一个大规模更新 / Claude Duet just released a MASSIVE update",
         "url": "https://www.youtube.com/watch?v=qtJetymEFl4",
         "source": "AlexFinn | AI测评",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_8e4da74fc4dd",
+      "title": "penso 对拉取请求 Moonframehq/moonframe#779 发表了评论 / penso commented on pull request moonframehq/moonframe#779",
+      "url": "https://github.com/moonframehq/moonframe/pull/779",
+      "primary_url": "https://github.com/moonframehq/moonframe/pull/779",
+      "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "803bf9cec7a2e5a8fbd0f83447dd2891fa588bcf",
+          "title": "penso 对拉取请求 Moonframehq/moonframe#779 发表了评论 / penso commented on pull request moonframehq/moonframe#779",
+          "url": "https://github.com/moonframehq/moonframe/pull/779",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:46:06Z"
+        },
+        {
+          "id": "4bebb25a4957526b495fff9b536fded932641159",
+          "title": "penso 对拉取请求 Moonframehq/moonframe#777 发表了评论 / penso commented on pull request moonframehq/moonframe#777",
+          "url": "https://github.com/moonframehq/moonframe/pull/777",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:18:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似"
+      ],
+      "items": [
+        {
+          "id": "803bf9cec7a2e5a8fbd0f83447dd2891fa588bcf",
+          "title": "penso 对拉取请求 Moonframehq/moonframe#779 发表了评论 / penso commented on pull request moonframehq/moonframe#779",
+          "url": "https://github.com/moonframehq/moonframe/pull/779",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:46:06Z"
+        },
+        {
+          "id": "4bebb25a4957526b495fff9b536fded932641159",
+          "title": "penso 对拉取请求 Moonframehq/moonframe#777 发表了评论 / penso commented on pull request moonframehq/moonframe#777",
+          "url": "https://github.com/moonframehq/moonframe/pull/777",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:18:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6259,
+      "importance": 0.6259,
+      "importance_score": 0.6259,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9993,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T23:18:47Z",
+      "latest_at": "2026-12-27T02:46:06Z",
+      "primary_item": {
+        "id": "803bf9cec7a2e5a8fbd0f83447dd2891fa588bcf",
+        "title": "penso 对拉取请求 Moonframehq/moonframe#779 发表了评论 / penso commented on pull request moonframehq/moonframe#779",
+        "url": "https://github.com/moonframehq/moonframe/pull/779",
+        "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_752b240fde65",
+      "title": "不明飞行物（飞碟）对人工智能数据中心构成的威胁比对美国核设施的威胁还要严重，而且它们侵犯这些设施却完全不受惩罚 / UFOs (Flying Saucers) pose an even graver threat to AI Data Centers then US Nuclear facilities which they violate with total impunity",
+      "url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+      "primary_url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+      "source": "godlikeproductions.com| Forum 1",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "4c9af95497f56f68269fdff4a53c536bd89487f7",
+          "title": "不明飞行物（飞碟）对人工智能数据中心构成的威胁比对美国核设施的威胁还要严重，而且它们侵犯这些设施却完全不受惩罚 / UFOs (Flying Saucers) pose an even graver threat to AI Data Centers then US Nuclear facilities which they violate with total impunity",
+          "url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:28:34Z"
+        },
+        {
+          "id": "90e18f1cdb9100f3deeb8fb6329cc6b63d8d444b",
+          "title": "不明飞行物（飞碟）对人工智能数据中心构成的威胁比对美国核设施的威胁还要严重，而且它们侵犯这些设施却完全不受惩罚（固定） / UFOs (Flying Saucers) pose an even graver threat to AI Data Centers then US Nuclear facilities which they violate with total impunity (Pinned)",
+          "url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:20:40Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "godlikeproductions.com| Forum 1"
+      ],
+      "items": [
+        {
+          "id": "4c9af95497f56f68269fdff4a53c536bd89487f7",
+          "title": "不明飞行物（飞碟）对人工智能数据中心构成的威胁比对美国核设施的威胁还要严重，而且它们侵犯这些设施却完全不受惩罚 / UFOs (Flying Saucers) pose an even graver threat to AI Data Centers then US Nuclear facilities which they violate with total impunity",
+          "url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:28:34Z"
+        },
+        {
+          "id": "90e18f1cdb9100f3deeb8fb6329cc6b63d8d444b",
+          "title": "不明飞行物（飞碟）对人工智能数据中心构成的威胁比对美国核设施的威胁还要严重，而且它们侵犯这些设施却完全不受惩罚（固定） / UFOs (Flying Saucers) pose an even graver threat to AI Data Centers then US Nuclear facilities which they violate with total impunity (Pinned)",
+          "url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:20:40Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6234,
+      "importance": 0.6234,
+      "importance_score": 0.6234,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9871,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T22:20:40Z",
+      "latest_at": "2026-12-27T02:28:34Z",
+      "primary_item": {
+        "id": "4c9af95497f56f68269fdff4a53c536bd89487f7",
+        "title": "不明飞行物（飞碟）对人工智能数据中心构成的威胁比对美国核设施的威胁还要严重，而且它们侵犯这些设施却完全不受惩罚 / UFOs (Flying Saucers) pose an even graver threat to AI Data Centers then US Nuclear facilities which they violate with total impunity",
+        "url": "https://www.godlikeproductions.com/forum1/message6244266/pg1",
+        "source": "godlikeproductions.com| Forum 1",
         "source_name": "OPML RSS"
       }
     },
@@ -423,14 +768,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6409,
-      "importance": 0.6409,
-      "importance_score": 0.6409,
+      "score": 0.6133,
+      "importance": 0.6133,
+      "importance_score": 0.6133,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.74,
-        "recency": 0.9696,
+        "recency": 0.8316,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -500,14 +845,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.638,
-      "importance": 0.638,
-      "importance_score": 0.638,
+      "score": 0.6104,
+      "importance": 0.6104,
+      "importance_score": 0.6104,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9999,
+        "recency": 0.8619,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -521,160 +866,6 @@
         "title": "韩笑在MCP评论了一个问题 / hanxiao commented on an issue in MCP",
         "url": "https://github.com/jina-ai/MCP/issues/39",
         "source": "Hanxiao PhD肖涵|jinaAI",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_36d9c703e93b",
-      "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
-      "url": "https://lobste.rs/c/oaanrf",
-      "primary_url": "https://lobste.rs/c/oaanrf",
-      "source": "Comments",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "c511f57514d05afb65e84c770e8c3f9ede18ef2e",
-          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
-          "url": "https://lobste.rs/c/oaanrf",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T21:54:26Z"
-        },
-        {
-          "id": "795e1653c48d00635600232bb181d512a1705b87",
-          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
-          "url": "https://lobste.rs/c/ilc4if",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T18:56:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Comments"
-      ],
-      "items": [
-        {
-          "id": "c511f57514d05afb65e84c770e8c3f9ede18ef2e",
-          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
-          "url": "https://lobste.rs/c/oaanrf",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T21:54:26Z"
-        },
-        {
-          "id": "795e1653c48d00635600232bb181d512a1705b87",
-          "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
-          "url": "https://lobste.rs/c/ilc4if",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T18:56:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6339,
-      "importance": 0.6339,
-      "importance_score": 0.6339,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.74,
-        "recency": 0.9347,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T18:56:56Z",
-      "latest_at": "2026-12-26T21:54:26Z",
-      "primary_item": {
-        "id": "c511f57514d05afb65e84c770e8c3f9ede18ef2e",
-        "title": "Grug Brained AI 开发人员：法学硕士附录 (2025) / The Grug Brained AI-Developer: An LLM appendix (2025)",
-        "url": "https://lobste.rs/c/oaanrf",
-        "source": "Comments",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_11181b53c39f",
-      "title": "penso 在 Moonframe 中打开了拉取请求 / penso opened a pull request in moonframe",
-      "url": "https://github.com/moonframehq/moonframe/pull/778",
-      "primary_url": "https://github.com/moonframehq/moonframe/pull/778",
-      "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "58cfa0d096439b9dc9e7d8ee0d9d1977b8275d9c",
-          "title": "penso 在 Moonframe 中打开了拉取请求 / penso opened a pull request in moonframe",
-          "url": "https://github.com/moonframehq/moonframe/pull/778",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T23:25:32Z"
-        },
-        {
-          "id": "3c7a9ca750bc56626f6d6aee1550803b9a999b80",
-          "title": "penso 在 Moonframe 中打开了拉取请求 / penso opened a pull request in moonframe",
-          "url": "https://github.com/moonframehq/moonframe/pull/761",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T19:41:40Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似"
-      ],
-      "items": [
-        {
-          "id": "58cfa0d096439b9dc9e7d8ee0d9d1977b8275d9c",
-          "title": "penso 在 Moonframe 中打开了拉取请求 / penso opened a pull request in moonframe",
-          "url": "https://github.com/moonframehq/moonframe/pull/778",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T23:25:32Z"
-        },
-        {
-          "id": "3c7a9ca750bc56626f6d6aee1550803b9a999b80",
-          "title": "penso 在 Moonframe 中打开了拉取请求 / penso opened a pull request in moonframe",
-          "url": "https://github.com/moonframehq/moonframe/pull/761",
-          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T19:41:40Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6256,
-      "importance": 0.6256,
-      "importance_score": 0.6256,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.998,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T19:41:40Z",
-      "latest_at": "2026-12-26T23:25:32Z",
-      "primary_item": {
-        "id": "58cfa0d096439b9dc9e7d8ee0d9d1977b8275d9c",
-        "title": "penso 在 Moonframe 中打开了拉取请求 / penso opened a pull request in moonframe",
-        "url": "https://github.com/moonframehq/moonframe/pull/778",
-        "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
         "source_name": "OPML RSS"
       }
     },
@@ -732,14 +923,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6255,
-      "importance": 0.6255,
-      "importance_score": 0.6255,
+      "score": 0.5979,
+      "importance": 0.5979,
+      "importance_score": 0.5979,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 0.9975,
+        "recency": 0.8595,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -757,80 +948,388 @@
       }
     },
     {
-      "story_id": "story_2dd5cb59a388",
-      "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "primary_url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "Buzzing|国外社交媒体热榜",
+      "story_id": "story_68f3f6d0cd0d",
+      "title": "penso 对拉取请求 sheprd-labs/sheprd#2724 发表了评论 / penso commented on pull request sheprd-labs/sheprd#2724",
+      "url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+      "primary_url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+      "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "49c0fbd8c713054b73a421acec1e0192ba9dadf7",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Buzzing|国外社交媒体热榜",
+          "id": "d63eb5accdc3394e653788a0a9337a6a83117891",
+          "title": "penso 对拉取请求 sheprd-labs/sheprd#2724 发表了评论 / penso commented on pull request sheprd-labs/sheprd#2724",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-26T16:47:50.447000Z"
+          "published_at": "2026-12-27T02:27:25Z"
         },
         {
-          "id": "53927de5badf200b9262f8c05c7419c730acf935",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:29:30Z"
+          "id": "15bef15b256eba827a7d464580e522ca5dd5016e",
+          "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:17:03Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Buzzing|国外社交媒体热榜",
-        "Hacker News · 24h最热"
+        "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似"
       ],
       "items": [
         {
-          "id": "49c0fbd8c713054b73a421acec1e0192ba9dadf7",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Buzzing|国外社交媒体热榜",
+          "id": "d63eb5accdc3394e653788a0a9337a6a83117891",
+          "title": "penso 对拉取请求 sheprd-labs/sheprd#2724 发表了评论 / penso commented on pull request sheprd-labs/sheprd#2724",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-26T16:47:50.447000Z"
+          "published_at": "2026-12-27T02:27:25Z"
         },
         {
-          "id": "53927de5badf200b9262f8c05c7419c730acf935",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:29:30Z"
+          "id": "15bef15b256eba827a7d464580e522ca5dd5016e",
+          "title": "penso 在 sheprd 中打开了一个 Pull 请求 / penso opened a pull request in sheprd",
+          "url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+          "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:17:03Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5944,
-      "importance": 0.5944,
-      "importance_score": 0.5944,
+      "score": 0.6233,
+      "importance": 0.6233,
+      "importance_score": 0.6233,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.75,
-        "recency": 0.7218,
+        "ai_relevance": 0.67,
+        "recency": 0.9863,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T15:29:30Z",
-      "latest_at": "2026-12-26T16:47:50.447000Z",
+      "earliest_at": "2026-12-27T02:17:03Z",
+      "latest_at": "2026-12-27T02:27:25Z",
       "primary_item": {
-        "id": "49c0fbd8c713054b73a421acec1e0192ba9dadf7",
-        "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "id": "d63eb5accdc3394e653788a0a9337a6a83117891",
+        "title": "penso 对拉取请求 sheprd-labs/sheprd#2724 发表了评论 / penso commented on pull request sheprd-labs/sheprd#2724",
+        "url": "https://github.com/sheprd-labs/sheprd/pull/2724",
+        "source": "Fabien Penso|moltis个人AI助手/个人AI网关|openclaw类似",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_c16900686a4a",
+      "title": "我让我的人工智能抓取了整个论坛——现在它递归地从亚马逊订购 A1 酱。 / I let my Ai scrape this entire forum - now it's recursively ordering A1 sauce from amazon.",
+      "url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+      "primary_url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+      "source": "godlikeproductions.com| Forum 1",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "735d8e763bfea4007155ace33eff3ae99cb61068",
+          "title": "我让我的人工智能抓取了整个论坛——现在它递归地从亚马逊订购 A1 酱。 / I let my Ai scrape this entire forum - now it's recursively ordering A1 sauce from amazon.",
+          "url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:01:12Z"
+        },
+        {
+          "id": "90f1d54c485c3567bfaa73606d1c606115532277",
+          "title": "我让我的人工智能抓取了整个论坛——现在它递归地从亚马逊订购 A1 酱。 （固定） / I let my Ai scrape this entire forum - now it's recursively ordering A1 sauce from amazon. (Pinned)",
+          "url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:19:07Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "godlikeproductions.com| Forum 1"
+      ],
+      "items": [
+        {
+          "id": "735d8e763bfea4007155ace33eff3ae99cb61068",
+          "title": "我让我的人工智能抓取了整个论坛——现在它递归地从亚马逊订购 A1 酱。 / I let my Ai scrape this entire forum - now it's recursively ordering A1 sauce from amazon.",
+          "url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:01:12Z"
+        },
+        {
+          "id": "90f1d54c485c3567bfaa73606d1c606115532277",
+          "title": "我让我的人工智能抓取了整个论坛——现在它递归地从亚马逊订购 A1 酱。 （固定） / I let my Ai scrape this entire forum - now it's recursively ordering A1 sauce from amazon. (Pinned)",
+          "url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+          "source": "godlikeproductions.com| Forum 1",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:19:07Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6196,
+      "importance": 0.6196,
+      "importance_score": 0.6196,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9681,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T23:19:07Z",
+      "latest_at": "2026-12-27T02:01:12Z",
+      "primary_item": {
+        "id": "735d8e763bfea4007155ace33eff3ae99cb61068",
+        "title": "我让我的人工智能抓取了整个论坛——现在它递归地从亚马逊订购 A1 酱。 / I let my Ai scrape this entire forum - now it's recursively ordering A1 sauce from amazon.",
+        "url": "https://www.godlikeproductions.com/forum1/message6244388/pg1",
+        "source": "godlikeproductions.com| Forum 1",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_287c93a0c873",
+      "title": "AI能否取代真人影视？微短剧风靡全球观众，中国走在前列 - South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "primary_url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "source": "Buzzing|国外社交媒体热榜",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "fbdafc17e68c7ed4a6a91527e55b369a3fa2b923",
+          "title": "AI能否取代真人影视？微短剧风靡全球观众，中国走在前列 - South China Morning Post",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+          "source": "Buzzing|国外社交媒体热榜",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:00:10Z"
+        },
+        {
+          "id": "bb9d1180cbf0cbdd2f3bb58f9b035beeb16d0af4",
+          "title": "AI能否取代真人影视？微短剧风靡全球观众，中国走在前列 - South China Morning Post / Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+          "source": "南华早报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:00:10Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Buzzing|国外社交媒体热榜",
+        "南华早报"
+      ],
+      "items": [
+        {
+          "id": "fbdafc17e68c7ed4a6a91527e55b369a3fa2b923",
+          "title": "AI能否取代真人影视？微短剧风靡全球观众，中国走在前列 - South China Morning Post",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+          "source": "Buzzing|国外社交媒体热榜",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:00:10Z"
+        },
+        {
+          "id": "bb9d1180cbf0cbdd2f3bb58f9b035beeb16d0af4",
+          "title": "AI能否取代真人影视？微短剧风靡全球观众，中国走在前列 - South China Morning Post / Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+          "source": "南华早报",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:00:10Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5861,
+      "importance": 0.5861,
+      "importance_score": 0.5861,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.8007,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T22:00:10Z",
+      "latest_at": "2026-12-26T22:00:10Z",
+      "primary_item": {
+        "id": "fbdafc17e68c7ed4a6a91527e55b369a3fa2b923",
+        "title": "AI能否取代真人影视？微短剧风靡全球观众，中国走在前列 - South China Morning Post",
+        "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
         "source": "Buzzing|国外社交媒体热榜",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_3706ba8bb896",
+      "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "url": "https://www.ithome.com/1/048/001.htm",
+      "primary_url": "https://www.ithome.com/1/048/001.htm",
+      "source": "IT之家",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "afce09209a56f35cc9fef756fc047c50a7281761",
+          "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+          "url": "https://www.ithome.com/1/048/001.htm",
+          "source": "IT之家",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:26:19Z"
+        },
+        {
+          "id": "2a9786c74eae6c8c4385e4afde39996dae31a1a2",
+          "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+          "url": "https://www.ithome.com/1/048/001.htm",
+          "source": "IT之家",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:26:19Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "IT之家"
+      ],
+      "items": [
+        {
+          "id": "afce09209a56f35cc9fef756fc047c50a7281761",
+          "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+          "url": "https://www.ithome.com/1/048/001.htm",
+          "source": "IT之家",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:26:19Z"
+        },
+        {
+          "id": "2a9786c74eae6c8c4385e4afde39996dae31a1a2",
+          "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+          "url": "https://www.ithome.com/1/048/001.htm",
+          "source": "IT之家",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:26:19Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6101,
+      "importance": 0.6101,
+      "importance_score": 0.6101,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.8606,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T23:26:19Z",
+      "latest_at": "2026-12-26T23:26:19Z",
+      "primary_item": {
+        "id": "afce09209a56f35cc9fef756fc047c50a7281761",
+        "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+        "url": "https://www.ithome.com/1/048/001.htm",
+        "source": "IT之家",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_f5bf2877bec7",
+      "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
+      "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/aa26652db0...bf9751e31d",
+      "primary_url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/aa26652db0...bf9751e31d",
+      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "1b4b038fc4993604fa91f71bfe112f020b47580f",
+          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
+          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/aa26652db0...bf9751e31d",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:37:31Z"
+        },
+        {
+          "id": "9b9b651e12657be35c1c7bc38358f9c44110e1e3",
+          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
+          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/5195d44e7b...78d4e1ce9b",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:00:12Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
+      ],
+      "items": [
+        {
+          "id": "1b4b038fc4993604fa91f71bfe112f020b47580f",
+          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
+          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/aa26652db0...bf9751e31d",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T23:37:31Z"
+        },
+        {
+          "id": "9b9b651e12657be35c1c7bc38358f9c44110e1e3",
+          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
+          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/5195d44e7b...78d4e1ce9b",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T22:00:12Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6087,
+      "importance": 0.6087,
+      "importance_score": 0.6087,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.7,
+        "recency": 0.8683,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T22:00:12Z",
+      "latest_at": "2026-12-26T23:37:31Z",
+      "primary_item": {
+        "id": "1b4b038fc4993604fa91f71bfe112f020b47580f",
+        "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
+        "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/aa26652db0...bf9751e31d",
+        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
         "source_name": "OPML RSS"
       }
     },
@@ -888,14 +1387,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5929,
-      "importance": 0.5929,
-      "importance_score": 0.5929,
+      "score": 0.5653,
+      "importance": 0.5653,
+      "importance_score": 0.5653,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.7,
-        "recency": 0.7894,
+        "recency": 0.6515,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -983,14 +1482,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.585,
-      "importance": 0.585,
-      "importance_score": 0.585,
+      "score": 0.5574,
+      "importance": 0.5574,
+      "importance_score": 0.5574,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 0.6701,
+        "recency": 0.5322,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1060,14 +1559,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5818,
-      "importance": 0.5818,
-      "importance_score": 0.5818,
+      "score": 0.5542,
+      "importance": 0.5542,
+      "importance_score": 0.5542,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.73,
-        "recency": 0.6888,
+        "recency": 0.5508,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1137,14 +1636,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5777,
-      "importance": 0.5777,
-      "importance_score": 0.5777,
+      "score": 0.5501,
+      "importance": 0.5501,
+      "importance_score": 0.5501,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.6986,
+        "recency": 0.5607,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1158,472 +1657,6 @@
         "title": "DeepSeek Harness dsh-v0.4.0-rc.1 (预发布)",
         "url": "https://news.daheiai.com/changelog_detail.php?id=DeepSeek+Harness%3A498603772",
         "source": "大黑AI工具速报",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_3ad855db3fd7",
-      "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
-      "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/0220cae51b...f2507f70c2",
-      "primary_url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/0220cae51b...f2507f70c2",
-      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "8810cc714f113697c419cce1db8b5fdedb18ebf1",
-          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
-          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/0220cae51b...f2507f70c2",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:43:17Z"
-        },
-        {
-          "id": "f23d0a40a9555f4055c29fa178710e9f42f6ee25",
-          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
-          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/f7619076e0...57017f03ee",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T13:39:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
-      ],
-      "items": [
-        {
-          "id": "8810cc714f113697c419cce1db8b5fdedb18ebf1",
-          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
-          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/0220cae51b...f2507f70c2",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:43:17Z"
-        },
-        {
-          "id": "f23d0a40a9555f4055c29fa178710e9f42f6ee25",
-          "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
-          "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/f7619076e0...57017f03ee",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T13:39:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5704,
-      "importance": 0.5704,
-      "importance_score": 0.5704,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.677,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T13:39:19Z",
-      "latest_at": "2026-12-26T15:43:17Z",
-      "primary_item": {
-        "id": "8810cc714f113697c419cce1db8b5fdedb18ebf1",
-        "title": "Dicklesworthstone 推送了 remote_compilation_helper / Dicklesworthstone pushed remote_compilation_helper",
-        "url": "https://github.com/Dicklesworthstone/remote_compilation_helper/compare/0220cae51b...f2507f70c2",
-        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_aa7ae2df9d4e",
-      "title": "paoloanzn 为 paoloanzn/microcodex 做出了贡献 / paoloanzn contributed to paoloanzn/microcodex",
-      "url": "https://github.com/paoloanzn/microcodex/pull/86",
-      "primary_url": "https://github.com/paoloanzn/microcodex/pull/86",
-      "source": "paoloanzn",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "47704a22ef30cdc7ecdca9ac213f2de85191783d",
-          "title": "paoloanzn 为 paoloanzn/microcodex 做出了贡献 / paoloanzn contributed to paoloanzn/microcodex",
-          "url": "https://github.com/paoloanzn/microcodex/pull/86",
-          "source": "paoloanzn",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:02:43Z"
-        },
-        {
-          "id": "eae232ee3a4b16c071027858be530e494ca6ffd5",
-          "title": "paoloanzn 在 microcodex 中打开了一个拉取请求 / paoloanzn opened a pull request in microcodex",
-          "url": "https://github.com/paoloanzn/microcodex/pull/86",
-          "source": "paoloanzn",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:02:43Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "paoloanzn"
-      ],
-      "items": [
-        {
-          "id": "47704a22ef30cdc7ecdca9ac213f2de85191783d",
-          "title": "paoloanzn 为 paoloanzn/microcodex 做出了贡献 / paoloanzn contributed to paoloanzn/microcodex",
-          "url": "https://github.com/paoloanzn/microcodex/pull/86",
-          "source": "paoloanzn",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:02:43Z"
-        },
-        {
-          "id": "eae232ee3a4b16c071027858be530e494ca6ffd5",
-          "title": "paoloanzn 在 microcodex 中打开了一个拉取请求 / paoloanzn opened a pull request in microcodex",
-          "url": "https://github.com/paoloanzn/microcodex/pull/86",
-          "source": "paoloanzn",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:02:43Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5678,
-      "importance": 0.5678,
-      "importance_score": 0.5678,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.6488,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:02:43Z",
-      "latest_at": "2026-12-26T15:02:43Z",
-      "primary_item": {
-        "id": "47704a22ef30cdc7ecdca9ac213f2de85191783d",
-        "title": "paoloanzn 为 paoloanzn/microcodex 做出了贡献 / paoloanzn contributed to paoloanzn/microcodex",
-        "url": "https://github.com/paoloanzn/microcodex/pull/86",
-        "source": "paoloanzn",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_4d9a1f0f0929",
-      "title": "RTX 4070也能60帧实时路径追踪！独立开发者展示AI渲染新技术：仅需万个权重",
-      "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-      "primary_url": "https://news.mydrivers.com/1/1176/1176264.htm",
-      "source": "数码 | 快科技资讯_最新资讯",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "99ecd21d479762246d40e4492b54d0678e142613",
-          "title": "RTX 4070也能60帧实时路径追踪！独立开发者展示AI渲染新技术：仅需万个权重",
-          "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-          "source": "数码 | 快科技资讯_最新资讯",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T18:48:55Z"
-        },
-        {
-          "id": "00b3985095d4415fa25df4358d954559a2266ac9",
-          "title": "RTX 4070 也能 60 帧实时路径追踪！独立开发者展示 AI 渲染新技术：仅需万个权重",
-          "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI",
-        "数码 | 快科技资讯_最新资讯"
-      ],
-      "items": [
-        {
-          "id": "99ecd21d479762246d40e4492b54d0678e142613",
-          "title": "RTX 4070也能60帧实时路径追踪！独立开发者展示AI渲染新技术：仅需万个权重",
-          "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-          "source": "数码 | 快科技资讯_最新资讯",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T18:48:55Z"
-        },
-        {
-          "id": "00b3985095d4415fa25df4358d954559a2266ac9",
-          "title": "RTX 4070 也能 60 帧实时路径追踪！独立开发者展示 AI 渲染新技术：仅需万个权重",
-          "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5962,
-      "importance": 0.5962,
-      "importance_score": 0.5962,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.8059,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:08:49.920434Z",
-      "latest_at": "2026-12-26T18:48:55Z",
-      "primary_item": {
-        "id": "99ecd21d479762246d40e4492b54d0678e142613",
-        "title": "RTX 4070也能60帧实时路径追踪！独立开发者展示AI渲染新技术：仅需万个权重",
-        "url": "https://news.mydrivers.com/1/1176/1176264.htm",
-        "source": "数码 | 快科技资讯_最新资讯",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_439431158980",
-      "title": "腾林主演 rysana-os/ftlc / teng-lin starred rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "primary_url": "https://github.com/rysana-os/ftlc",
-      "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "b466835048abd119f3667e990b2d72cdaa1a3d90",
-          "title": "腾林主演 rysana-os/ftlc / teng-lin starred rysana-os/ftlc",
-          "url": "https://github.com/rysana-os/ftlc",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:28:49Z"
-        },
-        {
-          "id": "86f1ac6e247680a1999d31c3bdd55f4be666aa16",
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "url": "https://github.com/rysana-os/ftlc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T02:35:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]"
-      ],
-      "items": [
-        {
-          "id": "b466835048abd119f3667e990b2d72cdaa1a3d90",
-          "title": "腾林主演 rysana-os/ftlc / teng-lin starred rysana-os/ftlc",
-          "url": "https://github.com/rysana-os/ftlc",
-          "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T15:28:49Z"
-        },
-        {
-          "id": "86f1ac6e247680a1999d31c3bdd55f4be666aa16",
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "url": "https://github.com/rysana-os/ftlc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T02:35:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5594,
-      "importance": 0.5594,
-      "importance_score": 0.5594,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.6669,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T02:35:56Z",
-      "latest_at": "2026-12-26T15:28:49Z",
-      "primary_item": {
-        "id": "b466835048abd119f3667e990b2d72cdaa1a3d90",
-        "title": "腾林主演 rysana-os/ftlc / teng-lin starred rysana-os/ftlc",
-        "url": "https://github.com/rysana-os/ftlc",
-        "source": "Teng Lin|[redacted-email]|[晶泰科技XtalPi Inc|AI+药物化学]",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_cba9a4f4f7ff",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "Buzzing|国外社交媒体热榜",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "efa12a8f980eb03907a86db53f529602cbcdef6b",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Buzzing|国外社交媒体热榜",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T17:35:38.886000Z"
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Buzzing|国外社交媒体热榜",
-        "Hacker News"
-      ],
-      "items": [
-        {
-          "id": "efa12a8f980eb03907a86db53f529602cbcdef6b",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Buzzing|国外社交媒体热榜",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T17:35:38.886000Z"
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.589,
-      "importance": 0.589,
-      "importance_score": 0.589,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.755,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T17:35:38.886000Z",
-      "primary_item": {
-        "id": "efa12a8f980eb03907a86db53f529602cbcdef6b",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "Buzzing|国外社交媒体热榜",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_2b0e4f6e1f98",
-      "title": "AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 / AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "primary_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "source": "数码 | 测评网站 | toms",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "eaf667dfb231b5b3a2a136d5a52e39c72b1fed01",
-          "title": "AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 / AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-          "source": "数码 | 测评网站 | toms",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T14:00:00Z"
-        },
-        {
-          "id": "7dad0b6456961f661b4a0d66aaef124c84622ef2",
-          "title": "AI 初创公司将 26.4B 推理模型塞入无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 — Neutrino-2 每秒达到 102 个令牌，但早期测试人员报告存在无限循环 / AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-          "source": "Tomshardware",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T14:00:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Tomshardware",
-        "数码 | 测评网站 | toms"
-      ],
-      "items": [
-        {
-          "id": "eaf667dfb231b5b3a2a136d5a52e39c72b1fed01",
-          "title": "AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 / AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-          "source": "数码 | 测评网站 | toms",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T14:00:00Z"
-        },
-        {
-          "id": "7dad0b6456961f661b4a0d66aaef124c84622ef2",
-          "title": "AI 初创公司将 26.4B 推理模型塞入无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 — Neutrino-2 每秒达到 102 个令牌，但早期测试人员报告存在无限循环 / AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-          "source": "Tomshardware",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T14:00:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.556,
-      "importance": 0.556,
-      "importance_score": 0.556,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.6052,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T14:00:00Z",
-      "latest_at": "2026-12-26T14:00:00Z",
-      "primary_item": {
-        "id": "eaf667dfb231b5b3a2a136d5a52e39c72b1fed01",
-        "title": "AI 初创公司将 26.4B 推理模型填充到无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 / AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-        "source": "数码 | 测评网站 | toms",
         "source_name": "OPML RSS"
       }
     }
