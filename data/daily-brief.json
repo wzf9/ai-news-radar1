@@ -1,69 +1,371 @@
 {
-  "generated_at": "2026-12-27T21:18:19.223151Z",
+  "generated_at": "2026-12-28T20:40:49.095147Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
+      "story_id": "story_1710eb37c656",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "primary_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1886ec22e3e594e3636ac4f7e66dc527464760cb",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-28T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "1886ec22e3e594e3636ac4f7e66dc527464760cb",
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-28T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.822,
+      "importance": 0.822,
+      "importance_score": 0.822,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.805,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T16:00:00Z",
+      "latest_at": "2026-12-28T16:00:00Z",
+      "primary_item": {
+        "id": "1886ec22e3e594e3636ac4f7e66dc527464760cb",
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_fd9c32f41659",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "primary_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-28T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-28T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.822,
+      "importance": 0.822,
+      "importance_score": 0.822,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.805,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T16:00:00Z",
+      "latest_at": "2026-12-28T16:00:00Z",
+      "primary_item": {
+        "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
+        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d6c9eb5af01e",
+      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+      "url": "https://www.aibase.com/news/43143",
+      "primary_url": "https://www.aibase.com/news/43143",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "url": "https://www.aibase.com/news/43143",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T18:40:49.095147Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "url": "https://www.aibase.com/news/43143",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T18:40:49.095147Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7953,
+      "importance": 0.7953,
+      "importance_score": 0.7953,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9167,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T18:40:49.095147Z",
+      "latest_at": "2026-12-28T18:40:49.095147Z",
+      "primary_item": {
+        "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+        "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "url": "https://www.aibase.com/news/43143",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_037f096d8d43",
+      "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+      "url": "https://www.aibase.com/news/43142",
+      "primary_url": "https://www.aibase.com/news/43142",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
+          "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "url": "https://www.aibase.com/news/43142",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T17:40:49.095147Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
+          "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "url": "https://www.aibase.com/news/43142",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T17:40:49.095147Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.787,
+      "importance": 0.787,
+      "importance_score": 0.787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.875,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T17:40:49.095147Z",
+      "latest_at": "2026-12-28T17:40:49.095147Z",
+      "primary_item": {
+        "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
+        "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+        "url": "https://www.aibase.com/news/43142",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_1cf571bb2b5e",
+      "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+      "url": "https://www.aibase.com/news/43141",
+      "primary_url": "https://www.aibase.com/news/43141",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
+          "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "url": "https://www.aibase.com/news/43141",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
+          "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "url": "https://www.aibase.com/news/43141",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7787,
+      "importance": 0.7787,
+      "importance_score": 0.7787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8333,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T16:40:49.095147Z",
+      "latest_at": "2026-12-28T16:40:49.095147Z",
+      "primary_item": {
+        "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
+        "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+        "url": "https://www.aibase.com/news/43141",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
       "story_id": "story_c56b58e9d916",
-      "title": "第2461期 - 2026-12-28 04:02",
-      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0402",
-      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0402",
+      "title": "第2467期 - 2026-12-29 04:02",
+      "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0402",
+      "primary_url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0402",
       "source": "大黑AI速报",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "77abc5dd80e82767dd09d2a28fdbebb5d0eb531c",
-          "title": "第2461期 - 2026-12-28 04:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0402",
+          "id": "4afdef6a7edc108b0d6ad38af1ac0795e21f1b8a",
+          "title": "第2467期 - 2026-12-29 04:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0402",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:02:05Z"
+          "published_at": "2026-12-28T20:02:04Z"
         },
         {
-          "id": "6e60f453001b3b1a7b03eeb4d512911f6d2057dd",
-          "title": "第2460期 - 2026-12-28 00:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0001",
+          "id": "5f51a2847cfa25640e8f189834d80479cb44271f",
+          "title": "第2466期 - 2026-12-29 00:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0001",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:01:58Z"
+          "published_at": "2026-12-28T16:01:44Z"
         },
         {
-          "id": "3fdfe57eb268890aadc3618132ab8c9c3cc27ac3",
-          "title": "第2459期 - 2026-12-27 20:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_2001",
+          "id": "5dae64fc9c7b612fc3c5be4703fa1826e2603cce",
+          "title": "第2465期 - 2026-12-28 20:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_2001",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:01:43Z"
+          "published_at": "2026-12-28T12:01:53Z"
         },
         {
-          "id": "42839b2e87fb88ff8ce879ce7c5cb6f65f83b841",
-          "title": "第2458期 - 2026-12-27 16:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_1601",
+          "id": "04955a61f817659e35a4e5d50b70f3c3e5258030",
+          "title": "第2464期 - 2026-12-28 16:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_1601",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:01:36Z"
+          "published_at": "2026-12-28T08:01:27Z"
         },
         {
-          "id": "25153afa924e4be4f0fc42cbb161c10102213df8",
-          "title": "第2457期 - 2026-12-27 12:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_1202",
+          "id": "7f7652b3591fa480a907a41cd614ee232bdb91e9",
+          "title": "第2463期 - 2026-12-28 12:04",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_1204",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T04:02:43Z"
+          "published_at": "2026-12-28T04:04:14Z"
         },
         {
-          "id": "dbb0aa5b7260631225a185901d1d1130a35c390d",
-          "title": "第2456期 - 2026-12-27 08:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
+          "id": "e227f000b9ab7112705be90d920bc4d46b58fc36",
+          "title": "第2462期 - 2026-12-28 08:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0801",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T00:02:40Z"
+          "published_at": "2026-12-28T00:01:16Z"
         }
       ],
       "source_count": 6,
@@ -72,759 +374,590 @@
       ],
       "items": [
         {
-          "id": "77abc5dd80e82767dd09d2a28fdbebb5d0eb531c",
-          "title": "第2461期 - 2026-12-28 04:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0402",
+          "id": "4afdef6a7edc108b0d6ad38af1ac0795e21f1b8a",
+          "title": "第2467期 - 2026-12-29 04:02",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0402",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:02:05Z"
+          "published_at": "2026-12-28T20:02:04Z"
         },
         {
-          "id": "6e60f453001b3b1a7b03eeb4d512911f6d2057dd",
-          "title": "第2460期 - 2026-12-28 00:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0001",
+          "id": "5f51a2847cfa25640e8f189834d80479cb44271f",
+          "title": "第2466期 - 2026-12-29 00:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0001",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:01:58Z"
+          "published_at": "2026-12-28T16:01:44Z"
         },
         {
-          "id": "3fdfe57eb268890aadc3618132ab8c9c3cc27ac3",
-          "title": "第2459期 - 2026-12-27 20:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_2001",
+          "id": "5dae64fc9c7b612fc3c5be4703fa1826e2603cce",
+          "title": "第2465期 - 2026-12-28 20:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_2001",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:01:43Z"
+          "published_at": "2026-12-28T12:01:53Z"
         },
         {
-          "id": "42839b2e87fb88ff8ce879ce7c5cb6f65f83b841",
-          "title": "第2458期 - 2026-12-27 16:01",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_1601",
+          "id": "04955a61f817659e35a4e5d50b70f3c3e5258030",
+          "title": "第2464期 - 2026-12-28 16:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_1601",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:01:36Z"
+          "published_at": "2026-12-28T08:01:27Z"
         },
         {
-          "id": "25153afa924e4be4f0fc42cbb161c10102213df8",
-          "title": "第2457期 - 2026-12-27 12:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_1202",
+          "id": "7f7652b3591fa480a907a41cd614ee232bdb91e9",
+          "title": "第2463期 - 2026-12-28 12:04",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_1204",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T04:02:43Z"
+          "published_at": "2026-12-28T04:04:14Z"
         },
         {
-          "id": "dbb0aa5b7260631225a185901d1d1130a35c390d",
-          "title": "第2456期 - 2026-12-27 08:02",
-          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-27_0802",
+          "id": "e227f000b9ab7112705be90d920bc4d46b58fc36",
+          "title": "第2462期 - 2026-12-28 08:01",
+          "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0801",
           "source": "大黑AI速报",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T00:02:40Z"
+          "published_at": "2026-12-28T00:01:16Z"
         }
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6904,
-      "importance": 0.6904,
-      "importance_score": 0.6904,
+      "score": 0.6956,
+      "importance": 0.6956,
+      "importance_score": 0.6956,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 0.9471,
+        "recency": 0.9731,
         "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T00:02:40Z",
-      "latest_at": "2026-12-27T20:02:05Z",
+      "earliest_at": "2026-12-28T00:01:16Z",
+      "latest_at": "2026-12-28T20:02:04Z",
       "primary_item": {
-        "id": "77abc5dd80e82767dd09d2a28fdbebb5d0eb531c",
-        "title": "第2461期 - 2026-12-28 04:02",
-        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-28_0402",
+        "id": "4afdef6a7edc108b0d6ad38af1ac0795e21f1b8a",
+        "title": "第2467期 - 2026-12-29 04:02",
+        "url": "https://news.daheiai.com/realtime.php?file=quick_2026-12-29_0402",
         "source": "大黑AI速报",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_1aaf3cbed4e5",
-      "title": "AI债务保险飙升至创纪录水平",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "story_id": "story_46e7338f271f",
+      "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+      "url": "https://www.aibase.com/news/43139",
+      "primary_url": "https://www.aibase.com/news/43139",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
+          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "url": "https://www.aibase.com/news/43139",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
+          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "url": "https://www.aibase.com/news/43139",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7787,
+      "importance": 0.7787,
+      "importance_score": 0.7787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8333,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T16:40:49.095147Z",
+      "latest_at": "2026-12-28T16:40:49.095147Z",
+      "primary_item": {
+        "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
+        "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+        "url": "https://www.aibase.com/news/43139",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_774f7412d1a3",
+      "title": "盘点2026年GitHub最火的50大开源项目，附实机演示和个人点评 #ai #人工智能 #科技 #计算机 #编程 #agent",
+      "url": "https://www.youtube.com/watch?v=9k1MED1xb6k",
+      "primary_url": "https://www.youtube.com/watch?v=9k1MED1xb6k",
+      "source": "技术爬爬虾  TechShrimp",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "26c9d2dbb0aa97642410e536c6948572c121bd2c",
+          "title": "xQc Forces His AI to Make Music for His Vibecoded Game",
+          "url": "https://www.youtube.com/watch?v=U1uXpzKggEo",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T15:19:20Z"
+        },
+        {
+          "id": "c57cbea41ed2fcc95fed5dffcbdc7777b019bbf6",
+          "title": "盘点2026年GitHub最火的50大开源项目，附实机演示和个人点评 #ai #人工智能 #科技 #计算机 #编程 #agent",
+          "url": "https://www.youtube.com/watch?v=9k1MED1xb6k",
+          "source": "技术爬爬虾  TechShrimp",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T14:06:18Z"
+        },
+        {
+          "id": "57ead6f3fb9d477aab0dad14b245cfbce69b1080",
+          "title": "Will AI solve economics in 2027? (feat Alex Tabarrok)",
+          "url": "https://www.youtube.com/watch?v=uN2ZHIFCWmE",
+          "source": "Aniket Panjwani|西北大学经济学博士、前Zelle机器学习工程师|ai-mba.io|《Using Claude Code with Stata — an Economist's Guide",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T14:00:05Z"
+        },
+        {
+          "id": "07fb5dc6dd66c12191e303e80b7210ceea4fa7cb",
+          "title": "转眼2026结束了！用Gemini Agent一键剪出甬哥TG频道这一年的回顾！",
+          "url": "https://www.youtube.com/watch?v=D7FQXvrw8zA",
+          "source": "RSS",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T10:21:17Z"
+        },
+        {
+          "id": "8bc98c6d10ba5ae031f3bf41490e14d320ef9a28",
+          "title": "Ollama Agent Setup: Free Local Claude Code?",
+          "url": "https://www.youtube.com/watch?v=95xwX-Laq7Q",
+          "source": "Mervin Praison | 国外AI测评",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T09:37:05Z"
+        },
+        {
+          "id": "3ac9556f0ec74df3ea4a5b1bd68e39b9820d19d3",
+          "title": "AI Literacy Will Define Enterprise Readiness | Vikas Singh, CBRE",
+          "url": "https://www.youtube.com/watch?v=W91U-0K0WQU",
+          "source": "数码 | 联想官方",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T06:09:46Z"
+        },
+        {
+          "id": "db12d8f745359b8c25bc17936e50298b9fe22c1b",
+          "title": "xQc does INTENSE research for his new AI game with Skydive",
+          "url": "https://www.youtube.com/watch?v=nI4qp7cj5WQ",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T03:45:03Z"
+        },
+        {
+          "id": "74cb173ccaa49dd66e5d3cfbd2d8b4d9a3e527d4",
+          "title": "xQc made his own AI sweatshop..",
+          "url": "https://www.youtube.com/watch?v=tfPjY-g26sI",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T00:45:17Z"
+        },
+        {
+          "id": "a0b58ae13dfa9e3bc752deb67d67e4533417f961",
+          "title": "xQc Shows Off the Latest Progress on His AI Games",
+          "url": "https://www.youtube.com/watch?v=tfV7joZRnQs",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T23:45:30Z"
+        }
+      ],
+      "source_count": 9,
+      "source_names": [
+        "Aniket Panjwani|西北大学经济学博士、前Zelle机器学习工程师|ai-mba.io|《Using Claude Code with Stata — an Economist's Guide",
+        "Mervin Praison | 国外AI测评",
+        "RSS",
+        "xQc",
+        "技术爬爬虾  TechShrimp",
+        "数码 | 联想官方"
+      ],
+      "items": [
+        {
+          "id": "26c9d2dbb0aa97642410e536c6948572c121bd2c",
+          "title": "xQc Forces His AI to Make Music for His Vibecoded Game",
+          "url": "https://www.youtube.com/watch?v=U1uXpzKggEo",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T15:19:20Z"
+        },
+        {
+          "id": "c57cbea41ed2fcc95fed5dffcbdc7777b019bbf6",
+          "title": "盘点2026年GitHub最火的50大开源项目，附实机演示和个人点评 #ai #人工智能 #科技 #计算机 #编程 #agent",
+          "url": "https://www.youtube.com/watch?v=9k1MED1xb6k",
+          "source": "技术爬爬虾  TechShrimp",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T14:06:18Z"
+        },
+        {
+          "id": "57ead6f3fb9d477aab0dad14b245cfbce69b1080",
+          "title": "Will AI solve economics in 2027? (feat Alex Tabarrok)",
+          "url": "https://www.youtube.com/watch?v=uN2ZHIFCWmE",
+          "source": "Aniket Panjwani|西北大学经济学博士、前Zelle机器学习工程师|ai-mba.io|《Using Claude Code with Stata — an Economist's Guide",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T14:00:05Z"
+        },
+        {
+          "id": "07fb5dc6dd66c12191e303e80b7210ceea4fa7cb",
+          "title": "转眼2026结束了！用Gemini Agent一键剪出甬哥TG频道这一年的回顾！",
+          "url": "https://www.youtube.com/watch?v=D7FQXvrw8zA",
+          "source": "RSS",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T10:21:17Z"
+        },
+        {
+          "id": "8bc98c6d10ba5ae031f3bf41490e14d320ef9a28",
+          "title": "Ollama Agent Setup: Free Local Claude Code?",
+          "url": "https://www.youtube.com/watch?v=95xwX-Laq7Q",
+          "source": "Mervin Praison | 国外AI测评",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T09:37:05Z"
+        },
+        {
+          "id": "3ac9556f0ec74df3ea4a5b1bd68e39b9820d19d3",
+          "title": "AI Literacy Will Define Enterprise Readiness | Vikas Singh, CBRE",
+          "url": "https://www.youtube.com/watch?v=W91U-0K0WQU",
+          "source": "数码 | 联想官方",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T06:09:46Z"
+        },
+        {
+          "id": "db12d8f745359b8c25bc17936e50298b9fe22c1b",
+          "title": "xQc does INTENSE research for his new AI game with Skydive",
+          "url": "https://www.youtube.com/watch?v=nI4qp7cj5WQ",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T03:45:03Z"
+        },
+        {
+          "id": "74cb173ccaa49dd66e5d3cfbd2d8b4d9a3e527d4",
+          "title": "xQc made his own AI sweatshop..",
+          "url": "https://www.youtube.com/watch?v=tfPjY-g26sI",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T00:45:17Z"
+        },
+        {
+          "id": "a0b58ae13dfa9e3bc752deb67d67e4533417f961",
+          "title": "xQc Shows Off the Latest Progress on His AI Games",
+          "url": "https://www.youtube.com/watch?v=tfV7joZRnQs",
+          "source": "xQc",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T23:45:30Z"
+        }
+      ],
+      "item_count": 9,
+      "duplicate_count": 9,
+      "score": 0.6852,
+      "importance": 0.6852,
+      "importance_score": 0.6852,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.8,
+        "recency": 0.726,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-27T23:45:30Z",
+      "latest_at": "2026-12-28T15:19:20Z",
+      "primary_item": {
+        "id": "c57cbea41ed2fcc95fed5dffcbdc7777b019bbf6",
+        "title": "盘点2026年GitHub最火的50大开源项目，附实机演示和个人点评 #ai #人工智能 #科技 #计算机 #编程 #agent",
+        "url": "https://www.youtube.com/watch?v=9k1MED1xb6k",
+        "source": "技术爬爬虾  TechShrimp",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_c31255950974",
+      "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "primary_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
       "source": "Buzzing|国外社交媒体热榜",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "99781a42a2b7623ad231a79d755a91cf6f96a10c",
-          "title": "AI债务保险飙升至创纪录水平",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "id": "e2fafcc5d5acc4e7d2d4394468e3dc6e4dcac917",
+          "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
           "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T17:36:01.539000Z"
+          "published_at": "2026-12-28T17:20:02.666000Z"
         },
         {
-          "id": "b0df6e0e2c8989ca9158f627a3e0817054bff506",
-          "title": "AI债务保险飙升至创纪录水平 / AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "source": "FT 英文",
+          "id": "bd43c4dfa31f482f617698717e6c7f9b671f672b",
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://www.wilderssecurity.com/threads/2026-was-the-year-that-ai-changed-security-forever.461687",
+          "source": "软件安全|Wilders Security Forums",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T17:00:00Z"
+          "published_at": "2026-12-28T17:13:05Z"
         },
         {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "source": "Hacker News",
+          "id": "dad8093390e875589481d5ae8ac7f004bf1f0cbd",
+          "title": "2026年是人工智能永远改变安全格局的一年",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "Buzzing|国外社交媒体热榜",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T13:19:41.755000Z"
+        },
+        {
+          "id": "7f4300d6a349c771d8ec6fca00731c0d381e27bc",
+          "title": "2026年是人工智能永远改变安全格局的一年 / 2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "Ars Technica",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z"
-        },
-        {
-          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://news.ycombinator.com/item?id=51077249",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T19:28:49Z"
+          "published_at": "2026-12-28T13:00:38Z"
         }
       ],
       "source_count": 4,
       "source_names": [
+        "Ars Technica",
         "Buzzing|国外社交媒体热榜",
-        "FT 英文",
-        "Hacker News",
-        "hackernews"
+        "软件安全|Wilders Security Forums"
       ],
       "items": [
         {
-          "id": "99781a42a2b7623ad231a79d755a91cf6f96a10c",
-          "title": "AI债务保险飙升至创纪录水平",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "id": "e2fafcc5d5acc4e7d2d4394468e3dc6e4dcac917",
+          "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
           "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T17:36:01.539000Z"
+          "published_at": "2026-12-28T17:20:02.666000Z"
         },
         {
-          "id": "b0df6e0e2c8989ca9158f627a3e0817054bff506",
-          "title": "AI债务保险飙升至创纪录水平 / AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "source": "FT 英文",
+          "id": "bd43c4dfa31f482f617698717e6c7f9b671f672b",
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://www.wilderssecurity.com/threads/2026-was-the-year-that-ai-changed-security-forever.461687",
+          "source": "软件安全|Wilders Security Forums",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T17:00:00Z"
+          "published_at": "2026-12-28T17:13:05Z"
         },
         {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "source": "Hacker News",
+          "id": "dad8093390e875589481d5ae8ac7f004bf1f0cbd",
+          "title": "2026年是人工智能永远改变安全格局的一年",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "Buzzing|国外社交媒体热榜",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T13:19:41.755000Z"
+        },
+        {
+          "id": "7f4300d6a349c771d8ec6fca00731c0d381e27bc",
+          "title": "2026年是人工智能永远改变安全格局的一年 / 2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+          "source": "Ars Technica",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z"
-        },
-        {
-          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://news.ycombinator.com/item?id=51077249",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T19:28:49Z"
+          "published_at": "2026-12-28T13:00:38Z"
         }
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6451,
-      "importance": 0.6451,
-      "importance_score": 0.6451,
+      "score": 0.6601,
+      "importance": 0.6601,
+      "importance_score": 0.6601,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.8456,
+        "ai_relevance": 0.71,
+        "recency": 0.8606,
         "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T17:00:00Z",
-      "latest_at": "2026-12-27T19:28:49Z",
+      "earliest_at": "2026-12-28T13:00:38Z",
+      "latest_at": "2026-12-28T17:20:02.666000Z",
       "primary_item": {
-        "id": "99781a42a2b7623ad231a79d755a91cf6f96a10c",
-        "title": "AI债务保险飙升至创纪录水平",
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+        "id": "e2fafcc5d5acc4e7d2d4394468e3dc6e4dcac917",
+        "title": "2026年是人工智能永远改变安全领域的一年 - Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
         "source": "Buzzing|国外社交媒体热榜",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_d92d1139a2a8",
-      "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-      "url": "https://github.com/DEEIX-AI/Winc/pull/3009",
-      "primary_url": "https://github.com/DEEIX-AI/Winc/pull/3009",
-      "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-      "source_name": "OPML RSS",
+      "story_id": "story_e7e27c74ae44",
+      "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+      "url": "https://www.aibase.com/news/43137",
+      "primary_url": "https://www.aibase.com/news/43137",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "7c7b8f48b4a46a3eb17be6bd7d433e8ca3d5156d",
-          "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-          "url": "https://github.com/DEEIX-AI/Winc/pull/3009",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:41:25Z"
-        },
-        {
-          "id": "54f1ca202e2c8eca151b4031b4d63142ca1db2e2",
-          "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-          "url": "https://github.com/DEEIX-AI/Winc/pull/3005",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:41:34Z"
-        },
-        {
-          "id": "c497b336428e514cdd44eebdd82fa1b5fc525894",
-          "title": "chenyme 为 DEEIX-AI/winc-plugins 做出了贡献 / chenyme contributed to DEEIX-AI/winc-plugins",
-          "url": "https://github.com/DEEIX-AI/winc-plugins/pull/32",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T14:10:42Z"
-        },
-        {
-          "id": "4b7022723283f26678b9a06aff06aa0cb6f7bdc6",
-          "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-          "url": "https://github.com/DEEIX-AI/Winc/pull/2995",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:31:34Z"
+          "id": "ca03e5249020a14a30f9395f984789867f428543",
+          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "url": "https://www.aibase.com/news/43137",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 1,
       "source_names": [
-        "chenyme|基于 FastAPI 重构的 Grok2API"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "7c7b8f48b4a46a3eb17be6bd7d433e8ca3d5156d",
-          "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-          "url": "https://github.com/DEEIX-AI/Winc/pull/3009",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:41:25Z"
-        },
-        {
-          "id": "54f1ca202e2c8eca151b4031b4d63142ca1db2e2",
-          "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-          "url": "https://github.com/DEEIX-AI/Winc/pull/3005",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:41:34Z"
-        },
-        {
-          "id": "c497b336428e514cdd44eebdd82fa1b5fc525894",
-          "title": "chenyme 为 DEEIX-AI/winc-plugins 做出了贡献 / chenyme contributed to DEEIX-AI/winc-plugins",
-          "url": "https://github.com/DEEIX-AI/winc-plugins/pull/32",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T14:10:42Z"
-        },
-        {
-          "id": "4b7022723283f26678b9a06aff06aa0cb6f7bdc6",
-          "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-          "url": "https://github.com/DEEIX-AI/Winc/pull/2995",
-          "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:31:34Z"
+          "id": "ca03e5249020a14a30f9395f984789867f428543",
+          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "url": "https://www.aibase.com/news/43137",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.6375,
-      "importance": 0.6375,
-      "importance_score": 0.6375,
-      "importance_label": "多源热议",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7787,
+      "importance": 0.7787,
+      "importance_score": 0.7787,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.8077,
-        "story_heat": 0.75
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8333,
+        "story_heat": 0.0
       },
-      "category": "multi_source",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-27T12:31:34Z",
-      "latest_at": "2026-12-27T16:41:25Z",
+      "earliest_at": "2026-12-28T16:40:49.095147Z",
+      "latest_at": "2026-12-28T16:40:49.095147Z",
       "primary_item": {
-        "id": "7c7b8f48b4a46a3eb17be6bd7d433e8ca3d5156d",
-        "title": "chenyme 为 DEEIX-AI/Winc 做出了贡献 / chenyme contributed to DEEIX-AI/Winc",
-        "url": "https://github.com/DEEIX-AI/Winc/pull/3009",
-        "source": "chenyme|基于 FastAPI 重构的 Grok2API",
-        "source_name": "OPML RSS"
+        "id": "ca03e5249020a14a30f9395f984789867f428543",
+        "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "url": "https://www.aibase.com/news/43137",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_774f7412d1a3",
-      "title": "AI61 | Google試算表變超強！「建立畫布」一句話生成互動網頁，儀表板、行事曆都能做！ #google試算表 #gemini #建立畫布",
-      "url": "https://www.youtube.com/watch?v=YkfAdya_Qdg",
-      "primary_url": "https://www.youtube.com/watch?v=YkfAdya_Qdg",
-      "source": "excel学习 | Meiko微課頻道",
+      "story_id": "story_59b729f4a9be",
+      "title": "Энтузиаст с помощью Claude Opus 5.6 создал интерактивный Санкт-Петербург в масштабе 1:1",
+      "url": "https://nnmclub.to/forum/viewtopic.php?t=1907203",
+      "primary_url": "https://nnmclub.to/forum/viewtopic.php?t=1907203",
+      "source": "NNM-Club 俄罗斯分享软件等",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "982297b6cb3c0e2728d88e5ba69f4fb31be452a8",
-          "title": "AI61 | Google試算表變超強！「建立畫布」一句話生成互動網頁，儀表板、行事曆都能做！ #google試算表 #gemini #建立畫布",
-          "url": "https://www.youtube.com/watch?v=YkfAdya_Qdg",
-          "source": "excel学习 | Meiko微課頻道",
+          "id": "081a30460e0c22acc6d7854180852768ca7c0e75",
+          "title": "Энтузиаст с помощью Claude Opus 5.6 создал интерактивный Санкт-Петербург в масштабе 1:1",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1907203",
+          "source": "NNM-Club 俄罗斯分享软件等",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:00:23Z"
+          "published_at": "2026-12-30T15:32:03Z"
         },
         {
-          "id": "e93bb25e56080b9466b2e2bbd5644948d6bb2643",
-          "title": "年底翻记录写总结？AI 工具整理资料实测：30 份材料到底能帮到哪一步？",
-          "url": "https://www.youtube.com/watch?v=z06azxZDMug",
-          "source": "RSS",
+          "id": "fdbd57e9adfee7cc5a9e52fb630142987d735370",
+          "title": "12 обезьян / Twelve Monkeys (1995) BDRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Bronze]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1907446",
+          "source": "NNM-Club 俄罗斯分享软件等",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T11:42:13Z"
-        },
-        {
-          "id": "8db48aaf064ee8fa25151c49a1c2a4cfc6f0ffc2",
-          "title": "OpenAI 比你想象的更糟糕.. | xQc 反应 / OpenAI Is Worse Than You Thought.. | xQc Reacts",
-          "url": "https://www.youtube.com/watch?v=sWDpK4ohW5k",
-          "source": "xQc",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T05:44:17Z"
-        },
-        {
-          "id": "a3ed16fee68556f23ce1efd7ce2cd75dbbc74f89",
-          "title": "Claude Duet 刚刚发布了一个大规模更新 / Claude Duet just released a MASSIVE update",
-          "url": "https://www.youtube.com/watch?v=qtJetymEFl4",
-          "source": "AlexFinn | AI测评",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T23:13:20Z"
-        },
-        {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
-        },
-        {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
-        }
-      ],
-      "source_count": 6,
-      "source_names": [
-        "AlexFinn | AI测评",
-        "Hacker News · 24h最热",
-        "RSS",
-        "excel学习 | Meiko微課頻道",
-        "xQc"
-      ],
-      "items": [
-        {
-          "id": "982297b6cb3c0e2728d88e5ba69f4fb31be452a8",
-          "title": "AI61 | Google試算表變超強！「建立畫布」一句話生成互動網頁，儀表板、行事曆都能做！ #google試算表 #gemini #建立畫布",
-          "url": "https://www.youtube.com/watch?v=YkfAdya_Qdg",
-          "source": "excel学习 | Meiko微課頻道",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:00:23Z"
-        },
-        {
-          "id": "e93bb25e56080b9466b2e2bbd5644948d6bb2643",
-          "title": "年底翻记录写总结？AI 工具整理资料实测：30 份材料到底能帮到哪一步？",
-          "url": "https://www.youtube.com/watch?v=z06azxZDMug",
-          "source": "RSS",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T11:42:13Z"
-        },
-        {
-          "id": "8db48aaf064ee8fa25151c49a1c2a4cfc6f0ffc2",
-          "title": "OpenAI 比你想象的更糟糕.. | xQc 反应 / OpenAI Is Worse Than You Thought.. | xQc Reacts",
-          "url": "https://www.youtube.com/watch?v=sWDpK4ohW5k",
-          "source": "xQc",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T05:44:17Z"
-        },
-        {
-          "id": "a3ed16fee68556f23ce1efd7ce2cd75dbbc74f89",
-          "title": "Claude Duet 刚刚发布了一个大规模更新 / Claude Duet just released a MASSIVE update",
-          "url": "https://www.youtube.com/watch?v=qtJetymEFl4",
-          "source": "AlexFinn | AI测评",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T23:13:20Z"
-        },
-        {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
-        },
-        {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
-        }
-      ],
-      "item_count": 6,
-      "duplicate_count": 6,
-      "score": 0.6355,
-      "importance": 0.6355,
-      "importance_score": 0.6355,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.6125,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T21:27:34Z",
-      "latest_at": "2026-12-27T12:00:23Z",
-      "primary_item": {
-        "id": "982297b6cb3c0e2728d88e5ba69f4fb31be452a8",
-        "title": "AI61 | Google試算表變超強！「建立畫布」一句話生成互動網頁，儀表板、行事曆都能做！ #google試算表 #gemini #建立畫布",
-        "url": "https://www.youtube.com/watch?v=YkfAdya_Qdg",
-        "source": "excel学习 | Meiko微課頻道",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_bc48f88a6726",
-      "title": "Shubhamsaboo 关闭了 Awesome-llm-apps 中的拉取请求 / Shubhamsaboo closed a pull request in awesome-llm-apps",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1688",
-      "primary_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1688",
-      "source": "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "81646a22346b34e3b6d76f9cf5f4a4e77b80b66d",
-          "title": "Shubhamsaboo 关闭了 Awesome-llm-apps 中的拉取请求 / Shubhamsaboo closed a pull request in awesome-llm-apps",
-          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1688",
-          "source": "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:26:55Z"
-        },
-        {
-          "id": "228ea0153a2a564b04ddf625f53e61683bff3bb8",
-          "title": "Shubhamsaboo 关闭了 Awesome-llm-apps 中的拉取请求 / Shubhamsaboo closed a pull request in awesome-llm-apps",
-          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1696",
-          "source": "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:02:02Z"
+          "published_at": "2026-12-28T16:28:35Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps"
+        "NNM-Club 俄罗斯分享软件等"
       ],
       "items": [
         {
-          "id": "81646a22346b34e3b6d76f9cf5f4a4e77b80b66d",
-          "title": "Shubhamsaboo 关闭了 Awesome-llm-apps 中的拉取请求 / Shubhamsaboo closed a pull request in awesome-llm-apps",
-          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1688",
-          "source": "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps",
+          "id": "081a30460e0c22acc6d7854180852768ca7c0e75",
+          "title": "Энтузиаст с помощью Claude Opus 5.6 создал интерактивный Санкт-Петербург в масштабе 1:1",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1907203",
+          "source": "NNM-Club 俄罗斯分享软件等",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:26:55Z"
+          "published_at": "2026-12-30T15:32:03Z"
         },
         {
-          "id": "228ea0153a2a564b04ddf625f53e61683bff3bb8",
-          "title": "Shubhamsaboo 关闭了 Awesome-llm-apps 中的拉取请求 / Shubhamsaboo closed a pull request in awesome-llm-apps",
-          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1696",
-          "source": "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps",
+          "id": "fdbd57e9adfee7cc5a9e52fb630142987d735370",
+          "title": "12 обезьян / Twelve Monkeys (1995) BDRip [AV1/2160p] [4K, SDR, 10-bit] [handmade Upscale AI] [Bronze]",
+          "url": "https://nnmclub.to/forum/viewtopic.php?t=1907446",
+          "source": "NNM-Club 俄罗斯分享软件等",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:02:02Z"
+          "published_at": "2026-12-28T16:28:35Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6309,
-      "importance": 0.6309,
-      "importance_score": 0.6309,
+      "score": 0.647,
+      "importance": 0.647,
+      "importance_score": 0.647,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.9643,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T15:02:02Z",
-      "latest_at": "2026-12-27T20:26:55Z",
-      "primary_item": {
-        "id": "81646a22346b34e3b6d76f9cf5f4a4e77b80b66d",
-        "title": "Shubhamsaboo 关闭了 Awesome-llm-apps 中的拉取请求 / Shubhamsaboo closed a pull request in awesome-llm-apps",
-        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1688",
-        "source": "Shubham | 谷歌云高级 AI 产品经理 / Awesome LLM Apps",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_91b97419ad06",
-      "title": "Rust 的 LLM 政策不起作用 / Rust’s LLM policy doesn’t work",
-      "url": "https://lobste.rs/c/swpz9l",
-      "primary_url": "https://lobste.rs/c/swpz9l",
-      "source": "Comments",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "cfae0692fb228c1094193bdc1919b516bda099e1",
-          "title": "Rust 的 LLM 政策不起作用 / Rust’s LLM policy doesn’t work",
-          "url": "https://lobste.rs/c/swpz9l",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:25:35Z"
-        },
-        {
-          "id": "c005a554711e4ba9373a43765c5cfe7bc8df5d52",
-          "title": "Rust 的 LLM 政策不起作用 / Rust’s LLM policy doesn’t work",
-          "url": "https://lobste.rs/c/mf7dnb",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:53:54Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Comments"
-      ],
-      "items": [
-        {
-          "id": "cfae0692fb228c1094193bdc1919b516bda099e1",
-          "title": "Rust 的 LLM 政策不起作用 / Rust’s LLM policy doesn’t work",
-          "url": "https://lobste.rs/c/swpz9l",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:25:35Z"
-        },
-        {
-          "id": "c005a554711e4ba9373a43765c5cfe7bc8df5d52",
-          "title": "Rust 的 LLM 政策不起作用 / Rust’s LLM policy doesn’t work",
-          "url": "https://lobste.rs/c/mf7dnb",
-          "source": "Comments",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:53:54Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6307,
-      "importance": 0.6307,
-      "importance_score": 0.6307,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.9634,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T15:53:54Z",
-      "latest_at": "2026-12-27T20:25:35Z",
-      "primary_item": {
-        "id": "cfae0692fb228c1094193bdc1919b516bda099e1",
-        "title": "Rust 的 LLM 政策不起作用 / Rust’s LLM policy doesn’t work",
-        "url": "https://lobste.rs/c/swpz9l",
-        "source": "Comments",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_f71428251df3",
-      "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
-      "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-      "primary_url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-      "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "0cb89e12c8ece049a9fd389845734fbbb0154e99",
-          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T19:58:19Z"
-        },
-        {
-          "id": "984e0bf9bc5fd09c7fab43b34c325be4d45d2b6a",
-          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T19:58:18Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BigPizzaV3|Codex++|Codex App的外部增强启动器"
-      ],
-      "items": [
-        {
-          "id": "0cb89e12c8ece049a9fd389845734fbbb0154e99",
-          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T19:58:19Z"
-        },
-        {
-          "id": "984e0bf9bc5fd09c7fab43b34c325be4d45d2b6a",
-          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
-          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T19:58:18Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6269,
-      "importance": 0.6269,
-      "importance_score": 0.6269,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.9444,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T19:58:18Z",
-      "latest_at": "2026-12-27T19:58:19Z",
-      "primary_item": {
-        "id": "0cb89e12c8ece049a9fd389845734fbbb0154e99",
-        "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
-        "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3992",
-        "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_c29688c5029f",
-      "title": "AI Job Loss Statistics and lost federal taxes in the US",
-      "url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-      "primary_url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-      "source": "godlikeproductions.com| Forum 1",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "5bb5214821c0ae1e1e162e7c6f3f04b2ba715221",
-          "title": "AI Job Loss Statistics and lost federal taxes in the US",
-          "url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T21:21:24Z"
-        },
-        {
-          "id": "d42127511255c5c63e0ec6a9658e04c2c578b921",
-          "title": "人工智能失业统计和美国联邦税收损失（固定） / AI Job Loss Statistics and lost federal taxes in the US (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:39:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "godlikeproductions.com| Forum 1"
-      ],
-      "items": [
-        {
-          "id": "5bb5214821c0ae1e1e162e7c6f3f04b2ba715221",
-          "title": "AI Job Loss Statistics and lost federal taxes in the US",
-          "url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T21:21:24Z"
-        },
-        {
-          "id": "d42127511255c5c63e0ec6a9658e04c2c578b921",
-          "title": "人工智能失业统计和美国联邦税收损失（固定） / AI Job Loss Statistics and lost federal taxes in the US (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:39:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.626,
-      "importance": 0.626,
-      "importance_score": 0.626,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
+        "ai_relevance": 0.74,
         "recency": 1.0,
         "story_heat": 0.25
       },
@@ -832,37 +965,251 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T16:39:00Z",
-      "latest_at": "2026-12-27T21:21:24Z",
+      "earliest_at": "2026-12-28T16:28:35Z",
+      "latest_at": "2026-12-30T15:32:03Z",
       "primary_item": {
-        "id": "5bb5214821c0ae1e1e162e7c6f3f04b2ba715221",
-        "title": "AI Job Loss Statistics and lost federal taxes in the US",
-        "url": "https://www.godlikeproductions.com/forum1/message6244765/pg1",
-        "source": "godlikeproductions.com| Forum 1",
+        "id": "081a30460e0c22acc6d7854180852768ca7c0e75",
+        "title": "Энтузиаст с помощью Claude Opus 5.6 создал интерактивный Санкт-Петербург в масштабе 1:1",
+        "url": "https://nnmclub.to/forum/viewtopic.php?t=1907203",
+        "source": "NNM-Club 俄罗斯分享软件等",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_c462841cda83",
-      "title": "AI最该被记住的 可能是这些小事",
-      "url": "https://news.mydrivers.com/1/1176/1176381.htm",
-      "primary_url": "https://news.mydrivers.com/1/1176/1176381.htm",
+      "story_id": "story_7b3747a295c4",
+      "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+      "url": "https://www.aibase.com/news/43138",
+      "primary_url": "https://www.aibase.com/news/43138",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
+          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "url": "https://www.aibase.com/news/43138",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
+          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "url": "https://www.aibase.com/news/43138",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T16:40:49.095147Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7787,
+      "importance": 0.7787,
+      "importance_score": 0.7787,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8333,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T16:40:49.095147Z",
+      "latest_at": "2026-12-28T16:40:49.095147Z",
+      "primary_item": {
+        "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
+        "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+        "url": "https://www.aibase.com/news/43138",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_03f55bddba31",
+      "title": "coleam00 在 ai-coding-hotline 中未标记问题 / coleam00 unlabeled an issue in ai-coding-hotline",
+      "url": "https://github.com/coleam00/ai-coding-hotline/issues/175",
+      "primary_url": "https://github.com/coleam00/ai-coding-hotline/issues/175",
+      "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "4e7af40db849b71ed2c4f02c265b28a17e6cddd1",
+          "title": "coleam00 在 ai-coding-hotline 中未标记问题 / coleam00 unlabeled an issue in ai-coding-hotline",
+          "url": "https://github.com/coleam00/ai-coding-hotline/issues/175",
+          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T20:04:06Z"
+        },
+        {
+          "id": "2aed75a1d8e63acf3865e2c98731dc3d1345f283",
+          "title": "coleam00 在 ai-coding-hotline 中分配了一个问题 / coleam00 assigned an issue in ai-coding-hotline",
+          "url": "https://github.com/coleam00/ai-coding-hotline/issues/218",
+          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T19:55:39Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库"
+      ],
+      "items": [
+        {
+          "id": "4e7af40db849b71ed2c4f02c265b28a17e6cddd1",
+          "title": "coleam00 在 ai-coding-hotline 中未标记问题 / coleam00 unlabeled an issue in ai-coding-hotline",
+          "url": "https://github.com/coleam00/ai-coding-hotline/issues/175",
+          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T20:04:06Z"
+        },
+        {
+          "id": "2aed75a1d8e63acf3865e2c98731dc3d1345f283",
+          "title": "coleam00 在 ai-coding-hotline 中分配了一个问题 / coleam00 assigned an issue in ai-coding-hotline",
+          "url": "https://github.com/coleam00/ai-coding-hotline/issues/218",
+          "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T19:55:39Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6209,
+      "importance": 0.6209,
+      "importance_score": 0.6209,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.9745,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T19:55:39Z",
+      "latest_at": "2026-12-28T20:04:06Z",
+      "primary_item": {
+        "id": "4e7af40db849b71ed2c4f02c265b28a17e6cddd1",
+        "title": "coleam00 在 ai-coding-hotline 中未标记问题 / coleam00 unlabeled an issue in ai-coding-hotline",
+        "url": "https://github.com/coleam00/ai-coding-hotline/issues/175",
+        "source": "AI专家|开发AI Agents-ottomator-agents/RAG solutions/本地部署/通用AI包库",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_8efb9283f8d0",
+      "title": "Dicklesworthstone 推动了 Franken_pipelines / Dicklesworthstone pushed franken_pipelines",
+      "url": "https://github.com/Dicklesworthstone/franken_pipelines/compare/dae1e9bf5e...1487a42c00",
+      "primary_url": "https://github.com/Dicklesworthstone/franken_pipelines/compare/dae1e9bf5e...1487a42c00",
+      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "682065a75c5224546207c6e8744bac87c65b2aca",
+          "title": "Dicklesworthstone 推动了 Franken_pipelines / Dicklesworthstone pushed franken_pipelines",
+          "url": "https://github.com/Dicklesworthstone/franken_pipelines/compare/dae1e9bf5e...1487a42c00",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T18:58:07Z"
+        },
+        {
+          "id": "ce6f052e99beaedba9c2c422018d2ae2f076768d",
+          "title": "迪克斯沃斯通推了 Franken_people / Dicklesworthstone pushed franken_people",
+          "url": "https://github.com/Dicklesworthstone/franken_people/compare/fa109c2f84...9c1991b826",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T18:52:43Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
+      ],
+      "items": [
+        {
+          "id": "682065a75c5224546207c6e8744bac87c65b2aca",
+          "title": "Dicklesworthstone 推动了 Franken_pipelines / Dicklesworthstone pushed franken_pipelines",
+          "url": "https://github.com/Dicklesworthstone/franken_pipelines/compare/dae1e9bf5e...1487a42c00",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T18:58:07Z"
+        },
+        {
+          "id": "ce6f052e99beaedba9c2c422018d2ae2f076768d",
+          "title": "迪克斯沃斯通推了 Franken_people / Dicklesworthstone pushed franken_people",
+          "url": "https://github.com/Dicklesworthstone/franken_people/compare/fa109c2f84...9c1991b826",
+          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-28T18:52:43Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6207,
+      "importance": 0.6207,
+      "importance_score": 0.6207,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.7,
+        "recency": 0.9287,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T18:52:43Z",
+      "latest_at": "2026-12-28T18:58:07Z",
+      "primary_item": {
+        "id": "682065a75c5224546207c6e8744bac87c65b2aca",
+        "title": "Dicklesworthstone 推动了 Franken_pipelines / Dicklesworthstone pushed franken_pipelines",
+        "url": "https://github.com/Dicklesworthstone/franken_pipelines/compare/dae1e9bf5e...1487a42c00",
+        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_ab08d623f424",
+      "title": "小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆",
+      "url": "https://news.mydrivers.com/1/1176/1176612.htm",
+      "primary_url": "https://news.mydrivers.com/1/1176/1176612.htm",
       "source": "数码 | 快科技资讯_最新资讯",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "ec76b2eca03c5a9a8dbd629466616442af967a66",
-          "title": "AI最该被记住的 可能是这些小事",
-          "url": "https://news.mydrivers.com/1/1176/1176381.htm",
+          "id": "c48862a3d70cc523bed29935580a16e7adc62c27",
+          "title": "小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆",
+          "url": "https://news.mydrivers.com/1/1176/1176612.htm",
           "source": "数码 | 快科技资讯_最新资讯",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-28T00:11:03Z"
+          "published_at": "2026-12-29T00:01:00Z"
         },
         {
-          "id": "5975d17c6729c9c5f9f08bea29fa5551155a9068",
-          "title": "AI 最该被记住的 可能是这些小事",
-          "url": "https://news.mydrivers.com/1/1176/1176381.htm",
+          "id": "3be8d0bc4236734392434f1947557e258db417cc",
+          "title": "小米开源语音模型 OmniVoice 下载量突破 1800 万次，支持 600 余种语言克隆",
+          "url": "https://news.mydrivers.com/1/1176/1176612.htm",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -876,18 +1223,18 @@
       ],
       "items": [
         {
-          "id": "ec76b2eca03c5a9a8dbd629466616442af967a66",
-          "title": "AI最该被记住的 可能是这些小事",
-          "url": "https://news.mydrivers.com/1/1176/1176381.htm",
+          "id": "c48862a3d70cc523bed29935580a16e7adc62c27",
+          "title": "小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆",
+          "url": "https://news.mydrivers.com/1/1176/1176612.htm",
           "source": "数码 | 快科技资讯_最新资讯",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-28T00:11:03Z"
+          "published_at": "2026-12-29T00:01:00Z"
         },
         {
-          "id": "5975d17c6729c9c5f9f08bea29fa5551155a9068",
-          "title": "AI 最该被记住的 可能是这些小事",
-          "url": "https://news.mydrivers.com/1/1176/1176381.htm",
+          "id": "3be8d0bc4236734392434f1947557e258db417cc",
+          "title": "小米开源语音模型 OmniVoice 下载量突破 1800 万次，支持 600 余种语言克隆",
+          "url": "https://news.mydrivers.com/1/1176/1176612.htm",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -896,13 +1243,13 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.626,
-      "importance": 0.626,
-      "importance_score": 0.626,
+      "score": 0.62,
+      "importance": 0.62,
+      "importance_score": 0.62,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
+        "ai_relevance": 0.65,
         "recency": 1.0,
         "story_heat": 0.25
       },
@@ -910,956 +1257,437 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T16:53:18.652709Z",
-      "latest_at": "2026-12-28T00:11:03Z",
+      "earliest_at": "2026-12-28T20:40:49.095147Z",
+      "latest_at": "2026-12-29T00:01:00Z",
       "primary_item": {
-        "id": "ec76b2eca03c5a9a8dbd629466616442af967a66",
-        "title": "AI最该被记住的 可能是这些小事",
-        "url": "https://news.mydrivers.com/1/1176/1176381.htm",
+        "id": "c48862a3d70cc523bed29935580a16e7adc62c27",
+        "title": "小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆",
+        "url": "https://news.mydrivers.com/1/1176/1176612.htm",
         "source": "数码 | 快科技资讯_最新资讯",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_45821a70ecc0",
-      "title": "Codex rust-v0.181.0-alpha.30 (预发布)",
-      "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499627349",
-      "primary_url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499627349",
-      "source": "大黑AI工具速报",
+      "story_id": "story_42ad257f3fc7",
+      "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+      "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/4007",
+      "primary_url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/4007",
+      "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "75f41c3474121481d260f8847a19b41880520b95",
-          "title": "Codex rust-v0.181.0-alpha.30 (预发布)",
-          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499627349",
-          "source": "大黑AI工具速报",
+          "id": "8635f26a04618dc1ae9d200e0c01090756bd4d24",
+          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/4007",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T14:15:45Z"
+          "published_at": "2026-12-28T14:57:34Z"
         },
         {
-          "id": "8065e9a9739c742c9d247893237b45ef4aae7dc7",
-          "title": "Codex rust-v0.181.0-alpha.29 (预发布)",
-          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499397872",
-          "source": "大黑AI工具速报",
+          "id": "674a089c41039f02db670b84838524675c465dde",
+          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3989",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T09:53:10Z"
+          "published_at": "2026-12-28T14:57:27Z"
         },
         {
-          "id": "0a6843dc2199b891031a5953c0275bbafc380d76",
-          "title": "Codex rust-v0.181.0-alpha.28 (预发布)",
-          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499325575",
-          "source": "大黑AI工具速报",
+          "id": "74e2d14f4c35837f0be0edeef598cbb12c412579",
+          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3994",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:18:49Z"
+          "published_at": "2026-12-28T11:28:52Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "大黑AI工具速报"
+        "BigPizzaV3|Codex++|Codex App的外部增强启动器"
       ],
       "items": [
         {
-          "id": "75f41c3474121481d260f8847a19b41880520b95",
-          "title": "Codex rust-v0.181.0-alpha.30 (预发布)",
-          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499627349",
-          "source": "大黑AI工具速报",
+          "id": "8635f26a04618dc1ae9d200e0c01090756bd4d24",
+          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/4007",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T14:15:45Z"
+          "published_at": "2026-12-28T14:57:34Z"
         },
         {
-          "id": "8065e9a9739c742c9d247893237b45ef4aae7dc7",
-          "title": "Codex rust-v0.181.0-alpha.29 (预发布)",
-          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499397872",
-          "source": "大黑AI工具速报",
+          "id": "674a089c41039f02db670b84838524675c465dde",
+          "title": "BigPizzaV3 对 CodexPlusPlus 中的一个问题发表了评论 / BigPizzaV3 commented on an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3989",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T09:53:10Z"
+          "published_at": "2026-12-28T14:57:27Z"
         },
         {
-          "id": "0a6843dc2199b891031a5953c0275bbafc380d76",
-          "title": "Codex rust-v0.181.0-alpha.28 (预发布)",
-          "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499325575",
-          "source": "大黑AI工具速报",
+          "id": "74e2d14f4c35837f0be0edeef598cbb12c412579",
+          "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+          "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/3994",
+          "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:18:49Z"
+          "published_at": "2026-12-28T11:28:52Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6043,
-      "importance": 0.6043,
-      "importance_score": 0.6043,
+      "score": 0.6153,
+      "importance": 0.6153,
+      "importance_score": 0.6153,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.7065,
+        "recency": 0.7616,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T08:18:49Z",
-      "latest_at": "2026-12-27T14:15:45Z",
+      "earliest_at": "2026-12-28T11:28:52Z",
+      "latest_at": "2026-12-28T14:57:34Z",
       "primary_item": {
-        "id": "75f41c3474121481d260f8847a19b41880520b95",
-        "title": "Codex rust-v0.181.0-alpha.30 (预发布)",
-        "url": "https://news.daheiai.com/changelog_detail.php?id=Codex%3A499627349",
-        "source": "大黑AI工具速报",
+        "id": "8635f26a04618dc1ae9d200e0c01090756bd4d24",
+        "title": "BigPizzaV3 解决了 CodexPlusPlus 中的问题 / BigPizzaV3 closed an issue in CodexPlusPlus",
+        "url": "https://github.com/BigPizzaV3/CodexPlusPlus/issues/4007",
+        "source": "BigPizzaV3|Codex++|Codex App的外部增强启动器",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_fcf26ca67388",
-      "title": "迪克斯沃斯通推动了 Franken_robotics / Dicklesworthstone pushed franken_robotics",
-      "url": "https://github.com/Dicklesworthstone/franken_robotics/compare/eac58d5834...3b28a263f9",
-      "primary_url": "https://github.com/Dicklesworthstone/franken_robotics/compare/eac58d5834...3b28a263f9",
-      "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+      "story_id": "story_779a80cb791b",
+      "title": "MervinPraison 在 MervinPraison/seo-wordpress 发布了 v5.6.10 / MervinPraison released v5.6.10 at MervinPraison/seo-wordpress",
+      "url": "https://github.com/MervinPraison/seo-wordpress/releases/tag/v5.6.10",
+      "primary_url": "https://github.com/MervinPraison/seo-wordpress/releases/tag/v5.6.10",
+      "source": "MervinPraison| 国外AI测评",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "3a297c22b2d2a9af38e273ea871d62c28af87268",
-          "title": "迪克斯沃斯通推动了 Franken_robotics / Dicklesworthstone pushed franken_robotics",
-          "url": "https://github.com/Dicklesworthstone/franken_robotics/compare/eac58d5834...3b28a263f9",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "id": "2ad9f54c2a2b0728d080dd0d20aa05ac74031767",
+          "title": "MervinPraison 在 MervinPraison/seo-wordpress 发布了 v5.6.10 / MervinPraison released v5.6.10 at MervinPraison/seo-wordpress",
+          "url": "https://github.com/MervinPraison/seo-wordpress/releases/tag/v5.6.10",
+          "source": "MervinPraison| 国外AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:16:24Z"
+          "published_at": "2026-12-28T18:23:57Z"
         },
         {
-          "id": "9631aea452ce4dd8f29f3c5911d3d90fb7ddf457",
-          "title": "迪克斯沃斯通推动了弗兰肯模拟 / Dicklesworthstone pushed frankensim",
-          "url": "https://github.com/Dicklesworthstone/frankensim/compare/9bd154328c...d44713a4a6",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "id": "ef735e85ffecacbca67aedfe7770fd26445235dd",
+          "title": "MervinPraison released v1.0.7 at MervinPraison/praisonai-mcp-wp",
+          "url": "https://github.com/MervinPraison/praisonai-mcp-wp/releases/tag/v1.0.7",
+          "source": "MervinPraison| 国外AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:14:31Z"
+          "published_at": "2026-12-28T13:59:27Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein"
+        "MervinPraison| 国外AI测评"
       ],
       "items": [
         {
-          "id": "3a297c22b2d2a9af38e273ea871d62c28af87268",
-          "title": "迪克斯沃斯通推动了 Franken_robotics / Dicklesworthstone pushed franken_robotics",
-          "url": "https://github.com/Dicklesworthstone/franken_robotics/compare/eac58d5834...3b28a263f9",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "id": "2ad9f54c2a2b0728d080dd0d20aa05ac74031767",
+          "title": "MervinPraison 在 MervinPraison/seo-wordpress 发布了 v5.6.10 / MervinPraison released v5.6.10 at MervinPraison/seo-wordpress",
+          "url": "https://github.com/MervinPraison/seo-wordpress/releases/tag/v5.6.10",
+          "source": "MervinPraison| 国外AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:16:24Z"
+          "published_at": "2026-12-28T18:23:57Z"
         },
         {
-          "id": "9631aea452ce4dd8f29f3c5911d3d90fb7ddf457",
-          "title": "迪克斯沃斯通推动了弗兰肯模拟 / Dicklesworthstone pushed frankensim",
-          "url": "https://github.com/Dicklesworthstone/frankensim/compare/9bd154328c...d44713a4a6",
-          "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+          "id": "ef735e85ffecacbca67aedfe7770fd26445235dd",
+          "title": "MervinPraison released v1.0.7 at MervinPraison/praisonai-mcp-wp",
+          "url": "https://github.com/MervinPraison/praisonai-mcp-wp/releases/tag/v1.0.7",
+          "source": "MervinPraison| 国外AI测评",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:14:31Z"
+          "published_at": "2026-12-28T13:59:27Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6027,
-      "importance": 0.6027,
-      "importance_score": 0.6027,
+      "score": 0.607,
+      "importance": 0.607,
+      "importance_score": 0.607,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.76,
-        "recency": 0.7487,
+        "ai_relevance": 0.67,
+        "recency": 0.905,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T15:14:31Z",
-      "latest_at": "2026-12-27T15:16:24Z",
+      "earliest_at": "2026-12-28T13:59:27Z",
+      "latest_at": "2026-12-28T18:23:57Z",
       "primary_item": {
-        "id": "3a297c22b2d2a9af38e273ea871d62c28af87268",
-        "title": "迪克斯沃斯通推动了 Franken_robotics / Dicklesworthstone pushed franken_robotics",
-        "url": "https://github.com/Dicklesworthstone/franken_robotics/compare/eac58d5834...3b28a263f9",
-        "source": "Jeffrey Emanuel AI 技术的发展以及这与股票市场估值|doodlestein",
+        "id": "2ad9f54c2a2b0728d080dd0d20aa05ac74031767",
+        "title": "MervinPraison 在 MervinPraison/seo-wordpress 发布了 v5.6.10 / MervinPraison released v5.6.10 at MervinPraison/seo-wordpress",
+        "url": "https://github.com/MervinPraison/seo-wordpress/releases/tag/v5.6.10",
+        "source": "MervinPraison| 国外AI测评",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_0f1ee0be9447",
-      "title": "Gemini 专用密码分析防护措施",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "source": "Buzzing|国外社交媒体热榜",
+      "story_id": "story_2e87f09d0541",
+      "title": "BytePioneer-AI 推送 codex-host / BytePioneer-AI pushed codex-host",
+      "url": "https://github.com/BytePioneer-AI/codex-host/compare/33991567ce...6b9eccb589",
+      "primary_url": "https://github.com/BytePioneer-AI/codex-host/compare/33991567ce...6b9eccb589",
+      "source": "BytePioneer-AI | chongwen",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "f50485ea77f30563343bf5f052bf56d9b3c81269",
-          "title": "Gemini 专用密码分析防护措施",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "source": "Buzzing|国外社交媒体热榜",
+          "id": "0c6c227693876d8b200734c69c8acf434c9cfcf7",
+          "title": "BytePioneer-AI 推送 codex-host / BytePioneer-AI pushed codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/33991567ce...6b9eccb589",
+          "source": "BytePioneer-AI | chongwen",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T17:36:01.156000Z"
+          "published_at": "2026-12-28T16:27:57Z"
         },
         {
-          "id": "b2602f5096d35bba0581fed34b066a73b444a24f",
-          "title": "Gemini 专用密码分析防护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "source": "Hacker News Digest",
+          "id": "86356b850ad2b006ec03c95f2ec72ff43ef31490",
+          "title": "BytePioneer-AI 推送 codex-host / BytePioneer-AI pushed codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/f4b67ac47c...29ae21ceab",
+          "source": "BytePioneer-AI | chongwen",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:01:07Z"
-        },
-        {
-          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "url": "https://news.ycombinator.com/item?id=51074534",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T15:01:07Z"
+          "published_at": "2026-12-28T12:14:32Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Buzzing|国外社交媒体热榜",
-        "Hacker News Digest",
-        "hackernews"
+        "BytePioneer-AI | chongwen"
       ],
       "items": [
         {
-          "id": "f50485ea77f30563343bf5f052bf56d9b3c81269",
-          "title": "Gemini 专用密码分析防护措施",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "source": "Buzzing|国外社交媒体热榜",
+          "id": "0c6c227693876d8b200734c69c8acf434c9cfcf7",
+          "title": "BytePioneer-AI 推送 codex-host / BytePioneer-AI pushed codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/33991567ce...6b9eccb589",
+          "source": "BytePioneer-AI | chongwen",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T17:36:01.156000Z"
+          "published_at": "2026-12-28T16:27:57Z"
         },
         {
-          "id": "b2602f5096d35bba0581fed34b066a73b444a24f",
-          "title": "Gemini 专用密码分析防护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "source": "Hacker News Digest",
+          "id": "86356b850ad2b006ec03c95f2ec72ff43ef31490",
+          "title": "BytePioneer-AI 推送 codex-host / BytePioneer-AI pushed codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host/compare/f4b67ac47c...29ae21ceab",
+          "source": "BytePioneer-AI | chongwen",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:01:07Z"
-        },
-        {
-          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "url": "https://news.ycombinator.com/item?id=51074534",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T15:01:07Z"
+          "published_at": "2026-12-28T12:14:32Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6321,
-      "importance": 0.6321,
-      "importance_score": 0.6321,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6029,
+      "importance": 0.6029,
+      "importance_score": 0.6029,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.8456,
-        "story_heat": 0.5
+        "recency": 0.8244,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T15:01:07Z",
-      "latest_at": "2026-12-27T17:36:01.156000Z",
+      "earliest_at": "2026-12-28T12:14:32Z",
+      "latest_at": "2026-12-28T16:27:57Z",
       "primary_item": {
-        "id": "f50485ea77f30563343bf5f052bf56d9b3c81269",
-        "title": "Gemini 专用密码分析防护措施",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-        "source": "Buzzing|国外社交媒体热榜",
+        "id": "0c6c227693876d8b200734c69c8acf434c9cfcf7",
+        "title": "BytePioneer-AI 推送 codex-host / BytePioneer-AI pushed codex-host",
+        "url": "https://github.com/BytePioneer-AI/codex-host/compare/33991567ce...6b9eccb589",
+        "source": "BytePioneer-AI | chongwen",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_331df8583604",
-      "title": "AI不再等待你的提示词，预示着一个新时代的到来 / AI is done waiting for your prompts, heralding a new era",
-      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-      "primary_url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-      "source": "Axios|简洁新闻|美国",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "4890d6a29ef7f3d27ad29a180ca611a4a6538638",
-          "title": "AI不再等待你的提示词，预示着一个新时代的到来 / AI is done waiting for your prompts, heralding a new era",
-          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "source": "Axios|简洁新闻|美国",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T13:55:38Z"
-        },
-        {
-          "id": "d147feac7883af85929e0bee8c6802cb39a596af",
-          "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
-          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T17:03:44.801000Z"
-        },
-        {
-          "id": "7c6bf8546fd0bef1dd401dd739fd109089883b89",
-          "title": "AI不再等待你的提示词，预示着一个新时代的到来",
-          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T14:07:54.185000Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Axios|简洁新闻|美国",
-        "www.axios.com"
-      ],
-      "items": [
-        {
-          "id": "4890d6a29ef7f3d27ad29a180ca611a4a6538638",
-          "title": "AI不再等待你的提示词，预示着一个新时代的到来 / AI is done waiting for your prompts, heralding a new era",
-          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "source": "Axios|简洁新闻|美国",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T13:55:38Z"
-        },
-        {
-          "id": "d147feac7883af85929e0bee8c6802cb39a596af",
-          "title": "AI不再等待你的提示，预示着一个新时代的到来 - Axios",
-          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T17:03:44.801000Z"
-        },
-        {
-          "id": "7c6bf8546fd0bef1dd401dd739fd109089883b89",
-          "title": "AI不再等待你的提示词，预示着一个新时代的到来",
-          "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T14:07:54.185000Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6015,
-      "importance": 0.6015,
-      "importance_score": 0.6015,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.6926,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T13:55:38Z",
-      "latest_at": "2026-12-27T17:03:44.801000Z",
-      "primary_item": {
-        "id": "4890d6a29ef7f3d27ad29a180ca611a4a6538638",
-        "title": "AI不再等待你的提示词，预示着一个新时代的到来 / AI is done waiting for your prompts, heralding a new era",
-        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-        "source": "Axios|简洁新闻|美国",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_2439b5d51133",
-      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "story_id": "story_014f70315948",
+      "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+      "primary_url": "https://fastapi.tiangolo.com/tutorial/mcp",
       "source": "新闻|开发者|hacker news",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "fb11c3c2017163cc1f1186fd4f215192aa6a83dd",
-          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "id": "bdc2d6f952a1cf6e480cb7623ccfc1524aeabf5a",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
           "source": "新闻|开发者|hacker news",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T13:29:24Z"
+          "published_at": "2026-12-28T12:43:26Z"
         },
         {
-          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
-          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "epoch.ai",
+          "id": "6244e9f912aeda52609fb936eec628a5f9918943",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "fastapi.tiangolo.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T16:32:12.588000Z"
+          "published_at": "2026-12-28T17:20:00.336000Z"
         },
         {
-          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
-          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "url": "https://news.ycombinator.com/item?id=51073598",
+          "id": "79e01c505c08fc650c88f78daa675f0af81a52a4",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://news.ycombinator.com/item?id=51086720",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-27T13:29:24Z"
+          "published_at": "2026-12-28T12:43:26Z"
         }
       ],
       "source_count": 3,
       "source_names": [
-        "epoch.ai",
+        "fastapi.tiangolo.com",
         "hackernews",
         "新闻|开发者|hacker news"
       ],
       "items": [
         {
-          "id": "fb11c3c2017163cc1f1186fd4f215192aa6a83dd",
-          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "id": "bdc2d6f952a1cf6e480cb7623ccfc1524aeabf5a",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
           "source": "新闻|开发者|hacker news",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T13:29:24Z"
+          "published_at": "2026-12-28T12:43:26Z"
         },
         {
-          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
-          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "epoch.ai",
+          "id": "6244e9f912aeda52609fb936eec628a5f9918943",
+          "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持）",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "fastapi.tiangolo.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T16:32:12.588000Z"
+          "published_at": "2026-12-28T17:20:00.336000Z"
         },
         {
-          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
-          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "url": "https://news.ycombinator.com/item?id=51073598",
+          "id": "79e01c505c08fc650c88f78daa675f0af81a52a4",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://news.ycombinator.com/item?id=51086720",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-27T13:29:24Z"
+          "published_at": "2026-12-28T12:43:26Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5949,
-      "importance": 0.5949,
-      "importance_score": 0.5949,
+      "score": 0.5967,
+      "importance": 0.5967,
+      "importance_score": 0.5967,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.7,
-        "recency": 0.6744,
+        "ai_relevance": 0.71,
+        "recency": 0.6685,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T13:29:24Z",
-      "latest_at": "2026-12-27T16:32:12.588000Z",
+      "earliest_at": "2026-12-28T12:43:26Z",
+      "latest_at": "2026-12-28T17:20:00.336000Z",
       "primary_item": {
-        "id": "fb11c3c2017163cc1f1186fd4f215192aa6a83dd",
-        "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "id": "bdc2d6f952a1cf6e480cb7623ccfc1524aeabf5a",
+        "title": "FastAPI 现已支持 MCP（由 FastMCP 提供支持） / FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp",
         "source": "新闻|开发者|hacker news",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_8be87221f55f",
-      "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在 https://www.nodeseek.com/post-1161872-1 NodeSeek…",
-      "url": "https://t.me/baipiaofl/70765",
-      "primary_url": "https://t.me/baipiaofl/70765",
-      "source": "白嫖福利 NodeLoc、LINUX DO、全球主机交流论坛、V2EX、NodeSeek",
+      "story_id": "story_09095d4de068",
+      "title": "法院文件显示，OpenAI和Anthropic前研究人员详细说明了降低安全标准的努力",
+      "url": "https://reut.rs/4AMRXLu",
+      "primary_url": "https://reut.rs/4AMRXLu",
+      "source": "Buzzing|国外社交媒体热榜",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "485140381d4b367622033583e5be4e1c28cb2172",
-          "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在 https://www.nodeseek.com/post-1161872-1 NodeSeek…",
-          "url": "https://t.me/baipiaofl/70765",
-          "source": "白嫖福利 NodeLoc、LINUX DO、全球主机交流论坛、V2EX、NodeSeek",
+          "id": "e78df66c45d0cfcf2f52b44a73178cfcfa4eb8ad",
+          "title": "法院文件显示，OpenAI和Anthropic前研究人员详细说明了降低安全标准的努力",
+          "url": "https://reut.rs/4AMRXLu",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:59:06Z"
+          "published_at": "2026-12-28T17:35:35.935000Z"
         },
         {
-          "id": "592acbb79e59a77e380c9a0b57af86816a1fec43",
-          "title": "[推广] 发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在",
-          "url": "https://www.v2ex.com/t/1268003",
-          "source": "V2EX",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T14:05:00Z"
+          "id": "95ca4f9bfcd6717f8e7ceb0ca582caf9ffe0365c",
+          "title": "法庭文件显示，OpenAI 和 Anthropic 前研究人员详细说明了降低安全标准的努力",
+          "url": "https://reut.rs/4AMRXLu",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:20:02.740000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "V2EX",
-        "白嫖福利 NodeLoc、LINUX DO、全球主机交流论坛、V2EX、NodeSeek"
+        "Buzzing|国外社交媒体热榜",
+        "reut.rs"
       ],
       "items": [
         {
-          "id": "485140381d4b367622033583e5be4e1c28cb2172",
-          "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在 https://www.nodeseek.com/post-1161872-1 NodeSeek…",
-          "url": "https://t.me/baipiaofl/70765",
-          "source": "白嫖福利 NodeLoc、LINUX DO、全球主机交流论坛、V2EX、NodeSeek",
+          "id": "e78df66c45d0cfcf2f52b44a73178cfcfa4eb8ad",
+          "title": "法院文件显示，OpenAI和Anthropic前研究人员详细说明了降低安全标准的努力",
+          "url": "https://reut.rs/4AMRXLu",
+          "source": "Buzzing|国外社交媒体热榜",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-27T15:59:06Z"
+          "published_at": "2026-12-28T17:35:35.935000Z"
         },
         {
-          "id": "592acbb79e59a77e380c9a0b57af86816a1fec43",
-          "title": "[推广] 发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在",
-          "url": "https://www.v2ex.com/t/1268003",
-          "source": "V2EX",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T14:05:00Z"
+          "id": "95ca4f9bfcd6717f8e7ceb0ca582caf9ffe0365c",
+          "title": "法庭文件显示，OpenAI 和 Anthropic 前研究人员详细说明了降低安全标准的努力",
+          "url": "https://reut.rs/4AMRXLu",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T17:20:02.740000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5937,
-      "importance": 0.5937,
-      "importance_score": 0.5937,
+      "score": 0.6243,
+      "importance": 0.6243,
+      "importance_score": 0.6243,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.7783,
+        "ai_relevance": 0.75,
+        "recency": 0.8714,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T14:05:00Z",
-      "latest_at": "2026-12-27T15:59:06Z",
+      "earliest_at": "2026-12-28T17:20:02.740000Z",
+      "latest_at": "2026-12-28T17:35:35.935000Z",
       "primary_item": {
-        "id": "485140381d4b367622033583e5be4e1c28cb2172",
-        "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在 https://www.nodeseek.com/post-1161872-1 NodeSeek…",
-        "url": "https://t.me/baipiaofl/70765",
-        "source": "白嫖福利 NodeLoc、LINUX DO、全球主机交流论坛、V2EX、NodeSeek",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_fc4656a9a1c5",
-      "title": "总统发布了他自己踢足球的虚假人工智能视频。确实没有比这更愚蠢的了。 / The President is posting fake AI slop of himself playing football. It truly can’t get dumber than this.",
-      "url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-      "primary_url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-      "source": "godlikeproductions.com| Forum 1",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "42ee6d8d976801323c53bcf066b28343f052ddf6",
-          "title": "总统发布了他自己踢足球的虚假人工智能视频。确实没有比这更愚蠢的了。 / The President is posting fake AI slop of himself playing football. It truly can’t get dumber than this.",
-          "url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:46:29Z"
-        },
-        {
-          "id": "3b7a6ae8ece9a6afab3bedd15883e8471d5e2e77",
-          "title": "总统发布了他自己踢足球的虚假人工智能视频。确实没有比这更愚蠢的了。 （固定） / The President is posting fake AI slop of himself playing football. It truly can’t get dumber than this. (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T09:26:39Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "godlikeproductions.com| Forum 1"
-      ],
-      "items": [
-        {
-          "id": "42ee6d8d976801323c53bcf066b28343f052ddf6",
-          "title": "总统发布了他自己踢足球的虚假人工智能视频。确实没有比这更愚蠢的了。 / The President is posting fake AI slop of himself playing football. It truly can’t get dumber than this.",
-          "url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T20:46:29Z"
-        },
-        {
-          "id": "3b7a6ae8ece9a6afab3bedd15883e8471d5e2e77",
-          "title": "总统发布了他自己踢足球的虚假人工智能视频。确实没有比这更愚蠢的了。 （固定） / The President is posting fake AI slop of himself playing football. It truly can’t get dumber than this. (Pinned)",
-          "url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-          "source": "godlikeproductions.com| Forum 1",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T09:26:39Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6216,
-      "importance": 0.6216,
-      "importance_score": 0.6216,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.9779,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T09:26:39Z",
-      "latest_at": "2026-12-27T20:46:29Z",
-      "primary_item": {
-        "id": "42ee6d8d976801323c53bcf066b28343f052ddf6",
-        "title": "总统发布了他自己踢足球的虚假人工智能视频。确实没有比这更愚蠢的了。 / The President is posting fake AI slop of himself playing football. It truly can’t get dumber than this.",
-        "url": "https://www.godlikeproductions.com/forum1/message6244617/pg1",
-        "source": "godlikeproductions.com| Forum 1",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_cc0a3e19648e",
-      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-      "primary_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-      "source": "Tomshardware",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "4ad74854783b521830a979c20accc49987fc5b70",
-          "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-          "source": "Tomshardware",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:05:00Z"
-        },
-        {
-          "id": "f10bb3e2aae78326ca2d7bf00dbf7a491208eed9",
-          "title": "日本年度词汇是俚语，指因人工智能而失业的人——“Gyurareru”被该国最大的词典认可，我们希望 2027 年没有读者被“gyurareru” / Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-          "source": "Tomshardware",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:05:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Tomshardware"
-      ],
-      "items": [
-        {
-          "id": "4ad74854783b521830a979c20accc49987fc5b70",
-          "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-          "source": "Tomshardware",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:05:00Z"
-        },
-        {
-          "id": "f10bb3e2aae78326ca2d7bf00dbf7a491208eed9",
-          "title": "日本年度词汇是俚语，指因人工智能而失业的人——“Gyurareru”被该国最大的词典认可，我们希望 2027 年没有读者被“gyurareru” / Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-          "source": "Tomshardware",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T16:05:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5825,
-      "importance": 0.5825,
-      "importance_score": 0.5825,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.7824,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T16:05:00Z",
-      "latest_at": "2026-12-27T16:05:00Z",
-      "primary_item": {
-        "id": "4ad74854783b521830a979c20accc49987fc5b70",
-        "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
-        "source": "Tomshardware",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_c803749073e7",
-      "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-      "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/575fd994b4...fa102d6eb3",
-      "primary_url": "https://github.com/yeahhe365/Gemini-Nexus/compare/575fd994b4...fa102d6eb3",
-      "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "2ee9b3e55bba3e1bffeae97747279f23d068362b",
-          "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-          "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/575fd994b4...fa102d6eb3",
-          "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T09:34:46Z"
-        },
-        {
-          "id": "6f3485df9327a1891db7d762837d259b4d8a5f2a",
-          "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-          "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/7558828685...92876bf048",
-          "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:07:55Z"
-        },
-        {
-          "id": "7ba79310ccb17b99bcc67fbaa7ba068607f2cc31",
-          "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-          "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/768f9c0a0a...186fd790a4",
-          "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T04:41:09Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "yeahhe|[Mozi](https://linux.do/u/yeahhe)"
-      ],
-      "items": [
-        {
-          "id": "2ee9b3e55bba3e1bffeae97747279f23d068362b",
-          "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-          "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/575fd994b4...fa102d6eb3",
-          "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T09:34:46Z"
-        },
-        {
-          "id": "6f3485df9327a1891db7d762837d259b4d8a5f2a",
-          "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-          "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/7558828685...92876bf048",
-          "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:07:55Z"
-        },
-        {
-          "id": "7ba79310ccb17b99bcc67fbaa7ba068607f2cc31",
-          "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-          "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/768f9c0a0a...186fd790a4",
-          "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T04:41:09Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.5114,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:41:09Z",
-      "latest_at": "2026-12-27T09:34:46Z",
-      "primary_item": {
-        "id": "2ee9b3e55bba3e1bffeae97747279f23d068362b",
-        "title": "yeshe365推了Gemini-Nexus / yeahhe365 pushed Gemini-Nexus",
-        "url": "https://github.com/yeahhe365/Gemini-Nexus/compare/575fd994b4...fa102d6eb3",
-        "source": "yeahhe|[Mozi](https://linux.do/u/yeahhe)",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_d1c938ea29f4",
-      "title": "旧版个人计划 - 需要最大模式 / Legacy Individual Plan - Max Mode Required",
-      "url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=44",
-      "primary_url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=44",
-      "source": "Cursor| Latest posts",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "6d6a0f2a4d9c31f42042c33c7127d865a27711d3",
-          "title": "旧版个人计划 - 需要最大模式 / Legacy Individual Plan - Max Mode Required",
-          "url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=44",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:22:37Z"
-        },
-        {
-          "id": "8713352098c3252cd4b744f542535279e4c323ea",
-          "title": "旧版个人计划 - 需要最大模式 / Legacy Individual Plan - Max Mode Required",
-          "url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=43",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:02:14Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Cursor| Latest posts"
-      ],
-      "items": [
-        {
-          "id": "6d6a0f2a4d9c31f42042c33c7127d865a27711d3",
-          "title": "旧版个人计划 - 需要最大模式 / Legacy Individual Plan - Max Mode Required",
-          "url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=44",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T12:22:37Z"
-        },
-        {
-          "id": "8713352098c3252cd4b744f542535279e4c323ea",
-          "title": "旧版个人计划 - 需要最大模式 / Legacy Individual Plan - Max Mode Required",
-          "url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=43",
-          "source": "Cursor| Latest posts",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T08:02:14Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5636,
-      "importance": 0.5636,
-      "importance_score": 0.5636,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.628,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T08:02:14Z",
-      "latest_at": "2026-12-27T12:22:37Z",
-      "primary_item": {
-        "id": "6d6a0f2a4d9c31f42042c33c7127d865a27711d3",
-        "title": "旧版个人计划 - 需要最大模式 / Legacy Individual Plan - Max Mode Required",
-        "url": "https://forum.cursor.com/t/legacy-individual-plan-max-mode-required/164969?page=44",
-        "source": "Cursor| Latest posts",
-        "source_name": "OPML RSS"
-      }
-    },
-    {
-      "story_id": "story_2fc67af3385a",
-      "title": "汉语成语源流大辞典文字版【AI校对】",
-      "url": "https://forum.freemdict.com/t/topic/45332?page=5",
-      "primary_url": "https://forum.freemdict.com/t/topic/45332?page=5",
-      "source": "FreemDict最新帖子",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "46b9a51de45839ceacbe46ca89d3bb90eb1553f7",
-          "title": "汉语成语源流大辞典文字版【AI校对】",
-          "url": "https://forum.freemdict.com/t/topic/45332?page=5",
-          "source": "FreemDict最新帖子",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T13:18:59Z"
-        },
-        {
-          "id": "7b81e62133ba6664de63032d48688bc55020a23c",
-          "title": "汉语成语源流大辞典文字版【AI校对】",
-          "url": "https://forum.freemdict.com/t/topic/45332?page=4",
-          "source": "FreemDict最新帖子",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T10:14:50Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "FreemDict最新帖子"
-      ],
-      "items": [
-        {
-          "id": "46b9a51de45839ceacbe46ca89d3bb90eb1553f7",
-          "title": "汉语成语源流大辞典文字版【AI校对】",
-          "url": "https://forum.freemdict.com/t/topic/45332?page=5",
-          "source": "FreemDict最新帖子",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T13:18:59Z"
-        },
-        {
-          "id": "7b81e62133ba6664de63032d48688bc55020a23c",
-          "title": "汉语成语源流大辞典文字版【AI校对】",
-          "url": "https://forum.freemdict.com/t/topic/45332?page=4",
-          "source": "FreemDict最新帖子",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-27T10:14:50Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5594,
-      "importance": 0.5594,
-      "importance_score": 0.5594,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 0.6671,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T10:14:50Z",
-      "latest_at": "2026-12-27T13:18:59Z",
-      "primary_item": {
-        "id": "46b9a51de45839ceacbe46ca89d3bb90eb1553f7",
-        "title": "汉语成语源流大辞典文字版【AI校对】",
-        "url": "https://forum.freemdict.com/t/topic/45332?page=5",
-        "source": "FreemDict最新帖子",
+        "id": "e78df66c45d0cfcf2f52b44a73178cfcfa4eb8ad",
+        "title": "法院文件显示，OpenAI和Anthropic前研究人员详细说明了降低安全标准的努力",
+        "url": "https://reut.rs/4AMRXLu",
+        "source": "Buzzing|国外社交媒体热榜",
         "source_name": "OPML RSS"
       }
     }
